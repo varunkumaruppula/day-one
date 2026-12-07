@@ -1,0 +1,67 @@
+{
+  "as_of": "2023-01-03",
+  "metric": "opex_pct",
+  "spearman": 0.3142857142857143,
+  "rows": [
+    {
+      "ticker": "ADBE",
+      "year_then": "2021-12-03",
+      "value_then": 0.5142857142857142,
+      "peer_median_then": 0.7637926317709284,
+      "gap_then_pts": -24.950691748521415,
+      "year_latest": "2025-11-28",
+      "value_latest": 0.5263999326854306,
+      "change_pts": 1.211421839971638
+    },
+    {
+      "ticker": "CRM",
+      "year_then": "2022-01-31",
+      "value_then": 0.7141023705269516,
+      "peer_median_then": 0.7637926317709284,
+      "gap_then_pts": -4.969026124397679,
+      "year_latest": "2026-01-31",
+      "value_latest": 0.5761348585189645,
+      "change_pts": -13.796751200798706
+    },
+    {
+      "ticker": "NOW",
+      "year_then": "2021-12-31",
+      "value_then": 0.7269335142469471,
+      "peer_median_then": 0.7637926317709284,
+      "gap_then_pts": -3.68591175239813,
+      "year_latest": "2025-12-31",
+      "value_latest": 0.6379725862328663,
+      "change_pts": -8.896092801408074
+    },
+    {
+      "ticker": "ADSK",
+      "year_then": "2022-01-31",
+      "value_then": 0.7637926317709284,
+      "peer_median_then": 0.7269335142469471,
+      "gap_then_pts": 3.68591175239813,
+      "year_latest": "2026-01-31",
+      "value_latest": 0.6908132112128782,
+      "change_pts": -7.297942055805018
+    },
+    {
+      "ticker": "HUBS",
+      "year_then": "2021-12-31",
+      "value_then": 0.8431117173000128,
+      "peer_median_then": 0.7269335142469471,
+      "gap_then_pts": 11.61782030530657,
+      "year_latest": "2025-12-31",
+      "value_latest": 0.8352532170693898,
+      "change_pts": -0.7858500230622956
+    },
+    {
+      "ticker": "DDOG",
+      "year_then": "2021-12-31",
+      "value_then": 0.790928902471267,
+      "peer_median_then": 0.7269335142469471,
+      "gap_then_pts": 6.399538822431994,
+      "year_latest": "2025-12-31",
+      "value_latest": 0.8125023707690162,
+      "change_pts": 2.15734682977492
+    }
+  ]
+}

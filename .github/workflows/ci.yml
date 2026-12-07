@@ -1,0 +1,50 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      evals:
+        description: "Run plugin evals (uses your Claude plan or API credits)"
+        type: boolean
+        default: false
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    env:
+      EDGAR_IDENTITY: "Day-One CI ci@example.com"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync --frozen
+      - run: uv run ruff check .
+      - run: uv run mypy
+      - run: uv run pytest -q
+
+  plugin:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: curl -fsSL https://claude.ai/install.sh | bash
+      - run: ~/.local/bin/claude plugin validate .
+
+  evals:
+    if: github.event_name == 'workflow_dispatch' && inputs.evals
+    needs: [test, plugin]
+    runs-on: ubuntu-latest
+    env:
+      CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync --frozen
+      - run: curl -fsSL https://claude.ai/install.sh | bash
+      - run: >
+          ~/.local/bin/claude plugin eval . --trust-plugin --json results.json
+          --threshold 0.8 --no-publish --max-cost-usd 20
+      - uses: actions/upload-artifact@v4
+        with:
+          name: eval-results
+          path: results.json

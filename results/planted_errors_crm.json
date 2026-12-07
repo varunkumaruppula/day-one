@@ -1,0 +1,24 @@
+{
+  "clean_memo_passes": true,
+  "clean_memo_checked": {
+    "numbers": 22,
+    "quotes": 3,
+    "rankings": 1
+  },
+  "tagged_numbers": {
+    "planted": 22,
+    "caught": 22
+  },
+  "untagged_numbers": {
+    "planted": 22,
+    "caught": 12
+  },
+  "quotes": {
+    "planted": 3,
+    "caught": 3
+  },
+  "rankings": {
+    "planted": 1,
+    "caught": 1
+  }
+}

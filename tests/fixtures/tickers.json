@@ -1,0 +1,34 @@
+{
+ "ADBE": {
+  "cik": 796343,
+  "title": "ADOBE INC."
+ },
+ "CRM": {
+  "cik": 1108524,
+  "title": "Salesforce, Inc."
+ },
+ "NOW": {
+  "cik": 1373715,
+  "title": "ServiceNow, Inc."
+ },
+ "WDAY": {
+  "cik": 1327811,
+  "title": "Workday, Inc."
+ },
+ "INTU": {
+  "cik": 896878,
+  "title": "INTUIT INC."
+ },
+ "ADSK": {
+  "cik": 769397,
+  "title": "Autodesk, Inc."
+ },
+ "HUBS": {
+  "cik": 1404655,
+  "title": "HUBSPOT INC"
+ },
+ "DDOG": {
+  "cik": 1561550,
+  "title": "Datadog, Inc."
+ }
+}

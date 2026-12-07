@@ -1,0 +1,26 @@
+{
+  "description": "Day-One guards: writes stay inside the case's outputs folder, and Claude can't finish while a memo has an unverified number. Both act only in a folder that has a CASE.md.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "uv run --quiet --project \"${CLAUDE_PLUGIN_ROOT}\" python \"${CLAUDE_PLUGIN_ROOT}/hooks/check_write_path.py\""
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "uv run --quiet --project \"${CLAUDE_PLUGIN_ROOT}\" python \"${CLAUDE_PLUGIN_ROOT}/hooks/verify_outputs.py\""
+          }
+        ]
+      }
+    ]
+  }
+}

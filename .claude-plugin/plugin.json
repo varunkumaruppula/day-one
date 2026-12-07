@@ -1,0 +1,45 @@
+{
+  "name": "day-one",
+  "displayName": "Day-One Cost Diagnostic",
+  "version": "0.1.0",
+  "description": "Day-one cost diagnostic of a US public company against its peers, from SEC filings: benchmark, sized gaps, verbatim evidence and a week-one pack, with every number verified before you read it. Drafts for consultant review.",
+  "author": {
+    "name": "Varun Kumar",
+    "url": "https://github.com/varunkumaruppula"
+  },
+  "homepage": "https://github.com/varunkumaruppula/day-one",
+  "repository": "https://github.com/varunkumaruppula/day-one",
+  "license": "MIT",
+  "keywords": [
+    "consulting",
+    "cost-benchmark",
+    "sec-edgar",
+    "mcp",
+    "due-diligence"
+  ],
+  "network": {
+    "hosts": [
+      "www.sec.gov",
+      "data.sec.gov",
+      "efts.sec.gov"
+    ]
+  },
+  "mcpServers": {
+    "dayone": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--quiet",
+        "--directory",
+        "${CLAUDE_PLUGIN_ROOT}",
+        "python",
+        "-m",
+        "dayone.server"
+      ],
+      "env": {
+        "DAYONE_DATA_DIR": "${CLAUDE_PLUGIN_DATA}",
+        "PYTHONUTF8": "1"
+      }
+    }
+  }
+}

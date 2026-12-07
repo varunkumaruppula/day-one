@@ -1,0 +1,87 @@
+{
+  "as_of": "2023-01-03",
+  "metric": "sm_pct",
+  "spearman": -0.9047619047619048,
+  "rows": [
+    {
+      "ticker": "ADBE",
+      "year_then": "2021-12-03",
+      "value_then": 0.27374089325308837,
+      "peer_median_then": 0.3700300930147729,
+      "gap_then_pts": -9.628919976168454,
+      "year_latest": "2025-11-28",
+      "value_latest": 0.2729605789052968,
+      "change_pts": -0.07803143477915775
+    },
+    {
+      "ticker": "CRM",
+      "year_then": "2022-01-31",
+      "value_then": 0.4474935829684433,
+      "peer_median_then": 0.2911174746108027,
+      "gap_then_pts": 15.637610835764065,
+      "year_latest": "2026-01-31",
+      "value_latest": 0.34545454545454546,
+      "change_pts": -10.203903751389786
+    },
+    {
+      "ticker": "NOW",
+      "year_then": "2021-12-31",
+      "value_then": 0.3887381275440977,
+      "peer_median_then": 0.2911174746108027,
+      "gap_then_pts": 9.762065293329503,
+      "year_latest": "2025-12-31",
+      "value_latest": 0.3304714565446603,
+      "change_pts": -5.826667099943739
+    },
+    {
+      "ticker": "WDAY",
+      "year_then": "2022-01-31",
+      "value_then": 0.2844869558990254,
+      "peer_median_then": 0.3700300930147729,
+      "gap_then_pts": -8.554313711574752,
+      "year_latest": "2026-01-31",
+      "value_latest": 0.27386934673366836,
+      "change_pts": -1.0617609165357034
+    },
+    {
+      "ticker": "INTU",
+      "year_then": "2022-07-31",
+      "value_then": 0.27707056419927706,
+      "peer_median_then": 0.3700300930147729,
+      "gap_then_pts": -9.295952881549585,
+      "year_latest": "2026-07-31",
+      "value_latest": 0.25801939574785526,
+      "change_pts": -1.9051168451421796
+    },
+    {
+      "ticker": "ADSK",
+      "year_then": "2022-01-31",
+      "value_then": 0.3700300930147729,
+      "peer_median_then": 0.2911174746108027,
+      "gap_then_pts": 7.891261840397023,
+      "year_latest": "2026-01-31",
+      "value_latest": 0.3293089092422981,
+      "change_pts": -4.07211837724748
+    },
+    {
+      "ticker": "HUBS",
+      "year_then": "2021-12-31",
+      "value_then": 0.4995017906321262,
+      "peer_median_then": 0.2911174746108027,
+      "gap_then_pts": 20.838431602132353,
+      "year_latest": "2025-12-31",
+      "value_latest": 0.4405170304918202,
+      "change_pts": -5.898476014030596
+    },
+    {
+      "ticker": "DDOG",
+      "year_then": "2021-12-31",
+      "value_then": 0.2911174746108027,
+      "peer_median_then": 0.3700300930147729,
+      "gap_then_pts": -7.891261840397023,
+      "year_latest": "2025-12-31",
+      "value_latest": 0.27907175566460607,
+      "change_pts": -1.2045718946196604
+    }
+  ]
+}

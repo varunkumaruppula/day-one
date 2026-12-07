@@ -1,0 +1,2868 @@
+{
+  "target": "TGT",
+  "peers": [
+    "WMT",
+    "COST",
+    "KR",
+    "DG",
+    "DLTR",
+    "BJ"
+  ],
+  "mode": "combined",
+  "metrics": [
+    "cost_of_revenue_pct",
+    "gross_margin_pct",
+    "sga_pct",
+    "rd_pct",
+    "other_opex_pct",
+    "opex_pct",
+    "operating_margin_pct",
+    "sbc_pct"
+  ],
+  "alignment": {
+    "WMT": [
+      "2026-01-31",
+      "2025-01-31",
+      "2024-01-31"
+    ],
+    "COST": [
+      "2025-08-31",
+      "2024-09-01",
+      "2023-09-03"
+    ],
+    "KR": [
+      "2026-01-31",
+      "2025-02-01",
+      "2024-02-03"
+    ],
+    "DG": [
+      "2026-01-30",
+      "2025-01-31",
+      "2024-02-02"
+    ],
+    "DLTR": [
+      "2026-01-31",
+      "2025-02-01",
+      "2024-02-03"
+    ],
+    "BJ": [
+      "2026-01-31",
+      "2025-02-01",
+      "2024-02-03"
+    ],
+    "TGT": [
+      "2026-01-31",
+      "2025-02-01",
+      "2024-02-03"
+    ]
+  },
+  "companies": {
+    "TGT": {
+      "ticker": "TGT",
+      "cik": 27419,
+      "name": "TARGET CORP",
+      "notes": [],
+      "periods": [
+        {
+          "end": "2026-01-31",
+          "start": "2025-02-02",
+          "values": {
+            "revenue": 104780000000.0,
+            "cost_of_revenue": 75511000000.0,
+            "sga": 21535000000.0,
+            "operating_income": 5117000000.0,
+            "sbc": 281000000.0,
+            "other_opex": 2617000000.0,
+            "opex": 24152000000.0
+          },
+          "derived": [
+            "other_opex",
+            "opex"
+          ],
+          "ratios": {
+            "cost_of_revenue_pct": 0.7206623401412483,
+            "sga_pct": 0.20552586371444934,
+            "other_opex_pct": 0.024976140484825347,
+            "opex_pct": 0.23050200419927466,
+            "sbc_pct": 0.0026818095056308456,
+            "gross_margin_pct": 0.2793376598587517,
+            "operating_margin_pct": 0.048835655659477
+          },
+          "recon": {
+            "status": "other_items",
+            "residual_usd": 2617000000.0,
+            "residual_pct": 0.024976140484825347
+          },
+          "sources": {
+            "revenue": {
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "value": 104780000000.0,
+              "start": "2025-02-02",
+              "end": "2026-01-31",
+              "accn": "0000027419-26-000016",
+              "form": "10-K",
+              "filed": "2026-03-11",
+              "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/0000027419-26-000016-index.htm"
+            },
+            "cost_of_revenue": {
+              "tag": "CostOfGoodsAndServicesSold",
+              "value": 75511000000.0,
+              "start": "2025-02-02",
+              "end": "2026-01-31",
+              "accn": "0000027419-26-000016",
+              "form": "10-K",
+              "filed": "2026-03-11",
+              "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/0000027419-26-000016-index.htm"
+            },
+            "sga": {
+              "tag": "SellingGeneralAndAdministrativeExpense",
+              "value": 21535000000.0,
+              "start": "2025-02-02",
+              "end": "2026-01-31",
+              "accn": "0000027419-26-000016",
+              "form": "10-K",
+              "filed": "2026-03-11",
+              "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/0000027419-26-000016-index.htm"
+            },
+            "operating_income": {
+              "tag": "OperatingIncomeLoss",
+              "value": 5117000000.0,
+              "start": "2025-02-02",
+              "end": "2026-01-31",
+              "accn": "0000027419-26-000016",
+              "form": "10-K",
+              "filed": "2026-03-11",
+              "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/0000027419-26-000016-index.htm"
+            },
+            "sbc": {
+              "tag": "ShareBasedCompensation",
+              "value": 281000000.0,
+              "start": "2025-02-02",
+              "end": "2026-01-31",
+              "accn": "0000027419-26-000016",
+              "form": "10-K",
+              "filed": "2026-03-11",
+              "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/0000027419-26-000016-index.htm"
+            }
+          }
+        },
+        {
+          "end": "2025-02-01",
+          "start": "2024-02-04",
+          "values": {
+            "revenue": 106566000000.0,
+            "cost_of_revenue": 76502000000.0,
+            "sga": 21969000000.0,
+            "operating_income": 5566000000.0,
+            "sbc": 304000000.0,
+            "other_opex": 2529000000.0,
+            "opex": 24498000000.0
+          },
+          "derived": [
+            "other_opex",
+            "opex"
+          ],
+          "ratios": {
+            "cost_of_revenue_pct": 0.7178837527916971,
+            "sga_pct": 0.20615393277405553,
+            "other_opex_pct": 0.023731771859692583,
+            "opex_pct": 0.2298857046337481,
+            "sbc_pct": 0.002852692228290449,
+            "gross_margin_pct": 0.28211624720830286,
+            "operating_margin_pct": 0.052230542574554735
+          },
+          "recon": {
+            "status": "other_items",
+            "residual_usd": 2529000000.0,
+            "residual_pct": 0.023731771859692583
+          },
+          "sources": {
+            "revenue": {
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "value": 106566000000.0,
+              "start": "2024-02-04",
+              "end": "2025-02-01",
+              "accn": "0000027419-26-000016",
+              "form": "10-K",
+              "filed": "2026-03-11",
+              "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/0000027419-26-000016-index.htm"
+            },
+            "cost_of_revenue": {
+              "tag": "CostOfGoodsAndServicesSold",
+              "value": 76502000000.0,
+              "start": "2024-02-04",
+              "end": "2025-02-01",
+              "accn": "0000027419-26-000016",
+              "form": "10-K",
+              "filed": "2026-03-11",
+              "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/0000027419-26-000016-index.htm"
+            },
+            "sga": {
+              "tag": "SellingGeneralAndAdministrativeExpense",
+              "value": 21969000000.0,
+              "start": "2024-02-04",
+              "end": "2025-02-01",
+              "accn": "0000027419-26-000016",
+              "form": "10-K",
+              "filed": "2026-03-11",
+              "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/0000027419-26-000016-index.htm"
+            },
+            "operating_income": {
+              "tag": "OperatingIncomeLoss",
+              "value": 5566000000.0,
+              "start": "2024-02-04",
+              "end": "2025-02-01",
+              "accn": "0000027419-26-000016",
+              "form": "10-K",
+              "filed": "2026-03-11",
+              "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/0000027419-26-000016-index.htm"
+            },
+            "sbc": {
+              "tag": "ShareBasedCompensation",
+              "value": 304000000.0,
+              "start": "2024-02-04",
+              "end": "2025-02-01",
+              "accn": "0000027419-26-000016",
+              "form": "10-K",
+              "filed": "2026-03-11",
+              "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/0000027419-26-000016-index.htm"
+            }
+          }
+        },
+        {
+          "end": "2024-02-03",
+          "start": "2023-01-29",
+          "values": {
+            "revenue": 107412000000.0,
+            "cost_of_revenue": 77828000000.0,
+            "sga": 21462000000.0,
+            "operating_income": 5707000000.0,
+            "sbc": 251000000.0,
+            "other_opex": 2415000000.0,
+            "opex": 23877000000.0
+          },
+          "derived": [
+            "other_opex",
+            "opex"
+          ],
+          "ratios": {
+            "cost_of_revenue_pct": 0.7245745354336574,
+            "sga_pct": 0.19981007708635906,
+            "other_opex_pct": 0.022483521394257626,
+            "opex_pct": 0.2222935984806167,
+            "sbc_pct": 0.0023367966335232563,
+            "gross_margin_pct": 0.27542546456634265,
+            "operating_margin_pct": 0.05313186608572599
+          },
+          "recon": {
+            "status": "other_items",
+            "residual_usd": 2415000000.0,
+            "residual_pct": 0.022483521394257626
+          },
+          "sources": {
+            "revenue": {
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "value": 107412000000.0,
+              "start": "2023-01-29",
+              "end": "2024-02-03",
+              "accn": "0000027419-26-000016",
+              "form": "10-K",
+              "filed": "2026-03-11",
+              "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/0000027419-26-000016-index.htm"
+            },
+            "cost_of_revenue": {
+              "tag": "CostOfGoodsAndServicesSold",
+              "value": 77828000000.0,
+              "start": "2023-01-29",
+              "end": "2024-02-03",
+              "accn": "0000027419-26-000016",
+              "form": "10-K",
+              "filed": "2026-03-11",
+              "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/0000027419-26-000016-index.htm"
+            },
+            "sga": {
+              "tag": "SellingGeneralAndAdministrativeExpense",
+              "value": 21462000000.0,
+              "start": "2023-01-29",
+              "end": "2024-02-03",
+              "accn": "0000027419-26-000016",
+              "form": "10-K",
+              "filed": "2026-03-11",
+              "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/0000027419-26-000016-index.htm"
+            },
+            "operating_income": {
+              "tag": "OperatingIncomeLoss",
+              "value": 5707000000.0,
+              "start": "2023-01-29",
+              "end": "2024-02-03",
+              "accn": "0000027419-26-000016",
+              "form": "10-K",
+              "filed": "2026-03-11",
+              "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/0000027419-26-000016-index.htm"
+            },
+            "sbc": {
+              "tag": "ShareBasedCompensation",
+              "value": 251000000.0,
+              "start": "2023-01-29",
+              "end": "2024-02-03",
+              "accn": "0000027419-26-000016",
+              "form": "10-K",
+              "filed": "2026-03-11",
+              "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/0000027419-26-000016-index.htm"
+            }
+          }
+        }
+      ]
+    },
+    "WMT": {
+      "ticker": "WMT",
+      "cik": 104169,
+      "name": "Walmart Inc.",
+      "notes": [],
+      "periods": [
+        {
+          "end": "2026-01-31",
+          "start": "2025-02-01",
+          "values": {
+            "revenue": 713163000000.0,
+            "cost_of_revenue": 535395000000.0,
+            "sga": 147943000000.0,
+            "operating_income": 29825000000.0,
+            "sbc": 3603000000.0,
+            "other_opex": 0.0,
+            "opex": 147943000000.0
+          },
+          "derived": [
+            "opex"
+          ],
+          "ratios": {
+            "cost_of_revenue_pct": 0.7507330021327523,
+            "sga_pct": 0.20744626403781463,
+            "other_opex_pct": 0.0,
+            "opex_pct": 0.20744626403781463,
+            "sbc_pct": 0.00505214095515331,
+            "gross_margin_pct": 0.2492669978672477,
+            "operating_margin_pct": 0.041820733829433104
+          },
+          "recon": {
+            "status": "reconciles",
+            "residual_usd": 0.0,
+            "residual_pct": 0.0
+          },
+          "sources": {
+            "revenue": {
+              "tag": "Revenues",
+              "value": 713163000000.0,
+              "start": "2025-02-01",
+              "end": "2026-01-31",
+              "accn": "0000104169-26-000055",
+              "form": "10-K",
+              "filed": "2026-03-13",
+              "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/0000104169-26-000055-index.htm"
+            },
+            "cost_of_revenue": {
+              "tag": "CostOfRevenue",
+              "value": 535395000000.0,
+              "start": "2025-02-01",
+              "end": "2026-01-31",
+              "accn": "0000104169-26-000055",
+              "form": "10-K",
+              "filed": "2026-03-13",
+              "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/0000104169-26-000055-index.htm"
+            },
+            "sga": {
+              "tag": "SellingGeneralAndAdministrativeExpense",
+              "value": 147943000000.0,
+              "start": "2025-02-01",
+              "end": "2026-01-31",
+              "accn": "0000104169-26-000055",
+              "form": "10-K",
+              "filed": "2026-03-13",
+              "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/0000104169-26-000055-index.htm"
+            },
+            "operating_income": {
+              "tag": "OperatingIncomeLoss",
+              "value": 29825000000.0,
+              "start": "2025-02-01",
+              "end": "2026-01-31",
+              "accn": "0000104169-26-000055",
+              "form": "10-K",
+              "filed": "2026-03-13",
+              "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/0000104169-26-000055-index.htm"
+            },
+            "sbc": {
+              "tag": "AllocatedShareBasedCompensationExpense",
+              "value": 3603000000.0,
+              "start": "2025-02-01",
+              "end": "2026-01-31",
+              "accn": "0000104169-26-000055",
+              "form": "10-K",
+              "filed": "2026-03-13",
+              "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/0000104169-26-000055-index.htm"
+            }
+          }
+        },
+        {
+          "end": "2025-01-31",
+          "start": "2024-02-01",
+          "values": {
+            "revenue": 680985000000.0,
+            "cost_of_revenue": 511753000000.0,
+            "sga": 139884000000.0,
+            "operating_income": 29348000000.0,
+            "sbc": 2769000000.0,
+            "other_opex": 0.0,
+            "opex": 139884000000.0
+          },
+          "derived": [
+            "opex"
+          ],
+          "ratios": {
+            "cost_of_revenue_pct": 0.7514893866972107,
+            "sga_pct": 0.20541421617216238,
+            "other_opex_pct": 0.0,
+            "opex_pct": 0.20541421617216238,
+            "sbc_pct": 0.004066168858344897,
+            "gross_margin_pct": 0.24851061330278934,
+            "operating_margin_pct": 0.04309639713062696
+          },
+          "recon": {
+            "status": "reconciles",
+            "residual_usd": 0.0,
+            "residual_pct": 0.0
+          },
+          "sources": {
+            "revenue": {
+              "tag": "Revenues",
+              "value": 680985000000.0,
+              "start": "2024-02-01",
+              "end": "2025-01-31",
+              "accn": "0000104169-26-000055",
+              "form": "10-K",
+              "filed": "2026-03-13",
+              "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/0000104169-26-000055-index.htm"
+            },
+            "cost_of_revenue": {
+              "tag": "CostOfRevenue",
+              "value": 511753000000.0,
+              "start": "2024-02-01",
+              "end": "2025-01-31",
+              "accn": "0000104169-26-000055",
+              "form": "10-K",
+              "filed": "2026-03-13",
+              "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/0000104169-26-000055-index.htm"
+            },
+            "sga": {
+              "tag": "SellingGeneralAndAdministrativeExpense",
+              "value": 139884000000.0,
+              "start": "2024-02-01",
+              "end": "2025-01-31",
+              "accn": "0000104169-26-000055",
+              "form": "10-K",
+              "filed": "2026-03-13",
+              "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/0000104169-26-000055-index.htm"
+            },
+            "operating_income": {
+              "tag": "OperatingIncomeLoss",
+              "value": 29348000000.0,
+              "start": "2024-02-01",
+              "end": "2025-01-31",
+              "accn": "0000104169-26-000055",
+              "form": "10-K",
+              "filed": "2026-03-13",
+              "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/0000104169-26-000055-index.htm"
+            },
+            "sbc": {
+              "tag": "AllocatedShareBasedCompensationExpense",
+              "value": 2769000000.0,
+              "start": "2024-02-01",
+              "end": "2025-01-31",
+              "accn": "0000104169-26-000055",
+              "form": "10-K",
+              "filed": "2026-03-13",
+              "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/0000104169-26-000055-index.htm"
+            }
+          }
+        },
+        {
+          "end": "2024-01-31",
+          "start": "2023-02-01",
+          "values": {
+            "revenue": 648125000000.0,
+            "cost_of_revenue": 490142000000.0,
+            "sga": 130971000000.0,
+            "operating_income": 27012000000.0,
+            "sbc": 2093000000.0,
+            "other_opex": 0.0,
+            "opex": 130971000000.0
+          },
+          "derived": [
+            "opex"
+          ],
+          "ratios": {
+            "cost_of_revenue_pct": 0.7562460945033751,
+            "sga_pct": 0.2020767598842816,
+            "other_opex_pct": 0.0,
+            "opex_pct": 0.2020767598842816,
+            "sbc_pct": 0.0032293153326904533,
+            "gross_margin_pct": 0.2437539054966249,
+            "operating_margin_pct": 0.0416771456123433
+          },
+          "recon": {
+            "status": "reconciles",
+            "residual_usd": 0.0,
+            "residual_pct": 0.0
+          },
+          "sources": {
+            "revenue": {
+              "tag": "Revenues",
+              "value": 648125000000.0,
+              "start": "2023-02-01",
+              "end": "2024-01-31",
+              "accn": "0000104169-26-000055",
+              "form": "10-K",
+              "filed": "2026-03-13",
+              "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/0000104169-26-000055-index.htm"
+            },
+            "cost_of_revenue": {
+              "tag": "CostOfRevenue",
+              "value": 490142000000.0,
+              "start": "2023-02-01",
+              "end": "2024-01-31",
+              "accn": "0000104169-26-000055",
+              "form": "10-K",
+              "filed": "2026-03-13",
+              "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/0000104169-26-000055-index.htm"
+            },
+            "sga": {
+              "tag": "SellingGeneralAndAdministrativeExpense",
+              "value": 130971000000.0,
+              "start": "2023-02-01",
+              "end": "2024-01-31",
+              "accn": "0000104169-26-000055",
+              "form": "10-K",
+              "filed": "2026-03-13",
+              "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/0000104169-26-000055-index.htm"
+            },
+            "operating_income": {
+              "tag": "OperatingIncomeLoss",
+              "value": 27012000000.0,
+              "start": "2023-02-01",
+              "end": "2024-01-31",
+              "accn": "0000104169-26-000055",
+              "form": "10-K",
+              "filed": "2026-03-13",
+              "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/0000104169-26-000055-index.htm"
+            },
+            "sbc": {
+              "tag": "AllocatedShareBasedCompensationExpense",
+              "value": 2093000000.0,
+              "start": "2023-02-01",
+              "end": "2024-01-31",
+              "accn": "0000104169-26-000055",
+              "form": "10-K",
+              "filed": "2026-03-13",
+              "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/0000104169-26-000055-index.htm"
+            }
+          }
+        },
+        {
+          "end": "2023-01-31",
+          "start": "2022-02-01",
+          "values": {
+            "revenue": 611289000000.0,
+            "cost_of_revenue": 463721000000.0,
+            "sga": 127140000000.0,
+            "operating_income": 20428000000.0,
+            "sbc": 1578000000.0,
+            "other_opex": 0.0,
+            "opex": 127140000000.0
+          },
+          "derived": [
+            "opex"
+          ],
+          "ratios": {
+            "cost_of_revenue_pct": 0.7585953616047402,
+            "sga_pct": 0.20798672968105103,
+            "other_opex_pct": 0.0,
+            "opex_pct": 0.20798672968105103,
+            "sbc_pct": 0.002581430387263635,
+            "gross_margin_pct": 0.24140463839525983,
+            "operating_margin_pct": 0.03341790871420883
+          },
+          "recon": {
+            "status": "reconciles",
+            "residual_usd": 0.0,
+            "residual_pct": 0.0
+          },
+          "sources": {
+            "revenue": {
+              "tag": "Revenues",
+              "value": 611289000000.0,
+              "start": "2022-02-01",
+              "end": "2023-01-31",
+              "accn": "0000104169-25-000021",
+              "form": "10-K",
+              "filed": "2025-03-14",
+              "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000021/0000104169-25-000021-index.htm"
+            },
+            "cost_of_revenue": {
+              "tag": "CostOfRevenue",
+              "value": 463721000000.0,
+              "start": "2022-02-01",
+              "end": "2023-01-31",
+              "accn": "0000104169-25-000021",
+              "form": "10-K",
+              "filed": "2025-03-14",
+              "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000021/0000104169-25-000021-index.htm"
+            },
+            "sga": {
+              "tag": "SellingGeneralAndAdministrativeExpense",
+              "value": 127140000000.0,
+              "start": "2022-02-01",
+              "end": "2023-01-31",
+              "accn": "0000104169-25-000021",
+              "form": "10-K",
+              "filed": "2025-03-14",
+              "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000021/0000104169-25-000021-index.htm"
+            },
+            "operating_income": {
+              "tag": "OperatingIncomeLoss",
+              "value": 20428000000.0,
+              "start": "2022-02-01",
+              "end": "2023-01-31",
+              "accn": "0000104169-25-000021",
+              "form": "10-K",
+              "filed": "2025-03-14",
+              "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000021/0000104169-25-000021-index.htm"
+            },
+            "sbc": {
+              "tag": "AllocatedShareBasedCompensationExpense",
+              "value": 1578000000.0,
+              "start": "2022-02-01",
+              "end": "2023-01-31",
+              "accn": "0000104169-25-000021",
+              "form": "10-K",
+              "filed": "2025-03-14",
+              "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000021/0000104169-25-000021-index.htm"
+            }
+          }
+        }
+      ]
+    },
+    "COST": {
+      "ticker": "COST",
+      "cik": 909832,
+      "name": "COSTCO WHOLESALE CORP /NEW",
+      "notes": [],
+      "periods": [
+        {
+          "end": "2026-08-30",
+          "start": "2025-09-01",
+          "values": {
+            "revenue": 303154000000.0,
+            "cost_of_revenue": 264279000000.0,
+            "sga": 27190000000.0,
+            "operating_income": 11685000000.0,
+            "sbc": 924000000.0,
+            "other_opex": 0.0,
+            "opex": 27190000000.0
+          },
+          "derived": [
+            "opex"
+          ],
+          "ratios": {
+            "cost_of_revenue_pct": 0.8717648455900302,
+            "sga_pct": 0.08969038838346187,
+            "other_opex_pct": 0.0,
+            "opex_pct": 0.08969038838346187,
+            "sbc_pct": 0.0030479558244324665,
+            "gross_margin_pct": 0.1282351544099698,
+            "operating_margin_pct": 0.03854476602650798
+          },
+          "recon": {
+            "status": "reconciles",
+            "residual_usd": 0.0,
+            "residual_pct": 0.0
+          },
+          "sources": {
+            "revenue": {
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "value": 303154000000.0,
+              "start": "2025-09-01",
+              "end": "2026-08-30",
+              "accn": "0000909832-26-000093",
+              "form": "10-K",
+              "filed": "2026-10-07",
+              "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/0000909832-26-000093-index.htm"
+            },
+            "cost_of_revenue": {
+              "tag": "CostOfGoodsAndServicesSold",
+              "value": 264279000000.0,
+              "start": "2025-09-01",
+              "end": "2026-08-30",
+              "accn": "0000909832-26-000093",
+              "form": "10-K",
+              "filed": "2026-10-07",
+              "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/0000909832-26-000093-index.htm"
+            },
+            "sga": {
+              "tag": "SellingGeneralAndAdministrativeExpense",
+              "value": 27190000000.0,
+              "start": "2025-09-01",
+              "end": "2026-08-30",
+              "accn": "0000909832-26-000093",
+              "form": "10-K",
+              "filed": "2026-10-07",
+              "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/0000909832-26-000093-index.htm"
+            },
+            "operating_income": {
+              "tag": "OperatingIncomeLoss",
+              "value": 11685000000.0,
+              "start": "2025-09-01",
+              "end": "2026-08-30",
+              "accn": "0000909832-26-000093",
+              "form": "10-K",
+              "filed": "2026-10-07",
+              "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/0000909832-26-000093-index.htm"
+            },
+            "sbc": {
+              "tag": "ShareBasedCompensation",
+              "value": 924000000.0,
+              "start": "2025-09-01",
+              "end": "2026-08-30",
+              "accn": "0000909832-26-000093",
+              "form": "10-K",
+              "filed": "2026-10-07",
+              "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/0000909832-26-000093-index.htm"
+            }
+          }
+        },
+        {
+          "end": "2025-08-31",
+          "start": "2024-09-02",
+          "values": {
+            "revenue": 275235000000.0,
+            "cost_of_revenue": 239886000000.0,
+            "sga": 24966000000.0,
+            "operating_income": 10383000000.0,
+            "sbc": 860000000.0,
+            "other_opex": 0.0,
+            "opex": 24966000000.0
+          },
+          "derived": [
+            "opex"
+          ],
+          "ratios": {
+            "cost_of_revenue_pct": 0.8715679328573764,
+            "sga_pct": 0.09070794048722002,
+            "other_opex_pct": 0.0,
+            "opex_pct": 0.09070794048722002,
+            "sbc_pct": 0.003124602612313114,
+            "gross_margin_pct": 0.12843206714262356,
+            "operating_margin_pct": 0.03772412665540356
+          },
+          "recon": {
+            "status": "reconciles",
+            "residual_usd": 0.0,
+            "residual_pct": 0.0
+          },
+          "sources": {
+            "revenue": {
+              "tag": "Revenues",
+              "value": 275235000000.0,
+              "start": "2024-09-02",
+              "end": "2025-08-31",
+              "accn": "0000909832-25-000101",
+              "form": "10-K",
+              "filed": "2025-10-08",
+              "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000101/0000909832-25-000101-index.htm"
+            },
+            "cost_of_revenue": {
+              "tag": "CostOfGoodsAndServicesSold",
+              "value": 239886000000.0,
+              "start": "2024-09-02",
+              "end": "2025-08-31",
+              "accn": "0000909832-26-000093",
+              "form": "10-K",
+              "filed": "2026-10-07",
+              "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/0000909832-26-000093-index.htm"
+            },
+            "sga": {
+              "tag": "SellingGeneralAndAdministrativeExpense",
+              "value": 24966000000.0,
+              "start": "2024-09-02",
+              "end": "2025-08-31",
+              "accn": "0000909832-26-000093",
+              "form": "10-K",
+              "filed": "2026-10-07",
+              "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/0000909832-26-000093-index.htm"
+            },
+            "operating_income": {
+              "tag": "OperatingIncomeLoss",
+              "value": 10383000000.0,
+              "start": "2024-09-02",
+              "end": "2025-08-31",
+              "accn": "0000909832-26-000093",
+              "form": "10-K",
+              "filed": "2026-10-07",
+              "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/0000909832-26-000093-index.htm"
+            },
+            "sbc": {
+              "tag": "ShareBasedCompensation",
+              "value": 860000000.0,
+              "start": "2024-09-02",
+              "end": "2025-08-31",
+              "accn": "0000909832-26-000093",
+              "form": "10-K",
+              "filed": "2026-10-07",
+              "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/0000909832-26-000093-index.htm"
+            }
+          }
+        },
+        {
+          "end": "2024-09-01",
+          "start": "2023-09-04",
+          "values": {
+            "revenue": 254453000000.0,
+            "cost_of_revenue": 222358000000.0,
+            "sga": 22810000000.0,
+            "operating_income": 9285000000.0,
+            "sbc": 818000000.0,
+            "other_opex": 0.0,
+            "opex": 22810000000.0
+          },
+          "derived": [
+            "opex"
+          ],
+          "ratios": {
+            "cost_of_revenue_pct": 0.8738666865786608,
+            "sga_pct": 0.08964327400345054,
+            "other_opex_pct": 0.0,
+            "opex_pct": 0.08964327400345054,
+            "sbc_pct": 0.0032147390677256704,
+            "gross_margin_pct": 0.12613331342133915,
+            "operating_margin_pct": 0.036490039417888566
+          },
+          "recon": {
+            "status": "reconciles",
+            "residual_usd": 0.0,
+            "residual_pct": 0.0
+          },
+          "sources": {
+            "revenue": {
+              "tag": "Revenues",
+              "value": 254453000000.0,
+              "start": "2023-09-04",
+              "end": "2024-09-01",
+              "accn": "0000909832-25-000101",
+              "form": "10-K",
+              "filed": "2025-10-08",
+              "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000101/0000909832-25-000101-index.htm"
+            },
+            "cost_of_revenue": {
+              "tag": "CostOfGoodsAndServicesSold",
+              "value": 222358000000.0,
+              "start": "2023-09-04",
+              "end": "2024-09-01",
+              "accn": "0000909832-26-000093",
+              "form": "10-K",
+              "filed": "2026-10-07",
+              "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/0000909832-26-000093-index.htm"
+            },
+            "sga": {
+              "tag": "SellingGeneralAndAdministrativeExpense",
+              "value": 22810000000.0,
+              "start": "2023-09-04",
+              "end": "2024-09-01",
+              "accn": "0000909832-26-000093",
+              "form": "10-K",
+              "filed": "2026-10-07",
+              "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/0000909832-26-000093-index.htm"
+            },
+            "operating_income": {
+              "tag": "OperatingIncomeLoss",
+              "value": 9285000000.0,
+              "start": "2023-09-04",
+              "end": "2024-09-01",
+              "accn": "0000909832-26-000093",
+              "form": "10-K",
+              "filed": "2026-10-07",
+              "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/0000909832-26-000093-index.htm"
+            },
+            "sbc": {
+              "tag": "ShareBasedCompensation",
+              "value": 818000000.0,
+              "start": "2023-09-04",
+              "end": "2024-09-01",
+              "accn": "0000909832-26-000093",
+              "form": "10-K",
+              "filed": "2026-10-07",
+              "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/0000909832-26-000093-index.htm"
+            }
+          }
+        },
+        {
+          "end": "2023-09-03",
+          "start": "2022-08-29",
+          "values": {
+            "revenue": 242290000000.0,
+            "cost_of_revenue": 212586000000.0,
+            "sga": 21590000000.0,
+            "operating_income": 8114000000.0,
+            "sbc": 774000000.0,
+            "other_opex": 0.0,
+            "opex": 21590000000.0
+          },
+          "derived": [
+            "opex"
+          ],
+          "ratios": {
+            "cost_of_revenue_pct": 0.8774031119732552,
+            "sga_pct": 0.08910809360683479,
+            "other_opex_pct": 0.0,
+            "opex_pct": 0.08910809360683479,
+            "sbc_pct": 0.0031945189648768003,
+            "gross_margin_pct": 0.12259688802674484,
+            "operating_margin_pct": 0.033488794419910026
+          },
+          "recon": {
+            "status": "reconciles",
+            "residual_usd": 0.0,
+            "residual_pct": 0.0
+          },
+          "sources": {
+            "revenue": {
+              "tag": "Revenues",
+              "value": 242290000000.0,
+              "start": "2022-08-29",
+              "end": "2023-09-03",
+              "accn": "0000909832-25-000101",
+              "form": "10-K",
+              "filed": "2025-10-08",
+              "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000101/0000909832-25-000101-index.htm"
+            },
+            "cost_of_revenue": {
+              "tag": "CostOfGoodsAndServicesSold",
+              "value": 212586000000.0,
+              "start": "2022-08-29",
+              "end": "2023-09-03",
+              "accn": "0000909832-25-000101",
+              "form": "10-K",
+              "filed": "2025-10-08",
+              "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000101/0000909832-25-000101-index.htm"
+            },
+            "sga": {
+              "tag": "SellingGeneralAndAdministrativeExpense",
+              "value": 21590000000.0,
+              "start": "2022-08-29",
+              "end": "2023-09-03",
+              "accn": "0000909832-25-000101",
+              "form": "10-K",
+              "filed": "2025-10-08",
+              "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000101/0000909832-25-000101-index.htm"
+            },
+            "operating_income": {
+              "tag": "OperatingIncomeLoss",
+              "value": 8114000000.0,
+              "start": "2022-08-29",
+              "end": "2023-09-03",
+              "accn": "0000909832-25-000101",
+              "form": "10-K",
+              "filed": "2025-10-08",
+              "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000101/0000909832-25-000101-index.htm"
+            },
+            "sbc": {
+              "tag": "ShareBasedCompensation",
+              "value": 774000000.0,
+              "start": "2022-08-29",
+              "end": "2023-09-03",
+              "accn": "0000909832-25-000101",
+              "form": "10-K",
+              "filed": "2025-10-08",
+              "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000101/0000909832-25-000101-index.htm"
+            }
+          }
+        }
+      ]
+    },
+    "KR": {
+      "ticker": "KR",
+      "cik": 56873,
+      "name": "KROGER CO",
+      "notes": [
+        "no standard tag for SG&A (the company may use its own), so those costs fall into other operating items",
+        "cost of revenue excludes depreciation, so its gross margin is not strictly like-for-like"
+      ],
+      "periods": [
+        {
+          "end": "2026-01-31",
+          "start": "2025-02-02",
+          "values": {
+            "revenue": 147642000000.0,
+            "cost_of_revenue": 113240000000.0,
+            "operating_income": 1890000000.0,
+            "sbc": 157000000.0,
+            "other_opex": 32512000000.0,
+            "opex": 32512000000.0
+          },
+          "derived": [
+            "other_opex",
+            "opex"
+          ],
+          "ratios": {
+            "cost_of_revenue_pct": 0.7669904227794259,
+            "other_opex_pct": 0.22020834179975887,
+            "opex_pct": 0.22020834179975887,
+            "sbc_pct": 0.001063383048184121,
+            "gross_margin_pct": 0.23300957722057414,
+            "operating_margin_pct": 0.012801235420815215
+          },
+          "recon": {
+            "status": "other_items",
+            "residual_usd": 32512000000.0,
+            "residual_pct": 0.22020834179975887
+          },
+          "sources": {
+            "revenue": {
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "value": 147642000000.0,
+              "start": "2025-02-02",
+              "end": "2026-01-31",
+              "accn": "0001104659-26-037723",
+              "form": "10-K",
+              "filed": "2026-03-31",
+              "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926037723/0001104659-26-037723-index.htm"
+            },
+            "cost_of_revenue": {
+              "tag": "CostOfGoodsAndServiceExcludingDepreciationDepletionAndAmortization",
+              "value": 113240000000.0,
+              "start": "2025-02-02",
+              "end": "2026-01-31",
+              "accn": "0001104659-26-037723",
+              "form": "10-K",
+              "filed": "2026-03-31",
+              "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926037723/0001104659-26-037723-index.htm"
+            },
+            "operating_income": {
+              "tag": "OperatingIncomeLoss",
+              "value": 1890000000.0,
+              "start": "2025-02-02",
+              "end": "2026-01-31",
+              "accn": "0001104659-26-037723",
+              "form": "10-K",
+              "filed": "2026-03-31",
+              "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926037723/0001104659-26-037723-index.htm"
+            },
+            "sbc": {
+              "tag": "ShareBasedCompensation",
+              "value": 157000000.0,
+              "start": "2025-02-02",
+              "end": "2026-01-31",
+              "accn": "0001104659-26-037723",
+              "form": "10-K",
+              "filed": "2026-03-31",
+              "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926037723/0001104659-26-037723-index.htm"
+            }
+          }
+        },
+        {
+          "end": "2025-02-01",
+          "start": "2024-02-04",
+          "values": {
+            "revenue": 147123000000.0,
+            "cost_of_revenue": 113720000000.0,
+            "operating_income": 3849000000.0,
+            "sbc": 175000000.0,
+            "other_opex": 29554000000.0,
+            "opex": 29554000000.0
+          },
+          "derived": [
+            "other_opex",
+            "opex"
+          ],
+          "ratios": {
+            "cost_of_revenue_pct": 0.7729586808316851,
+            "other_opex_pct": 0.20087953617041523,
+            "opex_pct": 0.20087953617041523,
+            "sbc_pct": 0.0011894809105306445,
+            "gross_margin_pct": 0.22704131916831494,
+            "operating_margin_pct": 0.026161782997899716
+          },
+          "recon": {
+            "status": "other_items",
+            "residual_usd": 29554000000.0,
+            "residual_pct": 0.20087953617041523
+          },
+          "sources": {
+            "revenue": {
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "value": 147123000000.0,
+              "start": "2024-02-04",
+              "end": "2025-02-01",
+              "accn": "0001104659-26-037723",
+              "form": "10-K",
+              "filed": "2026-03-31",
+              "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926037723/0001104659-26-037723-index.htm"
+            },
+            "cost_of_revenue": {
+              "tag": "CostOfGoodsAndServiceExcludingDepreciationDepletionAndAmortization",
+              "value": 113720000000.0,
+              "start": "2024-02-04",
+              "end": "2025-02-01",
+              "accn": "0001104659-26-037723",
+              "form": "10-K",
+              "filed": "2026-03-31",
+              "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926037723/0001104659-26-037723-index.htm"
+            },
+            "operating_income": {
+              "tag": "OperatingIncomeLoss",
+              "value": 3849000000.0,
+              "start": "2024-02-04",
+              "end": "2025-02-01",
+              "accn": "0001104659-26-037723",
+              "form": "10-K",
+              "filed": "2026-03-31",
+              "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926037723/0001104659-26-037723-index.htm"
+            },
+            "sbc": {
+              "tag": "ShareBasedCompensation",
+              "value": 175000000.0,
+              "start": "2024-02-04",
+              "end": "2025-02-01",
+              "accn": "0001104659-26-037723",
+              "form": "10-K",
+              "filed": "2026-03-31",
+              "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926037723/0001104659-26-037723-index.htm"
+            }
+          }
+        },
+        {
+          "end": "2024-02-03",
+          "start": "2023-01-29",
+          "values": {
+            "revenue": 150039000000.0,
+            "cost_of_revenue": 116675000000.0,
+            "operating_income": 3096000000.0,
+            "sbc": 172000000.0,
+            "other_opex": 30268000000.0,
+            "opex": 30268000000.0
+          },
+          "derived": [
+            "other_opex",
+            "opex"
+          ],
+          "ratios": {
+            "cost_of_revenue_pct": 0.7776311492345324,
+            "other_opex_pct": 0.20173421577056633,
+            "opex_pct": 0.20173421577056633,
+            "sbc_pct": 0.0011463686108278514,
+            "gross_margin_pct": 0.22236885076546764,
+            "operating_margin_pct": 0.020634634994901327
+          },
+          "recon": {
+            "status": "other_items",
+            "residual_usd": 30268000000.0,
+            "residual_pct": 0.20173421577056633
+          },
+          "sources": {
+            "revenue": {
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "value": 150039000000.0,
+              "start": "2023-01-29",
+              "end": "2024-02-03",
+              "accn": "0001104659-26-037723",
+              "form": "10-K",
+              "filed": "2026-03-31",
+              "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926037723/0001104659-26-037723-index.htm"
+            },
+            "cost_of_revenue": {
+              "tag": "CostOfGoodsAndServiceExcludingDepreciationDepletionAndAmortization",
+              "value": 116675000000.0,
+              "start": "2023-01-29",
+              "end": "2024-02-03",
+              "accn": "0001104659-26-037723",
+              "form": "10-K",
+              "filed": "2026-03-31",
+              "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926037723/0001104659-26-037723-index.htm"
+            },
+            "operating_income": {
+              "tag": "OperatingIncomeLoss",
+              "value": 3096000000.0,
+              "start": "2023-01-29",
+              "end": "2024-02-03",
+              "accn": "0001104659-26-037723",
+              "form": "10-K",
+              "filed": "2026-03-31",
+              "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926037723/0001104659-26-037723-index.htm"
+            },
+            "sbc": {
+              "tag": "ShareBasedCompensation",
+              "value": 172000000.0,
+              "start": "2023-01-29",
+              "end": "2024-02-03",
+              "accn": "0001104659-26-037723",
+              "form": "10-K",
+              "filed": "2026-03-31",
+              "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926037723/0001104659-26-037723-index.htm"
+            }
+          }
+        },
+        {
+          "end": "2023-01-28",
+          "start": "2022-01-30",
+          "values": {
+            "revenue": 148258000000.0,
+            "cost_of_revenue": 116480000000.0,
+            "operating_income": 4126000000.0,
+            "sbc": 190000000.0,
+            "other_opex": 27652000000.0,
+            "opex": 27652000000.0
+          },
+          "derived": [
+            "other_opex",
+            "opex"
+          ],
+          "ratios": {
+            "cost_of_revenue_pct": 0.7856574350119386,
+            "other_opex_pct": 0.18651270083233282,
+            "opex_pct": 0.18651270083233282,
+            "sbc_pct": 0.0012815497308745565,
+            "gross_margin_pct": 0.21434256498806137,
+            "operating_margin_pct": 0.027829864155728527
+          },
+          "recon": {
+            "status": "other_items",
+            "residual_usd": 27652000000.0,
+            "residual_pct": 0.18651270083233282
+          },
+          "sources": {
+            "revenue": {
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "value": 148258000000.0,
+              "start": "2022-01-30",
+              "end": "2023-01-28",
+              "accn": "0001558370-25-004267",
+              "form": "10-K",
+              "filed": "2025-04-01",
+              "url": "https://www.sec.gov/Archives/edgar/data/56873/000155837025004267/0001558370-25-004267-index.htm"
+            },
+            "cost_of_revenue": {
+              "tag": "CostOfGoodsAndServiceExcludingDepreciationDepletionAndAmortization",
+              "value": 116480000000.0,
+              "start": "2022-01-30",
+              "end": "2023-01-28",
+              "accn": "0001558370-25-004267",
+              "form": "10-K",
+              "filed": "2025-04-01",
+              "url": "https://www.sec.gov/Archives/edgar/data/56873/000155837025004267/0001558370-25-004267-index.htm"
+            },
+            "operating_income": {
+              "tag": "OperatingIncomeLoss",
+              "value": 4126000000.0,
+              "start": "2022-01-30",
+              "end": "2023-01-28",
+              "accn": "0001558370-25-004267",
+              "form": "10-K",
+              "filed": "2025-04-01",
+              "url": "https://www.sec.gov/Archives/edgar/data/56873/000155837025004267/0001558370-25-004267-index.htm"
+            },
+            "sbc": {
+              "tag": "ShareBasedCompensation",
+              "value": 190000000.0,
+              "start": "2022-01-30",
+              "end": "2023-01-28",
+              "accn": "0001558370-25-004267",
+              "form": "10-K",
+              "filed": "2025-04-01",
+              "url": "https://www.sec.gov/Archives/edgar/data/56873/000155837025004267/0001558370-25-004267-index.htm"
+            }
+          }
+        }
+      ]
+    },
+    "DG": {
+      "ticker": "DG",
+      "cik": 29534,
+      "name": "DOLLAR GENERAL CORP",
+      "notes": [],
+      "periods": [
+        {
+          "end": "2026-01-30",
+          "start": "2025-02-01",
+          "values": {
+            "revenue": 42724369000.0,
+            "cost_of_revenue": 29624680000.0,
+            "sga": 10896021000.0,
+            "operating_income": 2203668000.0,
+            "sbc": 91453000.0,
+            "other_opex": 0.0,
+            "opex": 10896021000.0
+          },
+          "derived": [
+            "opex"
+          ],
+          "ratios": {
+            "cost_of_revenue_pct": 0.6933906970047937,
+            "sga_pct": 0.25503058921712807,
+            "other_opex_pct": 0.0,
+            "opex_pct": 0.25503058921712807,
+            "sbc_pct": 0.002140534831538413,
+            "gross_margin_pct": 0.3066093029952063,
+            "operating_margin_pct": 0.05157871377807827
+          },
+          "recon": {
+            "status": "reconciles",
+            "residual_usd": 0.0,
+            "residual_pct": 0.0
+          },
+          "sources": {
+            "revenue": {
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "value": 42724369000.0,
+              "start": "2025-02-01",
+              "end": "2026-01-30",
+              "accn": "0001104659-26-032325",
+              "form": "10-K",
+              "filed": "2026-03-20",
+              "url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926032325/0001104659-26-032325-index.htm"
+            },
+            "cost_of_revenue": {
+              "tag": "CostOfGoodsAndServicesSold",
+              "value": 29624680000.0,
+              "start": "2025-02-01",
+              "end": "2026-01-30",
+              "accn": "0001104659-26-032325",
+              "form": "10-K",
+              "filed": "2026-03-20",
+              "url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926032325/0001104659-26-032325-index.htm"
+            },
+            "sga": {
+              "tag": "SellingGeneralAndAdministrativeExpense",
+              "value": 10896021000.0,
+              "start": "2025-02-01",
+              "end": "2026-01-30",
+              "accn": "0001104659-26-032325",
+              "form": "10-K",
+              "filed": "2026-03-20",
+              "url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926032325/0001104659-26-032325-index.htm"
+            },
+            "operating_income": {
+              "tag": "OperatingIncomeLoss",
+              "value": 2203668000.0,
+              "start": "2025-02-01",
+              "end": "2026-01-30",
+              "accn": "0001104659-26-032325",
+              "form": "10-K",
+              "filed": "2026-03-20",
+              "url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926032325/0001104659-26-032325-index.htm"
+            },
+            "sbc": {
+              "tag": "ShareBasedCompensation",
+              "value": 91453000.0,
+              "start": "2025-02-01",
+              "end": "2026-01-30",
+              "accn": "0001104659-26-032325",
+              "form": "10-K",
+              "filed": "2026-03-20",
+              "url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926032325/0001104659-26-032325-index.htm"
+            }
+          }
+        },
+        {
+          "end": "2025-01-31",
+          "start": "2024-02-03",
+          "values": {
+            "revenue": 40612308000.0,
+            "cost_of_revenue": 28594811000.0,
+            "sga": 10303423000.0,
+            "operating_income": 1714074000.0,
+            "sbc": 58738000.0,
+            "other_opex": 0.0,
+            "opex": 10303423000.0
+          },
+          "derived": [
+            "opex"
+          ],
+          "ratios": {
+            "cost_of_revenue_pct": 0.7040922421843152,
+            "sga_pct": 0.25370198118265036,
+            "other_opex_pct": 0.0,
+            "opex_pct": 0.25370198118265036,
+            "sbc_pct": 0.001446310315582163,
+            "gross_margin_pct": 0.2959077578156848,
+            "operating_margin_pct": 0.0422057766330345
+          },
+          "recon": {
+            "status": "reconciles",
+            "residual_usd": 0.0,
+            "residual_pct": 0.0
+          },
+          "sources": {
+            "revenue": {
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "value": 40612308000.0,
+              "start": "2024-02-03",
+              "end": "2025-01-31",
+              "accn": "0001104659-26-032325",
+              "form": "10-K",
+              "filed": "2026-03-20",
+              "url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926032325/0001104659-26-032325-index.htm"
+            },
+            "cost_of_revenue": {
+              "tag": "CostOfGoodsAndServicesSold",
+              "value": 28594811000.0,
+              "start": "2024-02-03",
+              "end": "2025-01-31",
+              "accn": "0001104659-26-032325",
+              "form": "10-K",
+              "filed": "2026-03-20",
+              "url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926032325/0001104659-26-032325-index.htm"
+            },
+            "sga": {
+              "tag": "SellingGeneralAndAdministrativeExpense",
+              "value": 10303423000.0,
+              "start": "2024-02-03",
+              "end": "2025-01-31",
+              "accn": "0001104659-26-032325",
+              "form": "10-K",
+              "filed": "2026-03-20",
+              "url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926032325/0001104659-26-032325-index.htm"
+            },
+            "operating_income": {
+              "tag": "OperatingIncomeLoss",
+              "value": 1714074000.0,
+              "start": "2024-02-03",
+              "end": "2025-01-31",
+              "accn": "0001104659-26-032325",
+              "form": "10-K",
+              "filed": "2026-03-20",
+              "url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926032325/0001104659-26-032325-index.htm"
+            },
+            "sbc": {
+              "tag": "ShareBasedCompensation",
+              "value": 58738000.0,
+              "start": "2024-02-03",
+              "end": "2025-01-31",
+              "accn": "0001104659-26-032325",
+              "form": "10-K",
+              "filed": "2026-03-20",
+              "url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926032325/0001104659-26-032325-index.htm"
+            }
+          }
+        },
+        {
+          "end": "2024-02-02",
+          "start": "2023-02-04",
+          "values": {
+            "revenue": 38691609000.0,
+            "cost_of_revenue": 26972585000.0,
+            "sga": 9272724000.0,
+            "operating_income": 2446300000.0,
+            "sbc": 51891000.0,
+            "other_opex": 0.0,
+            "opex": 9272724000.0
+          },
+          "derived": [
+            "opex"
+          ],
+          "ratios": {
+            "cost_of_revenue_pct": 0.6971171708056907,
+            "sga_pct": 0.23965723420806823,
+            "other_opex_pct": 0.0,
+            "opex_pct": 0.23965723420806823,
+            "sbc_pct": 0.001341143502199663,
+            "gross_margin_pct": 0.3028828291943093,
+            "operating_margin_pct": 0.06322559498624107
+          },
+          "recon": {
+            "status": "reconciles",
+            "residual_usd": 0.0,
+            "residual_pct": 0.0
+          },
+          "sources": {
+            "revenue": {
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "value": 38691609000.0,
+              "start": "2023-02-04",
+              "end": "2024-02-02",
+              "accn": "0001104659-26-032325",
+              "form": "10-K",
+              "filed": "2026-03-20",
+              "url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926032325/0001104659-26-032325-index.htm"
+            },
+            "cost_of_revenue": {
+              "tag": "CostOfGoodsAndServicesSold",
+              "value": 26972585000.0,
+              "start": "2023-02-04",
+              "end": "2024-02-02",
+              "accn": "0001104659-26-032325",
+              "form": "10-K",
+              "filed": "2026-03-20",
+              "url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926032325/0001104659-26-032325-index.htm"
+            },
+            "sga": {
+              "tag": "SellingGeneralAndAdministrativeExpense",
+              "value": 9272724000.0,
+              "start": "2023-02-04",
+              "end": "2024-02-02",
+              "accn": "0001104659-26-032325",
+              "form": "10-K",
+              "filed": "2026-03-20",
+              "url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926032325/0001104659-26-032325-index.htm"
+            },
+            "operating_income": {
+              "tag": "OperatingIncomeLoss",
+              "value": 2446300000.0,
+              "start": "2023-02-04",
+              "end": "2024-02-02",
+              "accn": "0001104659-26-032325",
+              "form": "10-K",
+              "filed": "2026-03-20",
+              "url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926032325/0001104659-26-032325-index.htm"
+            },
+            "sbc": {
+              "tag": "ShareBasedCompensation",
+              "value": 51891000.0,
+              "start": "2023-02-04",
+              "end": "2024-02-02",
+              "accn": "0001104659-26-032325",
+              "form": "10-K",
+              "filed": "2026-03-20",
+              "url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926032325/0001104659-26-032325-index.htm"
+            }
+          }
+        },
+        {
+          "end": "2023-02-03",
+          "start": "2022-01-29",
+          "values": {
+            "revenue": 37844863000.0,
+            "cost_of_revenue": 26024765000.0,
+            "sga": 8491796000.0,
+            "operating_income": 3328302000.0,
+            "sbc": 72712000.0,
+            "other_opex": 0.0,
+            "opex": 8491796000.0
+          },
+          "derived": [
+            "opex"
+          ],
+          "ratios": {
+            "cost_of_revenue_pct": 0.6876696845223089,
+            "sga_pct": 0.2243843768175353,
+            "other_opex_pct": 0.0,
+            "opex_pct": 0.2243843768175353,
+            "sbc_pct": 0.001921317564288712,
+            "gross_margin_pct": 0.3123303154776911,
+            "operating_margin_pct": 0.0879459386601558
+          },
+          "recon": {
+            "status": "reconciles",
+            "residual_usd": 0.0,
+            "residual_pct": 0.0
+          },
+          "sources": {
+            "revenue": {
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "value": 37844863000.0,
+              "start": "2022-01-29",
+              "end": "2023-02-03",
+              "accn": "0001558370-25-003413",
+              "form": "10-K",
+              "filed": "2025-03-21",
+              "url": "https://www.sec.gov/Archives/edgar/data/29534/000155837025003413/0001558370-25-003413-index.htm"
+            },
+            "cost_of_revenue": {
+              "tag": "CostOfGoodsAndServicesSold",
+              "value": 26024765000.0,
+              "start": "2022-01-29",
+              "end": "2023-02-03",
+              "accn": "0001558370-25-003413",
+              "form": "10-K",
+              "filed": "2025-03-21",
+              "url": "https://www.sec.gov/Archives/edgar/data/29534/000155837025003413/0001558370-25-003413-index.htm"
+            },
+            "sga": {
+              "tag": "SellingGeneralAndAdministrativeExpense",
+              "value": 8491796000.0,
+              "start": "2022-01-29",
+              "end": "2023-02-03",
+              "accn": "0001558370-25-003413",
+              "form": "10-K",
+              "filed": "2025-03-21",
+              "url": "https://www.sec.gov/Archives/edgar/data/29534/000155837025003413/0001558370-25-003413-index.htm"
+            },
+            "operating_income": {
+              "tag": "OperatingIncomeLoss",
+              "value": 3328302000.0,
+              "start": "2022-01-29",
+              "end": "2023-02-03",
+              "accn": "0001558370-25-003413",
+              "form": "10-K",
+              "filed": "2025-03-21",
+              "url": "https://www.sec.gov/Archives/edgar/data/29534/000155837025003413/0001558370-25-003413-index.htm"
+            },
+            "sbc": {
+              "tag": "ShareBasedCompensation",
+              "value": 72712000.0,
+              "start": "2022-01-29",
+              "end": "2023-02-03",
+              "accn": "0001558370-25-003413",
+              "form": "10-K",
+              "filed": "2025-03-21",
+              "url": "https://www.sec.gov/Archives/edgar/data/29534/000155837025003413/0001558370-25-003413-index.htm"
+            }
+          }
+        }
+      ]
+    },
+    "DLTR": {
+      "ticker": "DLTR",
+      "cik": 935703,
+      "name": "DOLLAR TREE, INC.",
+      "notes": [],
+      "periods": [
+        {
+          "end": "2026-01-31",
+          "start": "2025-02-02",
+          "values": {
+            "revenue": 19411800000.0,
+            "cost_of_revenue": 12345000000.0,
+            "sga": 5468600000.0,
+            "operating_income": 1653100000.0,
+            "sbc": 58900000.0,
+            "other_opex": 0.0,
+            "opex": 5413700000.0
+          },
+          "derived": [
+            "opex"
+          ],
+          "ratios": {
+            "cost_of_revenue_pct": 0.635953389175656,
+            "sga_pct": 0.28171524536622056,
+            "other_opex_pct": 0.0,
+            "opex_pct": 0.27888706869017815,
+            "sbc_pct": 0.003034236907448047,
+            "gross_margin_pct": 0.364046610824344,
+            "operating_margin_pct": 0.08515954213416582
+          },
+          "recon": {
+            "status": "reconciles",
+            "residual_usd": -54900000.0,
+            "residual_pct": -0.0028281766760424073
+          },
+          "sources": {
+            "revenue": {
+              "tag": "Revenues",
+              "value": 19411800000.0,
+              "start": "2025-02-02",
+              "end": "2026-01-31",
+              "accn": "0000935703-26-000025",
+              "form": "10-K",
+              "filed": "2026-03-16",
+              "url": "https://www.sec.gov/Archives/edgar/data/935703/000093570326000025/0000935703-26-000025-index.htm"
+            },
+            "cost_of_revenue": {
+              "tag": "CostOfGoodsAndServicesSold",
+              "value": 12345000000.0,
+              "start": "2025-02-02",
+              "end": "2026-01-31",
+              "accn": "0000935703-26-000025",
+              "form": "10-K",
+              "filed": "2026-03-16",
+              "url": "https://www.sec.gov/Archives/edgar/data/935703/000093570326000025/0000935703-26-000025-index.htm"
+            },
+            "sga": {
+              "tag": "SellingGeneralAndAdministrativeExpense",
+              "value": 5468600000.0,
+              "start": "2025-02-02",
+              "end": "2026-01-31",
+              "accn": "0000935703-26-000025",
+              "form": "10-K",
+              "filed": "2026-03-16",
+              "url": "https://www.sec.gov/Archives/edgar/data/935703/000093570326000025/0000935703-26-000025-index.htm"
+            },
+            "operating_income": {
+              "tag": "OperatingIncomeLoss",
+              "value": 1653100000.0,
+              "start": "2025-02-02",
+              "end": "2026-01-31",
+              "accn": "0000935703-26-000025",
+              "form": "10-K",
+              "filed": "2026-03-16",
+              "url": "https://www.sec.gov/Archives/edgar/data/935703/000093570326000025/0000935703-26-000025-index.htm"
+            },
+            "sbc": {
+              "tag": "ShareBasedCompensation",
+              "value": 58900000.0,
+              "start": "2025-02-02",
+              "end": "2026-01-31",
+              "accn": "0000935703-26-000025",
+              "form": "10-K",
+              "filed": "2026-03-16",
+              "url": "https://www.sec.gov/Archives/edgar/data/935703/000093570326000025/0000935703-26-000025-index.htm"
+            }
+          }
+        },
+        {
+          "end": "2025-02-01",
+          "start": "2024-02-04",
+          "values": {
+            "revenue": 17578500000.0,
+            "cost_of_revenue": 11284100000.0,
+            "sga": 4832400000.0,
+            "operating_income": 1462000000.0,
+            "sbc": 106900000.0,
+            "other_opex": 0.0,
+            "opex": 4832400000.0
+          },
+          "derived": [
+            "opex"
+          ],
+          "ratios": {
+            "cost_of_revenue_pct": 0.6419262166851551,
+            "sga_pct": 0.2749040020479563,
+            "other_opex_pct": 0.0,
+            "opex_pct": 0.2749040020479563,
+            "sbc_pct": 0.0060812924879824785,
+            "gross_margin_pct": 0.35807378331484485,
+            "operating_margin_pct": 0.08316978126688852
+          },
+          "recon": {
+            "status": "reconciles",
+            "residual_usd": 0.0,
+            "residual_pct": 0.0
+          },
+          "sources": {
+            "revenue": {
+              "tag": "Revenues",
+              "value": 17578500000.0,
+              "start": "2024-02-04",
+              "end": "2025-02-01",
+              "accn": "0000935703-26-000025",
+              "form": "10-K",
+              "filed": "2026-03-16",
+              "url": "https://www.sec.gov/Archives/edgar/data/935703/000093570326000025/0000935703-26-000025-index.htm"
+            },
+            "cost_of_revenue": {
+              "tag": "CostOfGoodsAndServicesSold",
+              "value": 11284100000.0,
+              "start": "2024-02-04",
+              "end": "2025-02-01",
+              "accn": "0000935703-26-000025",
+              "form": "10-K",
+              "filed": "2026-03-16",
+              "url": "https://www.sec.gov/Archives/edgar/data/935703/000093570326000025/0000935703-26-000025-index.htm"
+            },
+            "sga": {
+              "tag": "SellingGeneralAndAdministrativeExpense",
+              "value": 4832400000.0,
+              "start": "2024-02-04",
+              "end": "2025-02-01",
+              "accn": "0000935703-26-000025",
+              "form": "10-K",
+              "filed": "2026-03-16",
+              "url": "https://www.sec.gov/Archives/edgar/data/935703/000093570326000025/0000935703-26-000025-index.htm"
+            },
+            "operating_income": {
+              "tag": "OperatingIncomeLoss",
+              "value": 1462000000.0,
+              "start": "2024-02-04",
+              "end": "2025-02-01",
+              "accn": "0000935703-26-000025",
+              "form": "10-K",
+              "filed": "2026-03-16",
+              "url": "https://www.sec.gov/Archives/edgar/data/935703/000093570326000025/0000935703-26-000025-index.htm"
+            },
+            "sbc": {
+              "tag": "ShareBasedCompensation",
+              "value": 106900000.0,
+              "start": "2024-02-04",
+              "end": "2025-02-01",
+              "accn": "0000935703-26-000025",
+              "form": "10-K",
+              "filed": "2026-03-16",
+              "url": "https://www.sec.gov/Archives/edgar/data/935703/000093570326000025/0000935703-26-000025-index.htm"
+            }
+          }
+        },
+        {
+          "end": "2024-02-03",
+          "start": "2023-01-29",
+          "values": {
+            "revenue": 16781100000.0,
+            "cost_of_revenue": 10761400000.0,
+            "sga": 4245200000.0,
+            "operating_income": 1774500000.0,
+            "sbc": 76300000.0,
+            "other_opex": 0.0,
+            "opex": 4245200000.0
+          },
+          "derived": [
+            "opex"
+          ],
+          "ratios": {
+            "cost_of_revenue_pct": 0.6412809648950307,
+            "sga_pct": 0.2529750731477674,
+            "other_opex_pct": 0.0,
+            "opex_pct": 0.2529750731477674,
+            "sbc_pct": 0.004546781796187377,
+            "gross_margin_pct": 0.3587190351049693,
+            "operating_margin_pct": 0.10574396195720186
+          },
+          "recon": {
+            "status": "reconciles",
+            "residual_usd": 0.0,
+            "residual_pct": 0.0
+          },
+          "sources": {
+            "revenue": {
+              "tag": "Revenues",
+              "value": 16781100000.0,
+              "start": "2023-01-29",
+              "end": "2024-02-03",
+              "accn": "0000935703-26-000025",
+              "form": "10-K",
+              "filed": "2026-03-16",
+              "url": "https://www.sec.gov/Archives/edgar/data/935703/000093570326000025/0000935703-26-000025-index.htm"
+            },
+            "cost_of_revenue": {
+              "tag": "CostOfGoodsAndServicesSold",
+              "value": 10761400000.0,
+              "start": "2023-01-29",
+              "end": "2024-02-03",
+              "accn": "0000935703-26-000025",
+              "form": "10-K",
+              "filed": "2026-03-16",
+              "url": "https://www.sec.gov/Archives/edgar/data/935703/000093570326000025/0000935703-26-000025-index.htm"
+            },
+            "sga": {
+              "tag": "SellingGeneralAndAdministrativeExpense",
+              "value": 4245200000.0,
+              "start": "2023-01-29",
+              "end": "2024-02-03",
+              "accn": "0000935703-26-000025",
+              "form": "10-K",
+              "filed": "2026-03-16",
+              "url": "https://www.sec.gov/Archives/edgar/data/935703/000093570326000025/0000935703-26-000025-index.htm"
+            },
+            "operating_income": {
+              "tag": "OperatingIncomeLoss",
+              "value": 1774500000.0,
+              "start": "2023-01-29",
+              "end": "2024-02-03",
+              "accn": "0000935703-26-000025",
+              "form": "10-K",
+              "filed": "2026-03-16",
+              "url": "https://www.sec.gov/Archives/edgar/data/935703/000093570326000025/0000935703-26-000025-index.htm"
+            },
+            "sbc": {
+              "tag": "ShareBasedCompensation",
+              "value": 76300000.0,
+              "start": "2023-01-29",
+              "end": "2024-02-03",
+              "accn": "0000935703-26-000025",
+              "form": "10-K",
+              "filed": "2026-03-16",
+              "url": "https://www.sec.gov/Archives/edgar/data/935703/000093570326000025/0000935703-26-000025-index.htm"
+            }
+          }
+        },
+        {
+          "end": "2023-01-28",
+          "start": "2022-01-30",
+          "values": {
+            "revenue": 15411500000.0,
+            "cost_of_revenue": 9630200000.0,
+            "sga": 3682000000.0,
+            "operating_income": 2099300000.0,
+            "sbc": 91500000.0,
+            "other_opex": 0.0,
+            "opex": 3682000000.0
+          },
+          "derived": [
+            "opex"
+          ],
+          "ratios": {
+            "cost_of_revenue_pct": 0.6248710378613374,
+            "sga_pct": 0.23891250040554132,
+            "other_opex_pct": 0.0,
+            "opex_pct": 0.23891250040554132,
+            "sbc_pct": 0.005937124874282192,
+            "gross_margin_pct": 0.37512896213866265,
+            "operating_margin_pct": 0.13621646173312138
+          },
+          "recon": {
+            "status": "reconciles",
+            "residual_usd": 0.0,
+            "residual_pct": 0.0
+          },
+          "sources": {
+            "revenue": {
+              "tag": "Revenues",
+              "value": 15411500000.0,
+              "start": "2022-01-30",
+              "end": "2023-01-28",
+              "accn": "0000935703-25-000015",
+              "form": "10-K",
+              "filed": "2025-03-26",
+              "url": "https://www.sec.gov/Archives/edgar/data/935703/000093570325000015/0000935703-25-000015-index.htm"
+            },
+            "cost_of_revenue": {
+              "tag": "CostOfGoodsAndServicesSold",
+              "value": 9630200000.0,
+              "start": "2022-01-30",
+              "end": "2023-01-28",
+              "accn": "0000935703-25-000015",
+              "form": "10-K",
+              "filed": "2025-03-26",
+              "url": "https://www.sec.gov/Archives/edgar/data/935703/000093570325000015/0000935703-25-000015-index.htm"
+            },
+            "sga": {
+              "tag": "SellingGeneralAndAdministrativeExpense",
+              "value": 3682000000.0,
+              "start": "2022-01-30",
+              "end": "2023-01-28",
+              "accn": "0000935703-25-000015",
+              "form": "10-K",
+              "filed": "2025-03-26",
+              "url": "https://www.sec.gov/Archives/edgar/data/935703/000093570325000015/0000935703-25-000015-index.htm"
+            },
+            "operating_income": {
+              "tag": "OperatingIncomeLoss",
+              "value": 2099300000.0,
+              "start": "2022-01-30",
+              "end": "2023-01-28",
+              "accn": "0000935703-25-000015",
+              "form": "10-K",
+              "filed": "2025-03-26",
+              "url": "https://www.sec.gov/Archives/edgar/data/935703/000093570325000015/0000935703-25-000015-index.htm"
+            },
+            "sbc": {
+              "tag": "ShareBasedCompensation",
+              "value": 91500000.0,
+              "start": "2022-01-30",
+              "end": "2023-01-28",
+              "accn": "0000935703-25-000015",
+              "form": "10-K",
+              "filed": "2025-03-26",
+              "url": "https://www.sec.gov/Archives/edgar/data/935703/000093570325000015/0000935703-25-000015-index.htm"
+            }
+          }
+        }
+      ]
+    },
+    "BJ": {
+      "ticker": "BJ",
+      "cik": 1531152,
+      "name": "BJ's Wholesale Club Holdings, Inc.",
+      "notes": [],
+      "periods": [
+        {
+          "end": "2026-01-31",
+          "start": "2025-02-02",
+          "values": {
+            "revenue": 21457274000.0,
+            "cost_of_revenue": 17457652000.0,
+            "sga": 3153577000.0,
+            "operating_income": 816604000.0,
+            "sbc": 47200000.0,
+            "other_opex": 0.0,
+            "opex": 3183018000.0
+          },
+          "derived": [
+            "opex"
+          ],
+          "ratios": {
+            "cost_of_revenue_pct": 0.8136006465686182,
+            "sga_pct": 0.14697006712036206,
+            "other_opex_pct": 0.0,
+            "opex_pct": 0.14834214262259035,
+            "sbc_pct": 0.0021997202440533687,
+            "gross_margin_pct": 0.1863993534313818,
+            "operating_margin_pct": 0.03805721080879146
+          },
+          "recon": {
+            "status": "reconciles",
+            "residual_usd": 29441000.0,
+            "residual_pct": 0.0013720755022282886
+          },
+          "sources": {
+            "revenue": {
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "value": 21457274000.0,
+              "start": "2025-02-02",
+              "end": "2026-01-31",
+              "accn": "0001531152-26-000007",
+              "form": "10-K",
+              "filed": "2026-03-12",
+              "url": "https://www.sec.gov/Archives/edgar/data/1531152/000153115226000007/0001531152-26-000007-index.htm"
+            },
+            "cost_of_revenue": {
+              "tag": "CostOfRevenue",
+              "value": 17457652000.0,
+              "start": "2025-02-02",
+              "end": "2026-01-31",
+              "accn": "0001531152-26-000007",
+              "form": "10-K",
+              "filed": "2026-03-12",
+              "url": "https://www.sec.gov/Archives/edgar/data/1531152/000153115226000007/0001531152-26-000007-index.htm"
+            },
+            "sga": {
+              "tag": "SellingGeneralAndAdministrativeExpense",
+              "value": 3153577000.0,
+              "start": "2025-02-02",
+              "end": "2026-01-31",
+              "accn": "0001531152-26-000007",
+              "form": "10-K",
+              "filed": "2026-03-12",
+              "url": "https://www.sec.gov/Archives/edgar/data/1531152/000153115226000007/0001531152-26-000007-index.htm"
+            },
+            "operating_income": {
+              "tag": "OperatingIncomeLoss",
+              "value": 816604000.0,
+              "start": "2025-02-02",
+              "end": "2026-01-31",
+              "accn": "0001531152-26-000007",
+              "form": "10-K",
+              "filed": "2026-03-12",
+              "url": "https://www.sec.gov/Archives/edgar/data/1531152/000153115226000007/0001531152-26-000007-index.htm"
+            },
+            "sbc": {
+              "tag": "ShareBasedCompensation",
+              "value": 47200000.0,
+              "start": "2025-02-02",
+              "end": "2026-01-31",
+              "accn": "0001531152-26-000007",
+              "form": "10-K",
+              "filed": "2026-03-12",
+              "url": "https://www.sec.gov/Archives/edgar/data/1531152/000153115226000007/0001531152-26-000007-index.htm"
+            }
+          }
+        },
+        {
+          "end": "2025-02-01",
+          "start": "2024-02-04",
+          "values": {
+            "revenue": 20501804000.0,
+            "cost_of_revenue": 16737378000.0,
+            "sga": 2963883000.0,
+            "operating_income": 772206000.0,
+            "sbc": 47798000.0,
+            "other_opex": 0.0,
+            "opex": 2992220000.0
+          },
+          "derived": [
+            "opex"
+          ],
+          "ratios": {
+            "cost_of_revenue_pct": 0.8163856214799439,
+            "sga_pct": 0.1445669366461605,
+            "other_opex_pct": 0.0,
+            "opex_pct": 0.14594910769803476,
+            "sbc_pct": 0.0023314045924934215,
+            "gross_margin_pct": 0.18361437852005613,
+            "operating_margin_pct": 0.03766527082202132
+          },
+          "recon": {
+            "status": "reconciles",
+            "residual_usd": 28337000.0,
+            "residual_pct": 0.0013821710518742644
+          },
+          "sources": {
+            "revenue": {
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "value": 20501804000.0,
+              "start": "2024-02-04",
+              "end": "2025-02-01",
+              "accn": "0001531152-26-000007",
+              "form": "10-K",
+              "filed": "2026-03-12",
+              "url": "https://www.sec.gov/Archives/edgar/data/1531152/000153115226000007/0001531152-26-000007-index.htm"
+            },
+            "cost_of_revenue": {
+              "tag": "CostOfRevenue",
+              "value": 16737378000.0,
+              "start": "2024-02-04",
+              "end": "2025-02-01",
+              "accn": "0001531152-26-000007",
+              "form": "10-K",
+              "filed": "2026-03-12",
+              "url": "https://www.sec.gov/Archives/edgar/data/1531152/000153115226000007/0001531152-26-000007-index.htm"
+            },
+            "sga": {
+              "tag": "SellingGeneralAndAdministrativeExpense",
+              "value": 2963883000.0,
+              "start": "2024-02-04",
+              "end": "2025-02-01",
+              "accn": "0001531152-26-000007",
+              "form": "10-K",
+              "filed": "2026-03-12",
+              "url": "https://www.sec.gov/Archives/edgar/data/1531152/000153115226000007/0001531152-26-000007-index.htm"
+            },
+            "operating_income": {
+              "tag": "OperatingIncomeLoss",
+              "value": 772206000.0,
+              "start": "2024-02-04",
+              "end": "2025-02-01",
+              "accn": "0001531152-26-000007",
+              "form": "10-K",
+              "filed": "2026-03-12",
+              "url": "https://www.sec.gov/Archives/edgar/data/1531152/000153115226000007/0001531152-26-000007-index.htm"
+            },
+            "sbc": {
+              "tag": "ShareBasedCompensation",
+              "value": 47798000.0,
+              "start": "2024-02-04",
+              "end": "2025-02-01",
+              "accn": "0001531152-26-000007",
+              "form": "10-K",
+              "filed": "2026-03-12",
+              "url": "https://www.sec.gov/Archives/edgar/data/1531152/000153115226000007/0001531152-26-000007-index.htm"
+            }
+          }
+        },
+        {
+          "end": "2024-02-03",
+          "start": "2023-01-29",
+          "values": {
+            "revenue": 19968689000.0,
+            "cost_of_revenue": 16326129000.0,
+            "sga": 2822513000.0,
+            "operating_income": 800419000.0,
+            "sbc": 39021000.0,
+            "other_opex": 0.0,
+            "opex": 2842141000.0
+          },
+          "derived": [
+            "opex"
+          ],
+          "ratios": {
+            "cost_of_revenue_pct": 0.8175864224236253,
+            "sga_pct": 0.1413469356951776,
+            "other_opex_pct": 0.0,
+            "opex_pct": 0.1423298745350784,
+            "sbc_pct": 0.001954109255745332,
+            "gross_margin_pct": 0.18241357757637466,
+            "operating_margin_pct": 0.0400837030412963
+          },
+          "recon": {
+            "status": "reconciles",
+            "residual_usd": 19628000.0,
+            "residual_pct": 0.0009829388399008067
+          },
+          "sources": {
+            "revenue": {
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "value": 19968689000.0,
+              "start": "2023-01-29",
+              "end": "2024-02-03",
+              "accn": "0001531152-26-000007",
+              "form": "10-K",
+              "filed": "2026-03-12",
+              "url": "https://www.sec.gov/Archives/edgar/data/1531152/000153115226000007/0001531152-26-000007-index.htm"
+            },
+            "cost_of_revenue": {
+              "tag": "CostOfRevenue",
+              "value": 16326129000.0,
+              "start": "2023-01-29",
+              "end": "2024-02-03",
+              "accn": "0001531152-26-000007",
+              "form": "10-K",
+              "filed": "2026-03-12",
+              "url": "https://www.sec.gov/Archives/edgar/data/1531152/000153115226000007/0001531152-26-000007-index.htm"
+            },
+            "sga": {
+              "tag": "SellingGeneralAndAdministrativeExpense",
+              "value": 2822513000.0,
+              "start": "2023-01-29",
+              "end": "2024-02-03",
+              "accn": "0001531152-26-000007",
+              "form": "10-K",
+              "filed": "2026-03-12",
+              "url": "https://www.sec.gov/Archives/edgar/data/1531152/000153115226000007/0001531152-26-000007-index.htm"
+            },
+            "operating_income": {
+              "tag": "OperatingIncomeLoss",
+              "value": 800419000.0,
+              "start": "2023-01-29",
+              "end": "2024-02-03",
+              "accn": "0001531152-26-000007",
+              "form": "10-K",
+              "filed": "2026-03-12",
+              "url": "https://www.sec.gov/Archives/edgar/data/1531152/000153115226000007/0001531152-26-000007-index.htm"
+            },
+            "sbc": {
+              "tag": "ShareBasedCompensation",
+              "value": 39021000.0,
+              "start": "2023-01-29",
+              "end": "2024-02-03",
+              "accn": "0001531152-26-000007",
+              "form": "10-K",
+              "filed": "2026-03-12",
+              "url": "https://www.sec.gov/Archives/edgar/data/1531152/000153115226000007/0001531152-26-000007-index.htm"
+            }
+          }
+        },
+        {
+          "end": "2023-01-28",
+          "start": "2022-01-30",
+          "values": {
+            "revenue": 19315165000.0,
+            "cost_of_revenue": 15883677000.0,
+            "sga": 2668569000.0,
+            "operating_income": 737986000.0,
+            "sbc": 42617000.0,
+            "other_opex": 0.0,
+            "opex": 2693502000.0
+          },
+          "derived": [
+            "opex"
+          ],
+          "ratios": {
+            "cost_of_revenue_pct": 0.8223422890770025,
+            "sga_pct": 0.13815926501275033,
+            "other_opex_pct": 0.0,
+            "opex_pct": 0.13945011600988136,
+            "sbc_pct": 0.002206401032556543,
+            "gross_margin_pct": 0.17765771092299754,
+            "operating_margin_pct": 0.0382075949131162
+          },
+          "recon": {
+            "status": "reconciles",
+            "residual_usd": 24933000.0,
+            "residual_pct": 0.0012908509971310109
+          },
+          "sources": {
+            "revenue": {
+              "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+              "value": 19315165000.0,
+              "start": "2022-01-30",
+              "end": "2023-01-28",
+              "accn": "0001531152-25-000013",
+              "form": "10-K",
+              "filed": "2025-03-14",
+              "url": "https://www.sec.gov/Archives/edgar/data/1531152/000153115225000013/0001531152-25-000013-index.htm"
+            },
+            "cost_of_revenue": {
+              "tag": "CostOfRevenue",
+              "value": 15883677000.0,
+              "start": "2022-01-30",
+              "end": "2023-01-28",
+              "accn": "0001531152-25-000013",
+              "form": "10-K",
+              "filed": "2025-03-14",
+              "url": "https://www.sec.gov/Archives/edgar/data/1531152/000153115225000013/0001531152-25-000013-index.htm"
+            },
+            "sga": {
+              "tag": "SellingGeneralAndAdministrativeExpense",
+              "value": 2668569000.0,
+              "start": "2022-01-30",
+              "end": "2023-01-28",
+              "accn": "0001531152-25-000013",
+              "form": "10-K",
+              "filed": "2025-03-14",
+              "url": "https://www.sec.gov/Archives/edgar/data/1531152/000153115225000013/0001531152-25-000013-index.htm"
+            },
+            "operating_income": {
+              "tag": "OperatingIncomeLoss",
+              "value": 737986000.0,
+              "start": "2022-01-30",
+              "end": "2023-01-28",
+              "accn": "0001531152-25-000013",
+              "form": "10-K",
+              "filed": "2025-03-14",
+              "url": "https://www.sec.gov/Archives/edgar/data/1531152/000153115225000013/0001531152-25-000013-index.htm"
+            },
+            "sbc": {
+              "tag": "ShareBasedCompensation",
+              "value": 42617000.0,
+              "start": "2022-01-30",
+              "end": "2023-01-28",
+              "accn": "0001531152-25-000013",
+              "form": "10-K",
+              "filed": "2025-03-14",
+              "url": "https://www.sec.gov/Archives/edgar/data/1531152/000153115225000013/0001531152-25-000013-index.htm"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "stats": {
+    "p0": {
+      "cost_of_revenue_pct": {
+        "median": 0.758861712456089,
+        "p25": 0.7077262732867833,
+        "p75": 0.8019480906213201,
+        "best_quartile": 0.7077262732867833,
+        "n": 6,
+        "min": 0.635953389175656,
+        "max": 0.8715679328573764,
+        "peers": {
+          "WMT": 0.7507330021327523,
+          "COST": 0.8715679328573764,
+          "KR": 0.7669904227794259,
+          "DG": 0.6933906970047937,
+          "DLTR": 0.635953389175656,
+          "BJ": 0.8136006465686182
+        },
+        "target": 0.7206623401412483,
+        "gap_pts": -3.819937231484072,
+        "gap_to_best_pts": 1.2936066854465023,
+        "rank": 5,
+        "of": 7
+      },
+      "gross_margin_pct": {
+        "median": 0.24113828754391092,
+        "p25": 0.1980519093786799,
+        "p75": 0.2922737267132166,
+        "best_quartile": 0.2922737267132166,
+        "n": 6,
+        "min": 0.12843206714262356,
+        "max": 0.364046610824344,
+        "peers": {
+          "WMT": 0.2492669978672477,
+          "COST": 0.12843206714262356,
+          "KR": 0.23300957722057414,
+          "DG": 0.3066093029952063,
+          "DLTR": 0.364046610824344,
+          "BJ": 0.1863993534313818
+        },
+        "target": 0.2793376598587517,
+        "gap_pts": 3.8199372314840776,
+        "gap_to_best_pts": -1.2936066854464912,
+        "rank": 3,
+        "of": 7
+      },
+      "sga_pct": {
+        "median": 0.20744626403781463,
+        "p25": 0.14697006712036206,
+        "p75": 0.25503058921712807,
+        "best_quartile": 0.14697006712036206,
+        "n": 5,
+        "min": 0.09070794048722002,
+        "max": 0.28171524536622056,
+        "peers": {
+          "WMT": 0.20744626403781463,
+          "COST": 0.09070794048722002,
+          "DG": 0.25503058921712807,
+          "DLTR": 0.28171524536622056,
+          "BJ": 0.14697006712036206
+        },
+        "target": 0.20552586371444934,
+        "gap_pts": -0.19204003233652955,
+        "gap_to_best_pts": 5.855579659408727,
+        "rank": 4,
+        "of": 6
+      },
+      "other_opex_pct": {
+        "median": 0.0,
+        "p25": 0.0,
+        "p75": 0.0,
+        "best_quartile": 0.0,
+        "n": 6,
+        "min": 0.0,
+        "max": 0.22020834179975887,
+        "peers": {
+          "WMT": 0.0,
+          "COST": 0.0,
+          "KR": 0.22020834179975887,
+          "DG": 0.0,
+          "DLTR": 0.0,
+          "BJ": 0.0
+        },
+        "target": 0.024976140484825347,
+        "gap_pts": 2.497614048482535,
+        "gap_to_best_pts": 2.497614048482535,
+        "rank": 2,
+        "of": 7
+      },
+      "opex_pct": {
+        "median": 0.21382730291878677,
+        "p25": 0.16311817297639641,
+        "p75": 0.24632502736278578,
+        "best_quartile": 0.16311817297639641,
+        "n": 6,
+        "min": 0.09070794048722002,
+        "max": 0.27888706869017815,
+        "peers": {
+          "WMT": 0.20744626403781463,
+          "COST": 0.09070794048722002,
+          "KR": 0.22020834179975887,
+          "DG": 0.25503058921712807,
+          "DLTR": 0.27888706869017815,
+          "BJ": 0.14834214262259035
+        },
+        "target": 0.23050200419927466,
+        "gap_pts": 1.6674701280487896,
+        "gap_to_best_pts": 6.738383122287825,
+        "rank": 3,
+        "of": 7
+      },
+      "operating_margin_pct": {
+        "median": 0.03993897231911228,
+        "p25": 0.037807397693750536,
+        "p75": 0.049139218790916976,
+        "best_quartile": 0.049139218790916976,
+        "n": 6,
+        "min": 0.012801235420815215,
+        "max": 0.08515954213416582,
+        "peers": {
+          "WMT": 0.041820733829433104,
+          "COST": 0.03772412665540356,
+          "KR": 0.012801235420815215,
+          "DG": 0.05157871377807827,
+          "DLTR": 0.08515954213416582,
+          "BJ": 0.03805721080879146
+        },
+        "target": 0.048835655659477,
+        "gap_pts": 0.8896683340364718,
+        "gap_to_best_pts": -0.03035631314399767,
+        "rank": 3,
+        "of": 7
+      },
+      "sbc_pct": {
+        "median": 0.002616978575750708,
+        "p25": 0.002155331184667152,
+        "p75": 0.003102011186096847,
+        "best_quartile": 0.002155331184667152,
+        "n": 6,
+        "min": 0.001063383048184121,
+        "max": 0.00505214095515331,
+        "peers": {
+          "WMT": 0.00505214095515331,
+          "COST": 0.003124602612313114,
+          "KR": 0.001063383048184121,
+          "DG": 0.002140534831538413,
+          "DLTR": 0.003034236907448047,
+          "BJ": 0.0021997202440533687
+        },
+        "target": 0.0026818095056308456,
+        "gap_pts": 0.006483092988013783,
+        "gap_to_best_pts": 0.05264783209636935,
+        "rank": 4,
+        "of": 7
+      }
+    },
+    "p1": {
+      "cost_of_revenue_pct": {
+        "median": 0.7622240337644479,
+        "p25": 0.715941528312539,
+        "p75": 0.8055288863178791,
+        "best_quartile": 0.715941528312539,
+        "n": 6,
+        "min": 0.6419262166851551,
+        "max": 0.8738666865786608,
+        "peers": {
+          "WMT": 0.7514893866972107,
+          "COST": 0.8738666865786608,
+          "KR": 0.7729586808316851,
+          "DG": 0.7040922421843152,
+          "DLTR": 0.6419262166851551,
+          "BJ": 0.8163856214799439
+        },
+        "target": 0.7178837527916971,
+        "gap_pts": -4.434028097275078,
+        "gap_to_best_pts": 0.194222447915815,
+        "rank": 5,
+        "of": 7
+      },
+      "gross_margin_pct": {
+        "median": 0.23777596623555214,
+        "p25": 0.19447111368212083,
+        "p75": 0.2840584716874609,
+        "best_quartile": 0.2840584716874609,
+        "n": 6,
+        "min": 0.12613331342133915,
+        "max": 0.35807378331484485,
+        "peers": {
+          "WMT": 0.24851061330278934,
+          "COST": 0.12613331342133915,
+          "KR": 0.22704131916831494,
+          "DG": 0.2959077578156848,
+          "DLTR": 0.35807378331484485,
+          "BJ": 0.18361437852005613
+        },
+        "target": 0.28211624720830286,
+        "gap_pts": 4.434028097275072,
+        "gap_to_best_pts": -0.1942224479158039,
+        "rank": 3,
+        "of": 7
+      },
+      "sga_pct": {
+        "median": 0.20541421617216238,
+        "p25": 0.1445669366461605,
+        "p75": 0.25370198118265036,
+        "best_quartile": 0.1445669366461605,
+        "n": 5,
+        "min": 0.08964327400345054,
+        "max": 0.2749040020479563,
+        "peers": {
+          "WMT": 0.20541421617216238,
+          "COST": 0.08964327400345054,
+          "DG": 0.25370198118265036,
+          "DLTR": 0.2749040020479563,
+          "BJ": 0.1445669366461605
+        },
+        "target": 0.20615393277405553,
+        "gap_pts": 0.07397166018931478,
+        "gap_to_best_pts": 6.158699612789503,
+        "rank": 3,
+        "of": 6
+      },
+      "other_opex_pct": {
+        "median": 0.0,
+        "p25": 0.0,
+        "p75": 0.0,
+        "best_quartile": 0.0,
+        "n": 6,
+        "min": 0.0,
+        "max": 0.20087953617041523,
+        "peers": {
+          "WMT": 0.0,
+          "COST": 0.0,
+          "KR": 0.20087953617041523,
+          "DG": 0.0,
+          "DLTR": 0.0,
+          "BJ": 0.0
+        },
+        "target": 0.023731771859692583,
+        "gap_pts": 2.3731771859692583,
+        "gap_to_best_pts": 2.3731771859692583,
+        "rank": 2,
+        "of": 7
+      },
+      "opex_pct": {
+        "median": 0.2031468761712888,
+        "p25": 0.1596817148161299,
+        "p75": 0.24163003993002835,
+        "best_quartile": 0.1596817148161299,
+        "n": 6,
+        "min": 0.08964327400345054,
+        "max": 0.2749040020479563,
+        "peers": {
+          "WMT": 0.20541421617216238,
+          "COST": 0.08964327400345054,
+          "KR": 0.20087953617041523,
+          "DG": 0.25370198118265036,
+          "DLTR": 0.2749040020479563,
+          "BJ": 0.14594910769803476
+        },
+        "target": 0.2298857046337481,
+        "gap_pts": 2.6738828462459314,
+        "gap_to_best_pts": 7.020398981761822,
+        "rank": 3,
+        "of": 7
+      },
+      "operating_margin_pct": {
+        "median": 0.03993552372752791,
+        "p25": 0.036783847268921754,
+        "p75": 0.04287374200622884,
+        "best_quartile": 0.04287374200622884,
+        "n": 6,
+        "min": 0.026161782997899716,
+        "max": 0.08316978126688852,
+        "peers": {
+          "WMT": 0.04309639713062696,
+          "COST": 0.036490039417888566,
+          "KR": 0.026161782997899716,
+          "DG": 0.0422057766330345,
+          "DLTR": 0.08316978126688852,
+          "BJ": 0.03766527082202132
+        },
+        "target": 0.052230542574554735,
+        "gap_pts": 1.2295018847026822,
+        "gap_to_best_pts": 0.9356800568325891,
+        "rank": 2,
+        "of": 7
+      },
+      "sbc_pct": {
+        "median": 0.002773071830109546,
+        "p25": 0.0016675838848099777,
+        "p75": 0.0038533114106900903,
+        "best_quartile": 0.0016675838848099777,
+        "n": 6,
+        "min": 0.0011894809105306445,
+        "max": 0.0060812924879824785,
+        "peers": {
+          "WMT": 0.004066168858344897,
+          "COST": 0.0032147390677256704,
+          "KR": 0.0011894809105306445,
+          "DG": 0.001446310315582163,
+          "DLTR": 0.0060812924879824785,
+          "BJ": 0.0023314045924934215
+        },
+        "target": 0.002852692228290449,
+        "gap_pts": 0.007962039818090304,
+        "gap_to_best_pts": 0.11851083434804713,
+        "rank": 4,
+        "of": 7
+      }
+    },
+    "p2": {
+      "cost_of_revenue_pct": {
+        "median": 0.7669386218689538,
+        "p25": 0.7118994017301117,
+        "p75": 0.8075976041263521,
+        "best_quartile": 0.7118994017301117,
+        "n": 6,
+        "min": 0.6412809648950307,
+        "max": 0.8774031119732552,
+        "peers": {
+          "WMT": 0.7562460945033751,
+          "COST": 0.8774031119732552,
+          "KR": 0.7776311492345324,
+          "DG": 0.6971171708056907,
+          "DLTR": 0.6412809648950307,
+          "BJ": 0.8175864224236253
+        },
+        "target": 0.7245745354336574,
+        "gap_pts": -4.236408643529643,
+        "gap_to_best_pts": 1.2675133703545671,
+        "rank": 5,
+        "of": 7
+      },
+      "gross_margin_pct": {
+        "median": 0.23306137813104627,
+        "p25": 0.1924023958736479,
+        "p75": 0.2881005982698882,
+        "best_quartile": 0.2881005982698882,
+        "n": 6,
+        "min": 0.12259688802674484,
+        "max": 0.3587190351049693,
+        "peers": {
+          "WMT": 0.2437539054966249,
+          "COST": 0.12259688802674484,
+          "KR": 0.22236885076546764,
+          "DG": 0.3028828291943093,
+          "DLTR": 0.3587190351049693,
+          "BJ": 0.18241357757637466
+        },
+        "target": 0.27542546456634265,
+        "gap_pts": 4.2364086435296375,
+        "gap_to_best_pts": -1.267513370354556,
+        "rank": 3,
+        "of": 7
+      },
+      "sga_pct": {
+        "median": 0.2020767598842816,
+        "p25": 0.1413469356951776,
+        "p75": 0.23965723420806823,
+        "best_quartile": 0.1413469356951776,
+        "n": 5,
+        "min": 0.08910809360683479,
+        "max": 0.2529750731477674,
+        "peers": {
+          "WMT": 0.2020767598842816,
+          "COST": 0.08910809360683479,
+          "DG": 0.23965723420806823,
+          "DLTR": 0.2529750731477674,
+          "BJ": 0.1413469356951776
+        },
+        "target": 0.19981007708635906,
+        "gap_pts": -0.22666827979225257,
+        "gap_to_best_pts": 5.846314139118148,
+        "rank": 4,
+        "of": 6
+      },
+      "other_opex_pct": {
+        "median": 0.0,
+        "p25": 0.0,
+        "p75": 0.0,
+        "best_quartile": 0.0,
+        "n": 6,
+        "min": 0.0,
+        "max": 0.20173421577056633,
+        "peers": {
+          "WMT": 0.0,
+          "COST": 0.0,
+          "KR": 0.20173421577056633,
+          "DG": 0.0,
+          "DLTR": 0.0,
+          "BJ": 0.0
+        },
+        "target": 0.022483521394257626,
+        "gap_pts": 2.2483521394257626,
+        "gap_to_best_pts": 2.2483521394257626,
+        "rank": 2,
+        "of": 7
+      },
+      "opex_pct": {
+        "median": 0.20190548782742396,
+        "p25": 0.15718095984395036,
+        "p75": 0.23026211562712157,
+        "best_quartile": 0.15718095984395036,
+        "n": 6,
+        "min": 0.08910809360683479,
+        "max": 0.2529750731477674,
+        "peers": {
+          "WMT": 0.2020767598842816,
+          "COST": 0.08910809360683479,
+          "KR": 0.20173421577056633,
+          "DG": 0.23965723420806823,
+          "DLTR": 0.2529750731477674,
+          "BJ": 0.1423298745350784
+        },
+        "target": 0.2222935984806167,
+        "gap_pts": 2.0388110653192735,
+        "gap_to_best_pts": 6.511263863666633,
+        "rank": 3,
+        "of": 7
+      },
+      "operating_margin_pct": {
+        "median": 0.0408804243268198,
+        "p25": 0.0351375215752566,
+        "p75": 0.05783848264276663,
+        "best_quartile": 0.05783848264276663,
+        "n": 6,
+        "min": 0.020634634994901327,
+        "max": 0.10574396195720186,
+        "peers": {
+          "WMT": 0.0416771456123433,
+          "COST": 0.033488794419910026,
+          "KR": 0.020634634994901327,
+          "DG": 0.06322559498624107,
+          "DLTR": 0.10574396195720186,
+          "BJ": 0.0400837030412963
+        },
+        "target": 0.05313186608572599,
+        "gap_pts": 1.225144175890619,
+        "gap_to_best_pts": -0.47066165570406393,
+        "rank": 3,
+        "of": 7
+      },
+      "sbc_pct": {
+        "median": 0.002574314110311066,
+        "p25": 0.0014943849405860802,
+        "p75": 0.00322061624073704,
+        "best_quartile": 0.0014943849405860802,
+        "n": 6,
+        "min": 0.0011463686108278514,
+        "max": 0.004546781796187377,
+        "peers": {
+          "WMT": 0.0032293153326904533,
+          "COST": 0.0031945189648768003,
+          "KR": 0.0011463686108278514,
+          "DG": 0.001341143502199663,
+          "DLTR": 0.004546781796187377,
+          "BJ": 0.001954109255745332
+        },
+        "target": 0.0023367966335232563,
+        "gap_pts": -0.02375174767878098,
+        "gap_to_best_pts": 0.08424116929371761,
+        "rank": 4,
+        "of": 7
+      }
+    }
+  },
+  "sizing": {
+    "revenue_usd": 104780000000.0,
+    "lines": {
+      "cost_of_revenue": {
+        "bucket": "Cost of revenue",
+        "sized": true,
+        "share": 0.3,
+        "target_pct": 0.7206623401412483,
+        "median_pct": 0.758861712456089,
+        "best_pct": 0.7077262732867833,
+        "gap_pts": -3.819937231484072,
+        "note": "at or below the peer median, so there is no gap to size"
+      },
+      "sga": {
+        "bucket": "SG&A, combined",
+        "sized": true,
+        "share": 0.5,
+        "target_pct": 0.20552586371444934,
+        "median_pct": 0.20744626403781463,
+        "best_pct": 0.14697006712036206,
+        "gap_pts": -0.19204003233652955,
+        "note": "at or below the peer median, so there is no gap to size"
+      },
+      "other_opex": {
+        "bucket": "Other operating items",
+        "sized": false,
+        "share": 0.0,
+        "target_pct": 0.024976140484825347,
+        "median_pct": 0.0,
+        "best_pct": 0.0,
+        "gap_pts": 2.497614048482535,
+        "note": "not sized on day one (see method/sizing.md)"
+      }
+    },
+    "total_conservative_usd": 0.0,
+    "total_stretch_usd": 0.0
+  },
+  "flags": [
+    {
+      "type": "other_items",
+      "ticker": "TGT",
+      "detail": "2.5% of revenue sits in operating lines outside the taxonomy (for example amortization or restructuring)"
+    },
+    {
+      "type": "other_items",
+      "ticker": "KR",
+      "detail": "22.0% of revenue sits in operating lines outside the taxonomy (for example amortization or restructuring)"
+    },
+    {
+      "type": "note",
+      "ticker": "KR",
+      "detail": "no standard tag for SG&A (the company may use its own), so those costs fall into other operating items"
+    },
+    {
+      "type": "note",
+      "ticker": "KR",
+      "detail": "cost of revenue excludes depreciation, so its gross margin is not strictly like-for-like"
+    },
+    {
+      "type": "combined_mode",
+      "ticker": "TGT, WMT, COST, KR, DG, DLTR, BJ",
+      "detail": "do not report sales and marketing and G&A separately, so everyone is compared on combined SG&A"
+    }
+  ],
+  "meta": {
+    "target": "TGT",
+    "peers": [
+      "BJ",
+      "COST",
+      "DG",
+      "DLTR",
+      "KR",
+      "WMT"
+    ],
+    "years": 3,
+    "shares": {
+      "cost_of_revenue": 0.3,
+      "sga": 0.5,
+      "other_opex": 0.0
+    },
+    "method_version": "1.0.0",
+    "engine_version": "0.1.0",
+    "as_of": null,
+    "accessions": [
+      "0000027419-26-000016",
+      "0000104169-25-000021",
+      "0000104169-26-000055",
+      "0000909832-25-000101",
+      "0000909832-26-000093",
+      "0000935703-25-000015",
+      "0000935703-26-000025",
+      "0001104659-26-032325",
+      "0001104659-26-037723",
+      "0001531152-25-000013",
+      "0001531152-26-000007",
+      "0001558370-25-003413",
+      "0001558370-25-004267"
+    ],
+    "run_id": "fcf4a9b42083",
+    "plugin_version": "0.1.0",
+    "generated_at": "2026-12-04T19:43:06Z",
+    "seconds": 0.63,
+    "sec_requests": 0
+  },
+  "reports": {
+    "html": "/home/claude/dayone-data/runs/fcf4a9b42083/report.html",
+    "xlsx": "/home/claude/dayone-data/runs/fcf4a9b42083/benchmark.xlsx"
+  }
+}

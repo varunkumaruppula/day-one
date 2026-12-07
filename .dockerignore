@@ -1,0 +1,8 @@
+.venv
+.git
+tests
+evals
+examples
+results
+scripts
+*.zip
