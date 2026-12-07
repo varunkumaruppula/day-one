@@ -1,5 +1,7 @@
 # Day-One Cost Diagnostic
 
+[![ci](https://github.com/varunkumaruppula/day-one/actions/workflows/ci.yml/badge.svg)](https://github.com/varunkumaruppula/day-one/actions/workflows/ci.yml)
+
 A Claude plugin and MCP server that turns a company name into a sourced, day-one cost
 diagnostic built from SEC filings, and checks every number before a person reads it.
 
