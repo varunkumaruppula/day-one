@@ -1,0 +1,4 @@
+crm_from_run.pptx: 3 slides, 13 numbers, 0 errors, 0 warnings
+
+
+Passed.

@@ -1,0 +1,23 @@
+pass  classify 1                         expected ceo_change, got ceo_change
+pass  classify 2                         expected cfo_change, got cfo_change
+pass  classify 3                         expected other_top_change, got other_top_change
+pass  classify 4                         expected cfo_change, got cfo_change
+pass  classify 5                         expected None, got None
+pass  classify 6                         expected None, got None
+pass  classify 7                         expected None, got None
+pass  classify 8                         expected other_top_change, got other_top_change
+pass  classify 9                         expected ceo_change, got ceo_change
+pass  classify 10                        expected other_top_change, got other_top_change
+pass  deck planted errors                missed [], extra []
+pass  memo passes                        0 problems
+pass  planted number fails               1 problems found
+pass  hand check                         224 of 224 matched
+pass  intake problems                    checks ['credit', 'duplicate', 'tie', 'unmapped'], untied ['ga', 'operating_income']
+pass  value flags                        all match
+pass  radar WDAY has ceo_change          ceo_change, impairment, repeat_restructuring, restructuring
+pass  radar HUBS has ceo_change          ceo_change, cost_gap, restructuring, weak_track_record
+pass  radar ADBE has cfo_change          ceo_change, cfo_change, margin_fall
+pass  radar CRM lacks ceo_change         other_top_change
+
+Leadership classifier: precision 100%, recall 100% on 10 sentences
+Gate: 20 of 20 passed

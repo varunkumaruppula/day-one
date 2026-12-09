@@ -1,0 +1,12 @@
+3/3  ADSK  hits per 10k   1.5, covers: emissions_targets, scope3, climate_risk
+2/3  WDAY  hits per 10k   0.9, covers: emissions_targets, climate_risk
+1/3  INTU  hits per 10k   0.9, covers: climate_risk
+1/3  CRM   hits per 10k   0.8, covers: climate_risk
+1/3  NOW   hits per 10k   0.8, covers: climate_risk
+1/3  HUBS  hits per 10k   0.8, covers: climate_risk
+1/3  ADBE  hits per 10k   0.2, covers: climate_risk
+0/3  DDOG  hits per 10k   0.0, covers: none
+
+Scanner 'climate' from method/scanners.md. A topic is covered when the latest 10-K has a matching sentence; hits show how much it is discussed, not how well a company does it.
+
+Study 47c540d11750 saved.

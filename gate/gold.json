@@ -1,0 +1,48 @@
+{
+  "about": "Known answers every Day-One tool must reproduce before a release. Sentences in 'classify' are made up (names invented) or verbatim from public 8-Ks. Files are in this repo, so the gate runs offline.",
+  "classify": [
+    {"sentence": "On May 4, 2026, the Board appointed Jane Doe, the Company's current Chief Operating Officer, as President and Chief Executive Officer, effective June 1, 2026.", "expected": "ceo_change"},
+    {"sentence": "On June 8, 2026, John Roe notified the Company of his decision to resign as Chief Financial Officer, effective June 15, 2026.", "expected": "cfo_change"},
+    {"sentence": "On August 5, 2026, the Company announced that John Roe has decided to step down from his role as President and Chief Customer Officer, and will serve as Special Advisor to the Chief Executive Officer through 2027.", "expected": "other_top_change"},
+    {"sentence": "On May 1, 2026, John Roe, the Company's Chief Financial Officer, informed the Company of his intention to retire later this year.", "expected": "cfo_change"},
+    {"sentence": "On May 1, 2026, the Company appointed Jane Doe as Executive Vice President, Sales, reporting to the Chief Executive Officer of the Company.", "expected": null},
+    {"sentence": "On May 1, 2026, Jane Doe, the Company's Chief Financial Officer, was appointed as a member of the Board of Directors of the Company.", "expected": null},
+    {"sentence": "On April 2, 2026, the Committee approved an amended severance policy for the Chief Executive Officer in connection with a qualifying termination.", "expected": null},
+    {"sentence": "On May 1, 2026, the Board named Jane Doe Chief Operating Officer of the Company, effective June 1, 2026.", "expected": "other_top_change"},
+    {"sentence": "On February 6, 2026, the Board of Directors (the “Board”) of Workday, Inc. (“Workday”) appointed Aneel Bhusri, Workday’s co-founder and Executive Chair, as Chief Executive Officer (“CEO”) of Workday, effective February 6, 2026 (the “Effective Date”).", "expected": "ceo_change"},
+    {"sentence": "On August 5, 2026, Salesforce, Inc. (the “Company”) announced that Srini Tallapragada has decided to step down from his role as President and Chief Engineering and Customer Success Officer of the Company, effective August 6, 2026, and will transition to serve the Company as Special Advisor to the Chief Executive Officer through August 6, 2027.", "expected": "other_top_change"}
+  ],
+  "deck": {
+    "file": "examples/deckproof/sample_deck.pptx",
+    "sources": "examples/deckproof/sample_sources.csv",
+    "expected": [[2, "growth", "error"], [3, "total", "error"], [4, "consistency", "error"], [4, "source", "warning"], [4, "source", "error"], [5, "total", "error"]]
+  },
+  "memo": {
+    "run": "examples/crm/benchmark.json",
+    "evidence": "examples/crm/evidence",
+    "file": "examples/crm/memo.md",
+    "plant": {"from": "6.6 points [r:stats.p0.sm_pct.gap_pts]", "to": "7.6 points [r:stats.p0.sm_pct.gap_pts]"}
+  },
+  "crosscheck": {"file": "examples/crm/crosscheck.json", "min_match": 1.0},
+  "intake": {
+    "trial_balance": "examples/intake/trial_balance.csv",
+    "reported": "examples/intake/reported_pl.csv",
+    "expected_checks": ["credit", "duplicate", "tie", "unmapped"],
+    "expected_untied": ["ga", "operating_income"]
+  },
+  "value": {
+    "tracker": "examples/value/initiatives.csv",
+    "actuals": "examples/value/actuals.csv",
+    "as_of": "2026-12-07",
+    "expected_flags": {"G2": ["late", "stalled"], "P2": ["under-delivering"], "S3": ["booked early"], "P1": []}
+  },
+  "radar": {
+    "file": "examples/software-radar/radar.json",
+    "expected": [
+      {"ticker": "WDAY", "has": "ceo_change"},
+      {"ticker": "HUBS", "has": "ceo_change"},
+      {"ticker": "ADBE", "has": "cfo_change"},
+      {"ticker": "CRM", "lacks": "ceo_change"}
+    ]
+  }
+}

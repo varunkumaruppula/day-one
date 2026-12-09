@@ -1,0 +1,14 @@
+MADE-UP EXAMPLE VALUES FOR A DEMO. These are not estimates and have no source; an expert replaces them before any client use.
+
+Customer support                   cost_of_revenue  $     278M to $     927M
+Service delivery operations        cost_of_revenue  $      93M to $     371M
+Sales operations and admin         sm               $     287M to $     753M
+Marketing content and campaigns    sm               $     287M to $   1,148M
+Software engineering               rd               $     240M to $     719M
+Testing and quality                rd               $     120M to $     360M
+Finance and accounting             ga               $     120M to $     360M
+HR and recruiting                  ga               $      45M to $     135M
+Legal and compliance               ga               $      15M to $      75M
+Procurement                        ga               $      22M to $      90M
+
+Total $1,507M to $4,937M (3.6% to 11.9% of revenue)

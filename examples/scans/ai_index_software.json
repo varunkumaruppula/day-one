@@ -1,0 +1,267 @@
+{
+  "scanner": "ai_index",
+  "companies": [
+    {
+      "ticker": "HUBS",
+      "name": "HUBSPOT INC",
+      "report": {
+        "accn": "0001193125-26-046646",
+        "filed": "2026-02-11",
+        "form": "10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1404655/000119312526046646/hubs-20251231.htm",
+        "words": 65539
+      },
+      "ai_hits": 171,
+      "ai_per_10k_words": 26.091334930346818,
+      "agent_hits": 12,
+      "rd_share_change_pts": 0.46766899358123837,
+      "quotes": {
+        "talk": [
+          "the impact of competition in our industry and innovation by our competitors, including as a result of new or better use of evolving artificial intelligence (\u201cAI\u201d) technologies;",
+          "our anticipated areas of investments, including sales and marketing, research and development, including with respect to AI and machine learning, customer service and support, data center infrastructure and service capabilities, and expectations relating to such investments;"
+        ],
+        "agents": [
+          "We provide an agentic customer platform that helps marketing, sales, and customer service teams drive business growth.",
+          "Our AI agents extend the platform with AI teammates that do real work, like researching accounts, enriching data, answering support questions, and qualifying leads."
+        ]
+      },
+      "core_vs_others_pts": -2.8210392602998953,
+      "ranks": {
+        "talk": 0.7142857142857143,
+        "agents": 0.42857142857142855,
+        "invest": 1.0,
+        "cost": 0.7142857142857143
+      },
+      "index": 71.42857142857143
+    },
+    {
+      "ticker": "NOW",
+      "name": "ServiceNow, Inc.",
+      "report": {
+        "accn": "0001373715-26-000007",
+        "filed": "2026-01-29",
+        "form": "10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000007/now-20251231.htm",
+        "words": 52093
+      },
+      "ai_hits": 146,
+      "ai_per_10k_words": 28.026798226249205,
+      "agent_hits": 32,
+      "rd_share_change_pts": -1.3837763358221982,
+      "quotes": {
+        "talk": [
+          "ServiceNow delivers solutions that help public and private organizations govern, secure and manage artificial intelligence and digitalize and streamline workflows to drive collaboration, productivity and better experiences across the enterprise.",
+          "We offer an innovative suite of products, including AI-powered applications, and services designed to automate workflows, integrate systems and empower employees, regardless of existing systems, cloud environments or collaboration tools."
+        ],
+        "agents": [
+          "Additionally, organizations can choose to rapidly deploy thousands of out-of-the-box ServiceNow AI agents, integrate AI agents built into third-party applications, or create custom AI agents on our Platform using natural language.",
+          "These options allow for flexible AI agent workflow orchestration in a wide range of use cases, making AI agents accessible to users with varying technical expertise."
+        ]
+      },
+      "core_vs_others_pts": -3.307713997677153,
+      "ranks": {
+        "talk": 0.8571428571428571,
+        "agents": 0.8571428571428571,
+        "invest": 0.2857142857142857,
+        "cost": 0.8571428571428571
+      },
+      "index": 71.42857142857142
+    },
+    {
+      "ticker": "CRM",
+      "name": "Salesforce, Inc.",
+      "report": {
+        "accn": "0001108524-26-000060",
+        "filed": "2026-03-02",
+        "form": "10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000060/crm-20260131.htm",
+        "words": 60754
+      },
+      "ai_hits": 147,
+      "ai_per_10k_words": 24.195937716035157,
+      "agent_hits": 39,
+      "rd_share_change_pts": 0.35762187012052526,
+      "quotes": {
+        "talk": [
+          "Our artificial intelligence (\u201cAI\u201d) powered Agentforce 360 Platform unites our offerings \u2014 spanning sales, service, marketing, commerce, collaboration, data management, integration, analytics, IT service, industry verticals and more \u2014 on a single, intelligent platform for trusted enterprise execution.",
+          "With this single source of customer truth powering agents, teams can be more responsive, productive and efficient and deliver AI-powered, personalized and automated experiences across every channel."
+        ],
+        "agents": [
+          "Salesforce, Inc. (\u201cSalesforce,\u201d the \u201cCompany,\u201d \u201cwe\u201d or \u201cour\u201d) is a global leader in customer relationship management (\u201cCRM\u201d) technology, helping organizations of any size become agentic enterprises.",
+          "With Agentforce, the agentic layer of the Agentforce 360 Platform, our customers can build and deploy always-on digital labor for employees and customers, leveraging autonomous AI agents across business functions that aim to increase productivity, lower costs and drive operational efficiencies."
+        ]
+      },
+      "core_vs_others_pts": 1.9869361086002129,
+      "ranks": {
+        "talk": 0.42857142857142855,
+        "agents": 1.0,
+        "invest": 0.8571428571428571,
+        "cost": 0.2857142857142857
+      },
+      "index": 64.28571428571428
+    },
+    {
+      "ticker": "ADBE",
+      "name": "ADOBE INC.",
+      "report": {
+        "accn": "0000796343-26-000003",
+        "filed": "2026-01-15",
+        "form": "10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm",
+        "words": 51463
+      },
+      "ai_hits": 195,
+      "ai_per_10k_words": 37.89130054602336,
+      "agent_hits": 18,
+      "rd_share_change_pts": 0.17178693543696832,
+      "quotes": {
+        "talk": [
+          "In the artificial intelligence (\u201cAI\u201d) era, we are harnessing the power of AI across our solutions by bringing together our commercially safe first-party and leading partner AI models best suited for the job; deploying conversational and agentic capabilities across offerings; ensuring ubiquity on all surfaces; delivering trusted and secure solutions; and expanding our global presence.",
+          "We power the entire content workflow with Adobe\u2019s AI platform, which offers customers brand safety, compliance, intellectual property protection, and reliability."
+        ],
+        "agents": [
+          "In the artificial intelligence (\u201cAI\u201d) era, we are harnessing the power of AI across our solutions by bringing together our commercially safe first-party and leading partner AI models best suited for the job; deploying conversational and agentic capabilities across offerings; ensuring ubiquity on all surfaces; delivering trusted and secure solutions; and expanding our global presence.",
+          "They require seamless collaboration capabilities, powerful ideation tools, conversational and agentic AI solutions and flexible access to web, mobile, and desktop applications to meet the growing demand for high-quality, personalized content in a fast-paced digital economy."
+        ]
+      },
+      "core_vs_others_pts": 3.307259106873484,
+      "ranks": {
+        "talk": 1.0,
+        "agents": 0.5714285714285714,
+        "invest": 0.7142857142857143,
+        "cost": 0.0
+      },
+      "index": 57.14285714285714
+    },
+    {
+      "ticker": "WDAY",
+      "name": "Workday, Inc.",
+      "report": {
+        "accn": "0001327811-26-000014",
+        "filed": "2026-03-06",
+        "form": "10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1327811/000132781126000014/wday-20260131.htm",
+        "words": 54769
+      },
+      "ai_hits": 140,
+      "ai_per_10k_words": 25.561905457466818,
+      "agent_hits": 24,
+      "rd_share_change_pts": -5.897587018990808,
+      "quotes": {
+        "talk": [
+          "Workday is the enterprise AI platform for managing people, money, and agents.",
+          "Workday provides more than 11,500 organizations with cloud solutions powered by artificial intelligence (\u201cAI\u201d) to help solve some of today\u2019s most complex business challenges, including supporting and empowering their workforce, managing their finances and spend in an ever-changing environment, and planning for the unexpected."
+        ],
+        "agents": [
+          "As organizations face changing conditions, we believe the need for an intuitive, open, scalable, and secure platform that provides unified management of human resources (\u201cHR\u201d), finances, AI agents, suppliers, and planning is more important than ever.",
+          "In fiscal 2026, we introduced new Workday AI agents to accelerate hiring, enhance frontline worker experiences, simplify financial processes, and improve employee information access."
+        ]
+      },
+      "core_vs_others_pts": -5.112988191811485,
+      "ranks": {
+        "talk": 0.5714285714285714,
+        "agents": 0.7142857142857143,
+        "invest": 0.0,
+        "cost": 1.0
+      },
+      "index": 57.14285714285714
+    },
+    {
+      "ticker": "INTU",
+      "name": "INTUIT INC.",
+      "report": {
+        "accn": "0000896878-26-000037",
+        "filed": "2026-09-09",
+        "form": "10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687826000037/intu-20260731.htm",
+        "words": 64361
+      },
+      "ai_hits": 111,
+      "ai_per_10k_words": 17.24646913503519,
+      "agent_hits": 11,
+      "rd_share_change_pts": -1.1708726632117168,
+      "quotes": {
+        "talk": [
+          "\u2022our expectation that we will continue to invest significant resources in our product development, marketing and sales capabilities, including products and services incorporating artificial intelligence;",
+          "Serving approximately 93 million consumers, small and mid-market businesses, and accountants worldwide, Intuit\u2019s platform brings the power of artificial intelligence (AI) and human intelligence together to fuel customers\u2019 success."
+        ],
+        "agents": [
+          "\u2022Deliver done-for-you experiences: We will address our customers\u2019 biggest pain points through a virtual team of AI agents and AI-enabled human experts that deliver done-for-you experiences, with customers in control.",
+          "In fiscal 2026, we scaled a transformative set of AI agents that are dramatically improving how businesses run and grow."
+        ]
+      },
+      "core_vs_others_pts": 1.0838148976014432,
+      "ranks": {
+        "talk": 0.2857142857142857,
+        "agents": 0.2857142857142857,
+        "invest": 0.42857142857142855,
+        "cost": 0.42857142857142855
+      },
+      "index": 35.71428571428571
+    },
+    {
+      "ticker": "DDOG",
+      "name": "Datadog, Inc.",
+      "report": {
+        "accn": "0001628280-26-008819",
+        "filed": "2026-02-18",
+        "form": "10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026008819/ddog-20251231.htm",
+        "words": 57867
+      },
+      "ai_hits": 61,
+      "ai_per_10k_words": 10.541413931947398,
+      "agent_hits": 0,
+      "rd_share_change_pts": -0.03836342651622471,
+      "quotes": {
+        "talk": [
+          "Datadog is the AI-powered observability and security platform for cloud applications.",
+          "And they are increasingly adopting AI capabilities as part of this transformation."
+        ],
+        "agents": []
+      },
+      "core_vs_others_pts": 3.0086534316935314,
+      "ranks": {
+        "talk": 0.14285714285714285,
+        "agents": 0.07142857142857142,
+        "invest": 0.5714285714285714,
+        "cost": 0.14285714285714285
+      },
+      "index": 23.21428571428571
+    },
+    {
+      "ticker": "ADSK",
+      "name": "Autodesk, Inc.",
+      "report": {
+        "accn": "0000769397-26-000015",
+        "filed": "2026-03-03",
+        "form": "10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/769397/000076939726000015/adsk-20260131.htm",
+        "words": 61494
+      },
+      "ai_hits": 53,
+      "ai_per_10k_words": 8.618727030279377,
+      "agent_hits": 0,
+      "rd_share_change_pts": -2.17681624943053,
+      "quotes": {
+        "talk": [
+          "We dedicate considerable technical and financial resources to research and development to deliver additional automation and insights to our customers through artificial intelligence (\u201cAI\u201d), machine learning, and generative design, which increase efficiency and sustainability and reduce waste.",
+          "Disruptive technologies such as machine learning and other AI technologies may significantly alter the market for our products in unpredictable ways and reduce customer demand."
+        ],
+        "agents": []
+      },
+      "core_vs_others_pts": -1.0838148976014432,
+      "ranks": {
+        "talk": 0.0,
+        "agents": 0.07142857142857142,
+        "invest": 0.14285714285714285,
+        "cost": 0.5714285714285714
+      },
+      "index": 19.642857142857142
+    }
+  ],
+  "note": "Talk = AI words per 10,000 words of the latest 10-K. Agents = mentions of AI agents. Invest = change in R&D as a share of revenue over two years. Cost = change in core cost against the others' median (a fall ranks higher). Each is ranked in the set from 0 to 1; the index is the weighted average times 100. It measures what companies say and spend, not what AI delivers.",
+  "notes": [],
+  "untrusted_text": true,
+  "study_id": "c1fb2c0770a1"
+}

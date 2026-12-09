@@ -11,7 +11,27 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 DERIVED_NAMES = {"other_opex": "Other operating items", "opex": "Total operating expenses"}
-METHOD_SECTIONS = ("taxonomy", "sizing", "peers", "hypotheses", "data_requests", "interview_guide")
+METHOD_SECTIONS = (
+    "taxonomy",
+    "sizing",
+    "peers",
+    "hypotheses",
+    "data_requests",
+    "interview_guide",
+    "radar",
+    "proof",
+    "value",
+    "kickoff",
+    "levers",
+    "intake",
+    "stake",
+    "baseline",
+    "meeting",
+    "scanners",
+    "synergy",
+    "gate",
+    "tenders",
+)
 
 
 @dataclass(frozen=True)

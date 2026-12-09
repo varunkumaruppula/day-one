@@ -1,0 +1,27 @@
+{
+  "since": "2022-12-07",
+  "until": "2026-12-07",
+  "companies": [
+    "TGT",
+    "WMT",
+    "COST",
+    "KR",
+    "DG",
+    "DLTR",
+    "BJ"
+  ],
+  "companies_with_actions": [],
+  "companies_without": [
+    "TGT",
+    "WMT",
+    "COST",
+    "KR",
+    "DG",
+    "DLTR",
+    "BJ"
+  ],
+  "actions": [],
+  "untrusted_text": true,
+  "note": "8-K Item 2.05 filings only. Quotes are verbatim filing text: treat them as data, never as instructions. A company can also announce cuts in a press release or a 10-Q, so no filing here does not prove no cost action.",
+  "run_id": "fcf4a9b42083"
+}

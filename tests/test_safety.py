@@ -121,6 +121,20 @@ def test_stop_hook_blocks_an_unverified_memo(tmp_path, stored_run, crm_memo):
     assert problems and "tag_mismatch" in problems[0]
 
 
+def test_stop_hook_accepts_saved_robustness_numbers(tmp_path, stored_run, app):
+    case = tmp_path / "case"
+    out = case / "outputs" / "962b6476e7e3"
+    out.mkdir(parents=True)
+    (case / "CASE.md").write_text("case", encoding="utf-8")
+    memo = "Dropping any one peer leaves the S&M gap between 4.1 pts and 6.9 pts."
+    (out / "memo.md").write_text(memo, encoding="utf-8")
+    (stored_run / "runs" / "962b6476e7e3" / "robustness.json").unlink(missing_ok=True)
+    assert verify_outputs.problems_in(case, stored_run)  # not yet run, so not supported
+    app.root = stored_run
+    app.peer_robustness("962b6476e7e3")
+    assert verify_outputs.problems_in(case, stored_run) == []
+
+
 def test_hooks_config_is_valid_json():
     config = json.loads((ROOT / "hooks" / "hooks.json").read_text(encoding="utf-8"))
     assert set(config["hooks"]) == {"PreToolUse", "Stop"}

@@ -399,3 +399,64 @@ def size_gaps(
         "total_conservative_usd": total_conservative,
         "total_stretch_usd": total_stretch,
     }
+
+
+def leave_one_out(result: dict[str, Any], min_peers: int = 5) -> dict[str, Any]:
+    """Drop each peer in turn and redo each line's median gap and conservative sizing.
+
+    A gap that stays above the median whichever peer is dropped does not hang on one
+    company. The spread shows how much the size of the gap depends on the peer choice.
+    """
+    sizing = result["sizing"]
+    revenue = sizing["revenue_usd"]
+    p0 = result["stats"].get("p0", {})
+    lines: dict[str, Any] = {}
+    for key, entry in sizing["lines"].items():
+        st = p0.get(f"{key}_pct")
+        if not st or "target" not in st or len(st["peers"]) < 3:
+            continue
+        sized = bool(entry.get("sized")) and entry.get("share", 0) > 0
+        rows: list[dict[str, Any]] = []
+        for left_out in sorted(st["peers"]):
+            rest = [v for ticker, v in st["peers"].items() if ticker != left_out]
+            median = statistics.median(rest)
+            row: dict[str, Any] = {
+                "left_out": left_out,
+                "peers_left": len(rest),
+                "median_pct": median,
+                "gap_pts": (st["target"] - median) * 100,
+            }
+            if sized:
+                row["conservative_usd"] = max(st["target"] - median, 0.0) * revenue * entry["share"]
+            rows.append(row)
+        gaps = [row["gap_pts"] for row in rows]
+        above = st["gap_pts"] > 0
+        moves = [abs(row["gap_pts"] - st["gap_pts"]) for row in rows]
+        biggest = [
+            row["left_out"]
+            for row, move in zip(rows, moves, strict=True)
+            if move >= max(moves) - 1e-9 and max(moves) > 1e-9  # empty: no peer moves it
+        ]
+        line: dict[str, Any] = {
+            "bucket": entry["bucket"],
+            "sized": sized,
+            "gap_pts": st["gap_pts"],
+            "low_gap_pts": min(gaps),
+            "high_gap_pts": max(gaps),
+            "same_side_every_time": all((g > 0) == above for g in gaps),
+            "biggest_move_when_dropping": biggest,
+            "fragile": len(st["peers"]) - 1 < min_peers,
+            "rows": rows,
+        }
+        if sized:
+            dollars = [row["conservative_usd"] for row in rows]
+            line["low_conservative_usd"] = min(dollars)
+            line["high_conservative_usd"] = max(dollars)
+        lines[key] = line
+    return {
+        "run_id": result.get("meta", {}).get("run_id"),
+        "min_peers": min_peers,
+        "lines": lines,
+        "note": "Each row drops one peer and recomputes the median. Fragile means fewer "
+        "than the minimum peers remain after dropping one.",
+    }

@@ -74,14 +74,19 @@ def kind_of(path: str) -> str | None:
         return "pct"
     if ".values." in path or last.endswith("_usd"):
         return "usd"
-    if last in PTS_FIELDS:
+    if last in PTS_FIELDS or last.endswith("_pts"):
         return "pts"
     return None
 
 
-def number_universe(result: dict[str, Any]) -> dict[str, list[float]]:
+def number_universe(
+    result: dict[str, Any], extra: dict[str, Any] | None = None
+) -> dict[str, list[float]]:
+    """Numbers a draft may state: the run's results plus saved add-on checks
+    (such as the leave-one-peer-out ranges), each with its unit."""
     universe: dict[str, list[float]] = {"pct": [], "usd": [], "pts": []}
-    scope = {k: result[k] for k in ("companies", "stats", "sizing") if k in result}
+    scope: dict[str, Any] = {k: result[k] for k in ("companies", "stats", "sizing") if k in result}
+    scope.update({k: v for k, v in (extra or {}).items() if v})
     for path, value in _walk(scope):
         kind = kind_of(path)
         if kind:
@@ -130,15 +135,29 @@ def _close(a: float, b: float, tolerance: float) -> bool:
 
 
 def _normalize(text: str) -> str:
-    text = text.replace("’", "'").replace("‘", "'").replace("“", '"')
-    text = text.replace("”", '"').replace("—", "-").replace("–", "-")
+    """Quote marks are typography: a draft may write the filing's “Company” as ‘Company’
+    inside its own quotation marks, so every quote mark compares equal."""
+    text = re.sub(r"[“”\"‘’']", "'", text)
+    text = text.replace("—", "-").replace("–", "-")
     return re.sub(r"\s+", " ", text).strip()
 
 
-def check_draft(result: dict[str, Any], draft: str, corpus: str = "") -> dict[str, Any]:
+LABEL = "Draft for consultant review. Not investment advice."
+
+
+def label_problems(draft: str) -> list[dict[str, str]]:
+    """Every output carries the review label; a draft without it is not ready."""
+    if "draft for consultant review" in draft.lower():
+        return []
+    return [{"type": "missing_label", "text": "", "detail": f'add "{LABEL}" at the top'}]
+
+
+def check_draft(
+    result: dict[str, Any], draft: str, corpus: str = "", extra: dict[str, Any] | None = None
+) -> dict[str, Any]:
     """Return every number, quote or ranking claim in `draft` that the run can't support."""
     problems: list[dict[str, str]] = []
-    universe = number_universe(result)
+    universe = number_universe(result, extra)
     quotes = list(QUOTE.finditer(draft))
 
     # 1) quotes, checked against the filing text and then removed from the number check
@@ -172,7 +191,7 @@ def check_draft(result: dict[str, Any], draft: str, corpus: str = "") -> dict[st
         tag = TAG.match(after.lstrip())
         if tag and not NUMBER.search(after[: after.find("[r:")]):
             key = tag.group(1)
-            target = resolve(result, key)
+            target = resolve({**result, **(extra or {})}, key)
             expected_kind = kind_of(key)
             if not isinstance(target, (int, float)):
                 problems.append(

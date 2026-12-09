@@ -1,0 +1,12 @@
+CRM, fiscal year to 2026-01-31
+
+Cost (a year):           $2.14B to $2.94B
+Working capital (once):  $1.36B to $2.73B
+  DSO: 65.4 days against a median of 41.4 (average of four quarter ends)
+  DIO: no value for the target
+  DPO: cost of revenue is 22% of revenue, so payables mostly pay for operating costs and days on cost of revenue aren't meaningful
+Margin (context):        20.1% against a median of 13.7%
+note: Fiscal years end at a different time of year for ADBE, INTU. Balances swing with the seasons, so their days compare less well.
+note: Some days use the year-end balance only, which a seasonal peak can inflate.
+
+The three views are never added together.

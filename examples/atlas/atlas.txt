@@ -1,0 +1,20 @@
+Sector       Programs Two years  Kept down   Held  One year  Early gain  Next yr pts
+industrials        18        11        18%    27%         4          0%         +0.1
+retail              0         0          -      -         0           -            -
+semis              15         8        12%    50%         5         40%         +0.2
+software           13         4        50%    50%         3         33%         -0.4
+staples            16         6         0%    83%         3          0%         -0.1
+all                62        29        17%    48%        15         20%         +0.0
+
+By year announced:
+2020                4         4        25%    50%         0           -         -0.2
+2021                6         6         0%    50%         0           -         +4.8
+2022                5         5        40%    60%         0           -         -1.2
+2023                9         9        22%    44%         0           -         -0.7
+2024               12         5         0%    40%         6         17%         -0.3
+2025               16         0          -      -         9         22%         +0.1
+2026               10         0          -      -         0           -            -
+
+Each program is measured against its own sector's peers: core cost (sales and marketing + R&D + G&A, or SG&A where a company reports no R&D) as a share of revenue, the company's change minus the peers' median change. 'Held' counts programs that kept costs down or gained late, out of programs with two full years after them; 'early gain' is out of programs with one year so far. It shows what happened, not why.
+
+Wrote atlas.json. Study 52227b980dc5 saved.

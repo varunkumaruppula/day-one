@@ -45,3 +45,38 @@ day one.
 
 stale or misaligned peers, double counting, other operating items, missing standard tags,
 combined SG&A, fewer than five peers, cost of revenue excluding depreciation, skipped peers.
+
+## Checks after the benchmark
+
+- **Second source.** Each number comes from the SEC's companyfacts API. The cross-check
+  opens the 10-K document named by the number's accession number, reads its inline XBRL,
+  and looks for the same tag with the same start and end dates in a context without
+  segments. Printed digits times 10^scale, negative when `sign="-"`, a dash counts as
+  zero. Equal within the filing's own rounding (`decimals`) is a match.
+- **Leave one peer out.** For each line, drop each peer in turn, recompute the median of
+  the rest, the gap, and the conservative sizing at the same addressable share. A gap
+  that stays on the same side of the median every time doesn't hang on one company. A
+  line with fewer than `min_peers` peers left after dropping one is flagged fragile.
+- **Cost actions.** An 8-K whose item list includes 2.05 (costs associated with exit or
+  disposal activities), filed in the window by the target or a peer. The window ends on
+  the run's as-of date, so a backtest never sees later filings.
+
+## Method files for the 0.3.0 tools
+
+Each tool reads its rules from a Markdown file that experts own; the code falls back to
+the documented defaults if a value is missing, and `dayone check-method` lists anything a
+tool couldn't use.
+
+| File | Tool | What the experts set |
+|---|---|---|
+| `radar.md` | Turning Point Radar | Signal weights and the conversation each opens; window, cost-gap and margin thresholds |
+| `proof.md` | Promise vs. Proof | Clear-edge threshold, alignment window, charge threshold, repeat window |
+| `stake.md` | Value at stake | Balance sheet tags, shares of each working capital gap, minimum peers |
+| `baseline.md` | Fair baseline | Peer alignment, minimum peers, cap on the peer adjustment, revenue swing flag |
+| `meeting.md` | First-meeting brief | Questions by topic, in priority order |
+| `kickoff.md` | Kickoff pack | First-week questions and data requests by case type |
+| `scanners.md` | Filing scanners, AI and deal promises, factory scanners | Words per topic, sections, weights, deal threshold |
+| `value.md` | Value Assurance | Stage chances, stalled days, under-delivery threshold |
+| `intake.md` | Intake checker | Account-name words per taxonomy key, tie tolerance |
+| `levers.md` | AI savings map | Addressable share and AI impact by function, with sources (ships empty) |
+| `tenders.md` | Public-sector scout | NAICS codes, offer words, excluded set-asides, minimum days to respond |

@@ -1,0 +1,12 @@
+6/7  INTU  missing: board_oversight
+6/7  NOW   missing: board_oversight
+6/7  WDAY  missing: board_oversight
+5/7  ADBE  missing: board_oversight, responsible_ai
+5/7  CRM   missing: board_oversight, responsible_ai
+5/7  HUBS  missing: board_oversight, responsible_ai
+4/7  ADSK  missing: board_oversight, responsible_ai, intellectual_property
+4/7  DDOG  missing: regulation, board_oversight, responsible_ai
+
+A topic is covered when the latest 10-K has at least one matching sentence. This reads disclosure, not practice; proxy statements may say more about board oversight.
+
+Study 0c061c9ff049 saved.

@@ -1,0 +1,13 @@
+id,initiative,lever,owner_role,stage,stage_since,planned_l5,target_usd
+P1,Consolidate packaging suppliers,procurement,Head of Procurement,L5,2026-06-01,2026-06-30,4000000
+P2,Renegotiate freight contracts,procurement,Head of Logistics,L5,2026-05-15,2026-06-30,3000000
+P3,Indirect spend policy,procurement,CFO office,L3,2026-08-01,2027-03-31,2500000
+G1,Shared service center for finance,g&a,Controller,L4,2026-10-01,2026-12-31,5000000
+G2,Close duplicate offices,g&a,COO office,L2,2026-07-01,2026-11-30,2000000
+G3,Automate invoice matching,g&a,Controller,L3,2026-11-01,2027-02-28,1500000
+S1,Sales coverage redesign,s&m,Chief Revenue Officer,L1,2026-11-15,2027-06-30,6000000
+S2,Marketing agency roster cut,s&m,CMO office,L5,2026-09-01,2026-09-30,1800000
+S3,Self-serve renewals with AI agents,s&m,Head of Customer Success,L2,2026-10-15,2027-04-30,2200000
+I1,Cloud cost right-sizing,it,CIO office,L5,2026-04-01,2026-04-30,3500000
+I2,Software license cleanup,it,CIO office,L4,2026-11-20,2027-01-31,1200000
+F1,Sublease two floors,facilities,Head of Real Estate,L0,2026-09-01,2027-09-30,1000000

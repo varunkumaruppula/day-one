@@ -1,0 +1,26 @@
+How can Example Co. cut core cost by 3 points of revenue in 18 months?
+
+ #  Week  Question                                     Analysis
+ 1  2     Is sales coverage broader than peers'?       accounts and revenue per rep against peers
+ 2  2     Is marketing spend producing pipeline?       spend against pipeline by channel, 3 years
+ 3  2     Are finance and HR in shared services?       FTEs per $1B revenue against benchmarks
+ 4  2     Is office space used?                        occupancy against leases
+ 5  2     Can hosting cost per customer fall?          hosting cost per customer, trend
+ 6  1     Can research and development cost come down? R&D share against peers
+
+Data requests:
+  CRM account list (leaves 1)
+  rep roster (leaves 1)
+  marketing spend by channel (leaves 2)
+  CRM pipeline (leaves 2)
+  HR headcount by function (leaves 3)
+  cloud bills by service (leaves 5)
+  public 10-K cost lines (leaves 5)
+  SEC filings (leaves 6)
+
+blocker  no data      leaf 'Is office space used?' has no data
+warning  single split 'Can cost of revenue come down?' splits into one branch only; a split needs two or more
+warning  single split 'Can research and development cost come down?' splits into one branch only; a split needs two or more
+warning  duplicate    'can research and development cost come down?' appears 2 times
+
+Fix the blockers first.

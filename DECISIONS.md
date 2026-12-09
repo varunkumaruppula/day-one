@@ -87,3 +87,106 @@ traced and reproduced later.
 
 Filings are untrusted text, so the design removes the other two legs of the "lethal
 trifecta": there is no private data and no outbound channel. See SECURITY.md.
+
+## D-014: Check numbers against the filing's own tags, not a re-read of its tables
+
+The benchmark reads the SEC's companyfacts API. A second source should be independent of
+it but just as exact, so the cross-check opens the filed 10-K and reads its inline XBRL:
+the same tags that sit on the printed tables, with their dates, scale and sign. Parsing
+the printed tables instead would mean guessing which column is which year. The check
+also records the number as printed and its row label, so a person can confirm a few rows
+by eye in seconds.
+
+## D-015: Find cost actions by the SEC's item codes, not by keywords
+
+Every 8-K lists its items, and Item 2.05 is "Costs Associated with Exit or Disposal
+Activities". Filtering on that code finds restructurings without false hits from words
+like "restructuring" in unrelated filings. The trade-off is stated in every result: cuts
+announced only in a press release or a 10-Q are missed.
+
+## D-016: Saved check results become citable, nothing else does
+
+Leave-one-out numbers and the quotes from the radar and the search are saved with the
+run, and `verify_pack` accepts them. Anything else a model writes still has to match the
+run results, so the checks add evidence without loosening the verifier.
+
+## D-017: Results across many companies are studies, checked like runs
+
+Radar watches, Promise vs. Proof, scans, baselines, briefs and kickoff packs are saved as
+studies with an ID and the verbatim sentences they quote. `verify_brief` checks any draft
+against its study, so the one rule (code calculates, the server checks) covers every new
+tool, not just the memo.
+
+## D-018: A leadership change counts the moving person's own role
+
+"Step down as President ... and serve as Special Advisor to the Chief Executive Officer"
+names a CEO, but the person moving is not the CEO. The classifier reads the title right
+after the move ("resign as ...", "appointed ..., as ..."), skips titles that are someone
+else's ("reports to the CEO"), and ignores pay plans and severance policies. Events are
+described by role; the radar never profiles people.
+
+## D-019: Working capital uses quarter-average balances
+
+Year-end balances are seasonal: Salesforce bills most annual contracts in its last
+quarter, so its receivables are 126 days at the year end and 65 on the average of four
+quarter ends. Sizing on the year end alone would more than double the cash prize. Days
+use the average when the 10-Qs report it; payables days are skipped when cost of revenue
+is too small a share of spending to mean anything.
+
+## D-020: A fair baseline moves with the peers, within a cap
+
+A pay-for-results fee should pay for what the program did, not for what the market did.
+The fair baseline adds the peers' median change in core cost share since the base year,
+capped at five points, and flags deals and big revenue swings for a person to adjust.
+
+## D-021: The AI savings map ships empty
+
+Savings by function depend on two expert judgments: the share of a cost pool a function
+makes up, and the share of that work AI can take on. The tool multiplies them with the
+company's reported costs but never supplies them. The method table ships empty; a demo
+uses a separate file whose first line says it is made up, and the output repeats that.
+
+## D-022: Client-data tools are built on made-up data, labeled everywhere
+
+Value Assurance, the intake checker, interviews and the tender scout need data a public
+filing doesn't have. They are built and tested on a fictional company. The label sits in
+the data file, in every output, and in the eval rubrics, so a made-up number can't pass
+for a real one.
+
+## D-023: Scanners measure disclosure, and say so
+
+Counting words in a 10-K shows how much a company discusses AI, tariffs or climate, not
+how well it manages them. Every scanner result carries that note, a topic whose section
+can't be found is "unknown", not "missing", and AI or deal promises that sit next to a
+cost program are flagged, because the cost change can't be credited to one cause.
+
+## D-024: Rates compare like with like
+
+The restructuring atlas reports "kept costs down" and "held" only out of programs with two
+full years after them, and "early gain" only out of programs with one year so far. Mixing
+them would make recent years look like failures.
+
+## D-025: A quality gate of known answers protects every tool
+
+`gate/gold.json` holds answers a person checked: sentence classifications, a deck's
+planted errors, a memo that must pass and its planted twin that must fail, the 224-fact
+hand check, and what the made-up examples must flag. `dayone gate` runs offline, so it can
+run in CI before every release. Each fixed bug adds a case.
+
+## D-026: A one-click page for people who don't code
+
+A recruiter, a partner or a client should understand Day-One without a terminal. The
+showcase is one HTML file with no build step and no server: it opens from a link or by
+double-clicking, and works offline apart from its fonts. Its numbers are written into the
+page by `scripts/make_showcase.py` from the saved outputs and fresh benchmark runs, never
+typed by hand, and the page keeps the same rules as the tools: events described by role,
+made-up data labeled, and "Draft for consultant review. Not investment advice." on it.
+
+Each of the 25 tools gets its own demo window, built from the same data block. Where a tool
+needs a client's data (Value Assurance, data intake, issue tree, expert interviews, the
+public-sector scout), the demo runs on the project's made-up examples and says so on screen.
+The quality-gate demo replays the saved run rather than pretending to run live.
+
+The page leads with one plain story a non-technical reader can follow in a single read, and
+folds the detailed demos under "More details", so the first screens never need a glossary.
+

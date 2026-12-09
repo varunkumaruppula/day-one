@@ -1,0 +1,9 @@
+Salesforce, Inc. (CRM): base year to 2023-01-31, core cost 67.4% of revenue
+
+Year to       Core   Peers Fair base  Naive saving  Fair saving
+2024-01-31   58.3%   -0.5p     66.9%       $3,180M      $3,008M
+2025-01-31   57.0%   -2.4p     65.0%       $3,959M      $3,047M
+2026-01-31   56.2%   -4.5p     62.9%       $4,653M      $2,784M
+
+Total: naive $11,792M, fair $8,839M, difference $2,952M
+Study 011f3799b466 saved.

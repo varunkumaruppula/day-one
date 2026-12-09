@@ -1,27 +1,26 @@
 ---
 name: new-diagnostic
-description: Scaffold a new Day-One diagnostic module (for example working capital or procurement) that reuses the shared base. Use in Claude Code when someone wants to add a new diagnostic to the Day-One plugin.
-argument-hint: <module-name>
+description: Method-to-agent factory. Use in Claude Code when an expert wants to turn a method written in plain words into a new Day-One tool (a filing scanner, with its skill and test), or wants their method files checked.
+argument-hint: <scanner-name>
 ---
 
-# Scaffold a new diagnostic: $ARGUMENTS
+# Method to agent: $ARGUMENTS
 
-The shared base already exists: the SEC client and cache, run storage, verification,
-reports and the eval harness. A new module adds method files, one engine function, one
-skill and a few eval cases. Create these stubs, then stop and show the user what to
-fill in.
+An expert describes what to look for in plain words; the factory turns it into a tested
+tool with no new code.
 
-1. `method/$ARGUMENTS.md`: a Markdown table of the metrics (key, name, formula, XBRL
-   tags in order of preference) plus a short "how to read it" section. Domain experts
-   own this file.
-2. `dayone/modules/<name>.py`, where `<name>` is the module name with hyphens turned into
-   underscores (`working-capital` becomes `working_capital`): one pure function that takes a company's facts and
-   returns the metrics, with a docstring that states each formula. No network calls.
-3. `tests/test_<name>.py`: one golden test on a small fixture and one failing test
-   that describes the next behavior to build.
-4. `skills/$ARGUMENTS/SKILL.md`: the workflow, reusing `run_benchmark`-style keys and
-   `verify_pack`.
-5. `evals/$ARGUMENTS-basic/prompt.md` with a `tool_used` grader and an `llm` grader.
+1. Agree the topics with the expert: for each, a short name and the words that signal it
+   (comma-separated; a short capitalized word like AI matches only in capitals).
+2. Run:
+   `dayone new-scanner $ARGUMENTS --title "<what it compares>" --topic "name: word, word" ...`
+   It adds rows to `method/scanners.md`, writes `skills/$ARGUMENTS/SKILL.md` and
+   `tests/test_scanner_$ARGUMENTS.py`.
+3. Run the new test, then `dayone check-method` to confirm every method file is usable.
+4. Try it on a peer set: `dayone scan $ARGUMENTS --set software`. If a topic finds
+   nothing anywhere, show the expert and adjust the words.
+5. Add a known answer to `gate/gold.json` once the expert has checked a result, so the
+   quality gate protects it.
 
-Then list the files, explain what each needs, and remind the user to record how many
-hours the module takes in `RESULTS.md`: that number shows what the shared base saves.
+For a new diagnostic that needs new math (not just words), add one engine function in
+`dayone/`, a method file the experts own, one skill and tests, the way `stake.py` and
+`baseline.py` are built.

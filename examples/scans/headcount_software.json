@@ -1,0 +1,237 @@
+{
+  "scanner": "headcount",
+  "companies": [
+    {
+      "ticker": "INTU",
+      "name": "INTUIT INC.",
+      "report": {
+        "accn": "0000896878-26-000037",
+        "filed": "2026-09-09",
+        "form": "10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687826000037/intu-20260731.htm",
+        "words": 64361
+      },
+      "fiscal_year_end": "2026-07-31",
+      "employees": 18600.0,
+      "quote": "As of July 31, 2026, we had approximately 18,600 employees in seven countries.",
+      "revenue_per_employee_usd": 1153118.2795698924,
+      "core_cost_per_employee_usd": 566290.3225806452,
+      "employees_prior": 18200.0,
+      "employee_change_pct": 0.0219780219780219,
+      "workforce_cuts": [
+        {
+          "filed": "2026-05-20",
+          "headline": {
+            "workforce": "approximately 17%",
+            "charges": "$300 million to $340 million"
+          },
+          "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687826000024/intu-20260520.htm"
+        }
+      ],
+      "revenue_per_employee_peer_median_usd": 454928.56408675096,
+      "core_cost_per_employee_peer_median_usd": 295571.4285714286
+    },
+    {
+      "ticker": "ADBE",
+      "name": "ADOBE INC.",
+      "report": {
+        "accn": "0000796343-26-000003",
+        "filed": "2026-01-15",
+        "form": "10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm",
+        "words": 51463
+      },
+      "fiscal_year_end": "2025-11-28",
+      "employees": 31360.0,
+      "quote": "As of November 28, 2025, we employed 31,360 people, of which 50% were in the United States and 50% were in our international locations.",
+      "revenue_per_employee_usd": 757940.0510204082,
+      "core_cost_per_employee_usd": 393973.21428571426,
+      "employees_prior": 30709.0,
+      "employee_change_pct": 0.021198997036699252,
+      "workforce_cuts": [],
+      "revenue_per_employee_peer_median_usd": 454928.56408675096,
+      "core_cost_per_employee_peer_median_usd": 295571.4285714286
+    },
+    {
+      "ticker": "ADSK",
+      "name": "Autodesk, Inc.",
+      "report": {
+        "accn": "0000769397-26-000015",
+        "filed": "2026-03-03",
+        "form": "10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/769397/000076939726000015/adsk-20260131.htm",
+        "words": 61494
+      },
+      "fiscal_year_end": "2026-01-31",
+      "employees": 14300.0,
+      "quote": "As of January 31, 2026, we employed approximately 14,300 people, a decrease from approximately 15,300 employees as of the end of fiscal year 2025.",
+      "revenue_per_employee_usd": 503916.0839160839,
+      "core_cost_per_employee_usd": 329300.6993006993,
+      "employees_prior": 15300.0,
+      "employee_change_pct": -0.065359477124183,
+      "workforce_cuts": [
+        {
+          "filed": "2026-01-22",
+          "headline": {
+            "workforce": "approximately 7%",
+            "charges": "$135 million to $160 million"
+          },
+          "url": "https://www.sec.gov/Archives/edgar/data/769397/000076939726000006/adsk-20260122.htm"
+        },
+        {
+          "filed": "2025-02-27",
+          "headline": {
+            "workforce": "approximately 9%",
+            "charges": "$135 million to $150 million"
+          },
+          "url": "https://www.sec.gov/Archives/edgar/data/769397/000076939725000013/adsk-20250226.htm"
+        }
+      ],
+      "revenue_per_employee_peer_median_usd": 454928.56408675096,
+      "core_cost_per_employee_peer_median_usd": 295571.4285714286
+    },
+    {
+      "ticker": "CRM",
+      "name": "Salesforce, Inc.",
+      "report": {
+        "accn": "0001108524-26-000060",
+        "filed": "2026-03-02",
+        "form": "10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000060/crm-20260131.htm",
+        "words": 60754
+      },
+      "fiscal_year_end": "2026-01-31",
+      "employees": 83334.0,
+      "quote": "As of January 31, 2026, we had 83,334 employees.",
+      "revenue_per_employee_usd": 498296.01363189094,
+      "core_cost_per_employee_usd": 280053.7595699234,
+      "employees_prior": 76453.0,
+      "employee_change_pct": 0.09000300838423603,
+      "workforce_cuts": [],
+      "revenue_per_employee_peer_median_usd": 454928.56408675096,
+      "core_cost_per_employee_peer_median_usd": 329300.6993006993
+    },
+    {
+      "ticker": "NOW",
+      "name": "ServiceNow, Inc.",
+      "report": {
+        "accn": "0001373715-26-000007",
+        "filed": "2026-01-29",
+        "form": "10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000007/now-20251231.htm",
+        "words": 52093
+      },
+      "fiscal_year_end": "2025-12-31",
+      "employees": 29187.0,
+      "quote": "As of December 31, 2025, we employed: 29,187 EMPLOYEES",
+      "revenue_per_employee_usd": 454928.56408675096,
+      "core_cost_per_employee_usd": 290231.95258162875,
+      "employees_prior": 26293.0,
+      "employee_change_pct": 0.11006731829764571,
+      "workforce_cuts": [],
+      "revenue_per_employee_peer_median_usd": 498296.01363189094,
+      "core_cost_per_employee_peer_median_usd": 329300.6993006993
+    },
+    {
+      "ticker": "WDAY",
+      "name": "Workday, Inc.",
+      "report": {
+        "accn": "0001327811-26-000014",
+        "filed": "2026-03-06",
+        "form": "10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1327811/000132781126000014/wday-20260131.htm",
+        "words": 54769
+      },
+      "fiscal_year_end": "2026-01-31",
+      "employees": 21000.0,
+      "quote": "As of January 31, 2026, our global workforce consisted of over 21,000 employees in 36 countries, of which approximately 58% were located in the U.S. and 42% were located internationally.",
+      "revenue_per_employee_usd": 454857.14285714284,
+      "core_cost_per_employee_usd": 295571.4285714286,
+      "employees_prior": 20400.0,
+      "employee_change_pct": 0.02941176470588225,
+      "workforce_cuts": [
+        {
+          "filed": "2026-09-29",
+          "headline": {
+            "workforce": "approximately 2.5%",
+            "charges": "$65 million to $80 million"
+          },
+          "url": "https://www.sec.gov/Archives/edgar/data/1327811/000132781126000048/wday-20260929.htm"
+        },
+        {
+          "filed": "2026-02-04",
+          "headline": {
+            "workforce": "approximately 2%",
+            "charges": "$135 million"
+          },
+          "url": "https://www.sec.gov/Archives/edgar/data/1327811/000132781126000004/wday-20260130.htm"
+        },
+        {
+          "filed": "2025-02-05",
+          "headline": {
+            "workforce": "8.5%",
+            "charges": "$230 million to $270 million"
+          },
+          "url": "https://www.sec.gov/Archives/edgar/data/1327811/000132781125000030/wday-20250205.htm"
+        }
+      ],
+      "revenue_per_employee_peer_median_usd": 498296.01363189094,
+      "core_cost_per_employee_peer_median_usd": 329300.6993006993
+    },
+    {
+      "ticker": "DDOG",
+      "name": "Datadog, Inc.",
+      "report": {
+        "accn": "0001628280-26-008819",
+        "filed": "2026-02-18",
+        "form": "10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026008819/ddog-20251231.htm",
+        "words": 57867
+      },
+      "fiscal_year_end": "2025-12-31",
+      "employees": 8100.0,
+      "quote": "As of December 31, 2025, we had approximately 8,100 employees operating across 35 countries.",
+      "revenue_per_employee_usd": 423105.9259259259,
+      "core_cost_per_employee_usd": 343774.56790123455,
+      "employees_prior": 6500.0,
+      "employee_change_pct": 0.24615384615384617,
+      "workforce_cuts": [],
+      "revenue_per_employee_peer_median_usd": 498296.01363189094,
+      "core_cost_per_employee_peer_median_usd": 295571.4285714286
+    },
+    {
+      "ticker": "HUBS",
+      "name": "HUBSPOT INC",
+      "report": {
+        "accn": "0001193125-26-046646",
+        "filed": "2026-02-11",
+        "form": "10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1404655/000119312526046646/hubs-20251231.htm",
+        "words": 65539
+      },
+      "fiscal_year_end": "2025-12-31",
+      "employees": 8882.0,
+      "quote": "As of December 31, 2025, we had 8,882 full-time employees.",
+      "revenue_per_employee_usd": 352540.6439990993,
+      "core_cost_per_employee_usd": 294006.30488628685,
+      "employees_prior": 8246.0,
+      "employee_change_pct": 0.07712830463254905,
+      "workforce_cuts": [
+        {
+          "filed": "2026-10-06",
+          "headline": {
+            "workforce": "approximately 7%",
+            "charges": "$65 million to $75 million"
+          },
+          "url": "https://www.sec.gov/Archives/edgar/data/1404655/000119312526414965/d183135d8k.htm"
+        }
+      ],
+      "revenue_per_employee_peer_median_usd": 498296.01363189094,
+      "core_cost_per_employee_peer_median_usd": 329300.6993006993
+    }
+  ],
+  "note": "Employees as each 10-K states them (the total, as of a date, where given). Revenue and core cost per employee depend on the business model, contractors and outsourcing, so compare companies that work alike.",
+  "notes": [],
+  "untrusted_text": true,
+  "study_id": "06996562e966"
+}

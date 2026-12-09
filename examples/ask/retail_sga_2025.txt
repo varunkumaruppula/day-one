@@ -1,0 +1,12 @@
+SG&A, combined as a share of revenue, calendar year 2025 (6 companies)
+
+  1  DLTR   DOLLAR TREE, INC.                      28.2%
+  2  DG     DOLLAR GENERAL CORPORATION             25.5%
+  3  WMT    Walmart Inc.                           20.7%
+  4  TGT    TARGET CORPORATION                     20.6%
+  5  BJ     BJ’S WHOLESALE CLUB HOLDINGS, INC.     14.7%
+  6  COST   COSTCO WHOLESALE CORP /NEW              9.1%
+
+Median 20.6%, middle half 13.3% to 26.2%
+Not tagged the same way: KR
+Chart: retail_sga_2025.svg. Study ba6c5eb430d6 saved.

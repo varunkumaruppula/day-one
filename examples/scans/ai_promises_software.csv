@@ -1,0 +1,8 @@
+ticker,filed,source,workforce,charges,base_end,base_core_pct,next_end,next_vs_peers_pts,latest_end,latest_vs_peers_pts,verdict,reshuffle_quote,url
+ADBE,2025-01-13,AI statement in a 10-K,,,2024-11-29,0.523,2025-11-28,1.8,2025-11-28,1.8,no clear edge yet,,https://www.sec.gov/Archives/edgar/data/796343/000079634325000004/adbe-20241129.htm
+INTU,2024-09-04,AI statement in a 10-K,,,2024-07-31,0.521,2025-07-31,0.7,2026-07-31,1.1,no clear edge,,https://www.sec.gov/Archives/edgar/data/896878/000089687824000039/intu-20240731.htm
+ADSK,2023-03-14,AI statement in a 10-K,,,2023-01-31,0.699,2024-01-31,0.4,2026-01-31,0.2,no clear edge,,https://www.sec.gov/Archives/edgar/data/769397/000076939723000036/adsk-20230131.htm
+CRM,2023-03-08,AI statement in a 10-K,,,2023-01-31,0.674,2024-01-31,-8.6,2026-01-31,-6.7,kept costs down,,https://www.sec.gov/Archives/edgar/data/1108524/000110852423000011/crm-20230131.htm
+WDAY,2023-02-27,AI statement in a 10-K,,,2023-01-31,0.754,2024-01-31,-1.8,2026-01-31,-5.9,kept costs down,,https://www.sec.gov/Archives/edgar/data/1327811/000132781123000024/wday-20230131.htm
+HUBS,2023-02-16,AI statement in a 10-K,,,2022-12-31,0.881,2023-12-31,3.4,2025-12-31,2.1,no clear edge,,https://www.sec.gov/Archives/edgar/data/1404655/000095017023003077/hubs-20221231.htm
+NOW,2023-01-31,AI statement in a 10-K,,,2022-12-31,0.734,2023-12-31,-2.8,2025-12-31,-4.8,kept costs down,,https://www.sec.gov/Archives/edgar/data/1373715/000137371523000035/now-20221231.htm

@@ -1,0 +1,1927 @@
+{
+  "sectors": {
+    "industrials": {
+      "programs": 18,
+      "judged": 15,
+      "two_years": 11,
+      "one_year": 4,
+      "counts": {
+        "too early": 3,
+        "no clear edge yet": 4,
+        "no clear edge": 8,
+        "kept costs down": 2,
+        "late gain": 1
+      },
+      "kept_costs_down": 2,
+      "kept_costs_down_pct": 0.18181818181818182,
+      "held_pct": 0.2727272727272727,
+      "early_gain_pct": 0.0,
+      "median_next_vs_peers_pts": 0.06943644914700342,
+      "median_latest_vs_peers_pts": -0.4935879169806521
+    },
+    "retail": {
+      "programs": 0,
+      "judged": 0,
+      "two_years": 0,
+      "one_year": 0,
+      "counts": {},
+      "kept_costs_down": 0
+    },
+    "semis": {
+      "programs": 15,
+      "judged": 13,
+      "two_years": 8,
+      "one_year": 5,
+      "counts": {
+        "too early": 2,
+        "early gain": 2,
+        "no clear edge yet": 3,
+        "no clear edge": 3,
+        "late gain": 3,
+        "faded": 1,
+        "kept costs down": 1
+      },
+      "kept_costs_down": 1,
+      "kept_costs_down_pct": 0.125,
+      "held_pct": 0.5,
+      "early_gain_pct": 0.4,
+      "median_next_vs_peers_pts": 0.23216462747220845,
+      "median_latest_vs_peers_pts": 0.0
+    },
+    "software": {
+      "programs": 13,
+      "judged": 7,
+      "two_years": 4,
+      "one_year": 3,
+      "counts": {
+        "too early": 6,
+        "no clear edge yet": 2,
+        "early gain": 1,
+        "no clear edge": 2,
+        "kept costs down": 2
+      },
+      "kept_costs_down": 2,
+      "kept_costs_down_pct": 0.5,
+      "held_pct": 0.5,
+      "early_gain_pct": 0.3333333333333333,
+      "median_next_vs_peers_pts": -0.41669631227497783,
+      "median_latest_vs_peers_pts": -2.4257378676854895
+    },
+    "staples": {
+      "programs": 16,
+      "judged": 9,
+      "two_years": 6,
+      "one_year": 3,
+      "counts": {
+        "no data": 2,
+        "too early": 5,
+        "no clear edge yet": 3,
+        "late gain": 5,
+        "faded": 1
+      },
+      "kept_costs_down": 0,
+      "kept_costs_down_pct": 0.0,
+      "held_pct": 0.8333333333333334,
+      "early_gain_pct": 0.0,
+      "median_next_vs_peers_pts": -0.05525087554355412,
+      "median_latest_vs_peers_pts": -1.572100421248529
+    }
+  },
+  "overall": {
+    "programs": 62,
+    "judged": 44,
+    "two_years": 29,
+    "one_year": 15,
+    "counts": {
+      "too early": 16,
+      "no clear edge yet": 12,
+      "no clear edge": 13,
+      "kept costs down": 5,
+      "late gain": 9,
+      "early gain": 3,
+      "faded": 2,
+      "no data": 2
+    },
+    "kept_costs_down": 5,
+    "kept_costs_down_pct": 0.1724137931034483,
+    "held_pct": 0.4827586206896552,
+    "early_gain_pct": 0.2,
+    "median_next_vs_peers_pts": 0.007092786801724649,
+    "median_latest_vs_peers_pts": -0.7431982813971685
+  },
+  "by_year": {
+    "2020": {
+      "programs": 4,
+      "judged": 4,
+      "two_years": 4,
+      "one_year": 0,
+      "counts": {
+        "no clear edge": 2,
+        "late gain": 1,
+        "kept costs down": 1
+      },
+      "kept_costs_down": 1,
+      "kept_costs_down_pct": 0.25,
+      "held_pct": 0.5,
+      "median_next_vs_peers_pts": -0.15027208912774725,
+      "median_latest_vs_peers_pts": 0.0
+    },
+    "2021": {
+      "programs": 6,
+      "judged": 6,
+      "two_years": 6,
+      "one_year": 0,
+      "counts": {
+        "no clear edge": 3,
+        "late gain": 3
+      },
+      "kept_costs_down": 0,
+      "kept_costs_down_pct": 0.0,
+      "held_pct": 0.5,
+      "median_next_vs_peers_pts": 4.847665855100196,
+      "median_latest_vs_peers_pts": -0.45944050016008264
+    },
+    "2022": {
+      "programs": 5,
+      "judged": 5,
+      "two_years": 5,
+      "one_year": 0,
+      "counts": {
+        "kept costs down": 2,
+        "no clear edge": 1,
+        "late gain": 1,
+        "faded": 1
+      },
+      "kept_costs_down": 2,
+      "kept_costs_down_pct": 0.4,
+      "held_pct": 0.6,
+      "median_next_vs_peers_pts": -1.1724106112984924,
+      "median_latest_vs_peers_pts": -1.663433379131801
+    },
+    "2023": {
+      "programs": 9,
+      "judged": 9,
+      "two_years": 9,
+      "one_year": 0,
+      "counts": {
+        "no clear edge": 4,
+        "late gain": 2,
+        "faded": 1,
+        "kept costs down": 2
+      },
+      "kept_costs_down": 2,
+      "kept_costs_down_pct": 0.2222222222222222,
+      "held_pct": 0.4444444444444444,
+      "median_next_vs_peers_pts": -0.6601487722558752,
+      "median_latest_vs_peers_pts": -0.5198217594434701
+    },
+    "2024": {
+      "programs": 12,
+      "judged": 11,
+      "two_years": 5,
+      "one_year": 6,
+      "counts": {
+        "no clear edge yet": 5,
+        "no clear edge": 3,
+        "early gain": 1,
+        "late gain": 2,
+        "no data": 1
+      },
+      "kept_costs_down": 0,
+      "kept_costs_down_pct": 0.0,
+      "held_pct": 0.4,
+      "early_gain_pct": 0.16666666666666666,
+      "median_next_vs_peers_pts": -0.34697020230624875,
+      "median_latest_vs_peers_pts": -0.7431982813971685
+    },
+    "2025": {
+      "programs": 16,
+      "judged": 9,
+      "two_years": 0,
+      "one_year": 9,
+      "counts": {
+        "too early": 7,
+        "no clear edge yet": 7,
+        "early gain": 2
+      },
+      "kept_costs_down": 0,
+      "early_gain_pct": 0.2222222222222222,
+      "median_next_vs_peers_pts": 0.06943644914700342
+    },
+    "2026": {
+      "programs": 10,
+      "judged": 0,
+      "two_years": 0,
+      "one_year": 0,
+      "counts": {
+        "too early": 9,
+        "no data": 1
+      },
+      "kept_costs_down": 0
+    }
+  },
+  "repeat_companies": {
+    "industrials": [],
+    "retail": [],
+    "semis": [
+      "INTC"
+    ],
+    "software": [
+      "ADSK",
+      "INTU",
+      "WDAY"
+    ],
+    "staples": [
+      "CL",
+      "GIS"
+    ]
+  },
+  "programs": [
+    {
+      "ticker": "EMR",
+      "source": "restructuring charges in the 10-K",
+      "filed": "2026-09-30",
+      "charges_pct": 0.009851438204614898,
+      "quotes": [],
+      "headline": {},
+      "url": "",
+      "base_end": "2026-09-30",
+      "base_core_pct": 0.3217785270256032,
+      "verdict": "too early",
+      "sector": "industrials"
+    },
+    {
+      "ticker": "HON",
+      "source": "restructuring charges in the 10-K",
+      "filed": "2025-12-31",
+      "charges_pct": 0.005608674750280433,
+      "quotes": [],
+      "headline": {},
+      "url": "",
+      "base_end": "2025-12-31",
+      "base_core_pct": 0.19395331445969766,
+      "verdict": "too early",
+      "sector": "industrials"
+    },
+    {
+      "ticker": "DOV",
+      "source": "restructuring charges in the 10-K",
+      "filed": "2025-12-31",
+      "charges_pct": 0.007011739532467494,
+      "quotes": [],
+      "headline": {},
+      "url": "",
+      "base_end": "2025-12-31",
+      "base_core_pct": 0.24839448427452784,
+      "verdict": "too early",
+      "sector": "industrials"
+    },
+    {
+      "ticker": "EMR",
+      "source": "restructuring charges in the 10-K",
+      "filed": "2025-09-30",
+      "charges_pct": 0.007548845470692718,
+      "quotes": [],
+      "headline": {},
+      "url": "",
+      "base_end": "2025-09-30",
+      "base_core_pct": 0.3260435168738899,
+      "next": {
+        "end": "2026-09-30",
+        "core_pct": 0.3217785270256032,
+        "change_pts": -0.426498984828666,
+        "peer_change_pts": -0.4959354339756694,
+        "vs_peers_pts": 0.06943644914700342,
+        "peers_used": 2
+      },
+      "latest": {
+        "end": "2026-09-30",
+        "core_pct": 0.3217785270256032,
+        "change_pts": -0.426498984828666,
+        "peer_change_pts": -0.4959354339756694,
+        "vs_peers_pts": 0.06943644914700342,
+        "peers_used": 2
+      },
+      "verdict": "no clear edge yet",
+      "sector": "industrials"
+    },
+    {
+      "ticker": "HON",
+      "source": "restructuring charges in the 10-K",
+      "filed": "2024-12-31",
+      "charges_pct": 0.006365757409914451,
+      "quotes": [],
+      "headline": {},
+      "url": "",
+      "base_end": "2024-12-31",
+      "base_core_pct": 0.1926721778955555,
+      "next": {
+        "end": "2025-12-31",
+        "core_pct": 0.19395331445969766,
+        "change_pts": 0.12811365641421657,
+        "peer_change_pts": -0.9698134239888079,
+        "vs_peers_pts": 1.0979270804030246,
+        "peers_used": 5
+      },
+      "latest": {
+        "end": "2025-12-31",
+        "core_pct": 0.19395331445969766,
+        "change_pts": 0.12811365641421657,
+        "peer_change_pts": -0.9698134239888079,
+        "vs_peers_pts": 1.0979270804030246,
+        "peers_used": 5
+      },
+      "verdict": "no clear edge yet",
+      "sector": "industrials"
+    },
+    {
+      "ticker": "ETN",
+      "source": "restructuring charges in the 10-K",
+      "filed": "2024-12-31",
+      "charges_pct": 0.008119623763968164,
+      "quotes": [],
+      "headline": {},
+      "url": "",
+      "base_end": "2024-12-31",
+      "base_core_pct": 0.1957954819519254,
+      "next": {
+        "end": "2025-12-31",
+        "core_pct": 0.18609734771203731,
+        "change_pts": -0.9698134239888079,
+        "peer_change_pts": -0.23415183155962027,
+        "vs_peers_pts": -0.7356615924291876,
+        "peers_used": 5
+      },
+      "latest": {
+        "end": "2025-12-31",
+        "core_pct": 0.18609734771203731,
+        "change_pts": -0.9698134239888079,
+        "peer_change_pts": -0.23415183155962027,
+        "vs_peers_pts": -0.7356615924291876,
+        "peers_used": 5
+      },
+      "verdict": "no clear edge yet",
+      "sector": "industrials"
+    },
+    {
+      "ticker": "DOV",
+      "source": "restructuring charges in the 10-K",
+      "filed": "2024-12-31",
+      "charges_pct": 0.009012499372249273,
+      "quotes": [],
+      "headline": {},
+      "url": "",
+      "base_end": "2024-12-31",
+      "base_core_pct": 0.24553180265866795,
+      "next": {
+        "end": "2025-12-31",
+        "core_pct": 0.24839448427452784,
+        "change_pts": 0.28626816158598967,
+        "peer_change_pts": -0.9698134239888079,
+        "vs_peers_pts": 1.2560815855747975,
+        "peers_used": 5
+      },
+      "latest": {
+        "end": "2025-12-31",
+        "core_pct": 0.24839448427452784,
+        "change_pts": 0.28626816158598967,
+        "peer_change_pts": -0.9698134239888079,
+        "vs_peers_pts": 1.2560815855747975,
+        "peers_used": 5
+      },
+      "verdict": "no clear edge yet",
+      "sector": "industrials"
+    },
+    {
+      "ticker": "ROK",
+      "source": "restructuring charges in the 10-K",
+      "filed": "2024-09-30",
+      "charges_pct": 0.011737657308809293,
+      "quotes": [],
+      "headline": {},
+      "url": "",
+      "base_end": "2024-09-30",
+      "base_core_pct": 0.32175701839303,
+      "next": {
+        "end": "2025-09-30",
+        "core_pct": 0.31083672980100696,
+        "change_pts": -1.0920288592023042,
+        "peer_change_pts": -0.2956064108510764,
+        "vs_peers_pts": -0.7964224483512278,
+        "peers_used": 5
+      },
+      "latest": {
+        "end": "2026-09-30",
+        "core_pct": 0.3032595394370898,
+        "change_pts": -1.8497478955940228,
+        "peer_change_pts": -1.1065496141968543,
+        "vs_peers_pts": -0.7431982813971685,
+        "peers_used": 2
+      },
+      "verdict": "no clear edge",
+      "sector": "industrials"
+    },
+    {
+      "ticker": "EMR",
+      "source": "restructuring charges in the 10-K",
+      "filed": "2024-09-30",
+      "charges_pct": 0.01303453007088955,
+      "quotes": [],
+      "headline": {},
+      "url": "",
+      "base_end": "2024-09-30",
+      "base_core_pct": 0.33861193688543334,
+      "next": {
+        "end": "2025-09-30",
+        "core_pct": 0.3260435168738899,
+        "change_pts": -1.2568420011543457,
+        "peer_change_pts": -0.2956064108510764,
+        "vs_peers_pts": -0.9612355903032693,
+        "peers_used": 5
+      },
+      "latest": {
+        "end": "2026-09-30",
+        "core_pct": 0.3217785270256032,
+        "change_pts": -1.6833409859830117,
+        "peer_change_pts": -1.1897530690023597,
+        "vs_peers_pts": -0.4935879169806521,
+        "peers_used": 2
+      },
+      "verdict": "no clear edge",
+      "sector": "industrials"
+    },
+    {
+      "ticker": "HON",
+      "source": "restructuring charges in the 10-K",
+      "filed": "2023-12-31",
+      "charges_pct": 0.010148747311339332,
+      "quotes": [],
+      "headline": {},
+      "url": "",
+      "base_end": "2023-12-31",
+      "base_core_pct": 0.18970583780181163,
+      "next": {
+        "end": "2024-12-31",
+        "core_pct": 0.1926721778955555,
+        "change_pts": 0.2966340093743858,
+        "peer_change_pts": 0.6317515436645368,
+        "vs_peers_pts": -0.335117534290151,
+        "peers_used": 6
+      },
+      "latest": {
+        "end": "2025-12-31",
+        "core_pct": 0.19395331445969766,
+        "change_pts": 0.42474766578860235,
+        "peer_change_pts": 0.9445694252320724,
+        "vs_peers_pts": -0.5198217594434701,
+        "peers_used": 5
+      },
+      "verdict": "no clear edge",
+      "sector": "industrials"
+    },
+    {
+      "ticker": "DOV",
+      "source": "restructuring charges in the 10-K",
+      "filed": "2023-12-31",
+      "charges_pct": 0.006493741408002315,
+      "quotes": [],
+      "headline": {},
+      "url": "",
+      "base_end": "2023-12-31",
+      "base_core_pct": 0.2325808552203169,
+      "next": {
+        "end": "2024-12-31",
+        "core_pct": 0.24553180265866795,
+        "change_pts": 1.295094743835104,
+        "peer_change_pts": 0.1325211764341777,
+        "vs_peers_pts": 1.1625735674009263,
+        "peers_used": 6
+      },
+      "latest": {
+        "end": "2025-12-31",
+        "core_pct": 0.24839448427452784,
+        "change_pts": 1.5813629054210936,
+        "peer_change_pts": 0.42474766578860235,
+        "vs_peers_pts": 1.1566152396324911,
+        "peers_used": 5
+      },
+      "verdict": "no clear edge",
+      "sector": "industrials"
+    },
+    {
+      "ticker": "HON",
+      "source": "restructuring charges in the 10-K",
+      "filed": "2022-12-31",
+      "charges_pct": 0.011842327863305701,
+      "quotes": [],
+      "headline": {},
+      "url": "",
+      "base_end": "2022-12-31",
+      "base_core_pct": 0.18868775728867085,
+      "next": {
+        "end": "2023-12-31",
+        "core_pct": 0.18970583780181163,
+        "change_pts": 0.10180805131407844,
+        "peer_change_pts": 1.2742186626125709,
+        "vs_peers_pts": -1.1724106112984924,
+        "peers_used": 6
+      },
+      "latest": {
+        "end": "2025-12-31",
+        "core_pct": 0.19395331445969766,
+        "change_pts": 0.5265557171026808,
+        "peer_change_pts": 2.189989096234482,
+        "vs_peers_pts": -1.663433379131801,
+        "peers_used": 5
+      },
+      "verdict": "kept costs down",
+      "sector": "industrials"
+    },
+    {
+      "ticker": "EMR",
+      "source": "restructuring charges in the 10-K",
+      "filed": "2022-09-30",
+      "charges_pct": 0.005433207765864967,
+      "quotes": [],
+      "headline": {},
+      "url": "",
+      "base_end": "2022-09-30",
+      "base_core_pct": 0.28969863807592,
+      "next": {
+        "end": "2023-09-30",
+        "core_pct": 0.3105176393010221,
+        "change_pts": 2.081900122510211,
+        "peer_change_pts": 1.2742186626125709,
+        "vs_peers_pts": 0.8076814598976401,
+        "peers_used": 6
+      },
+      "latest": {
+        "end": "2026-09-30",
+        "core_pct": 0.3217785270256032,
+        "change_pts": 3.207988894968322,
+        "peer_change_pts": 1.13038600381936,
+        "vs_peers_pts": 2.077602891148962,
+        "peers_used": 2
+      },
+      "verdict": "no clear edge",
+      "sector": "industrials"
+    },
+    {
+      "ticker": "HON",
+      "source": "restructuring charges in the 10-K",
+      "filed": "2021-12-31",
+      "charges_pct": 0.009624331239823215,
+      "quotes": [],
+      "headline": {},
+      "url": "",
+      "base_end": "2021-12-31",
+      "base_core_pct": 0.17826820190742032,
+      "next": {
+        "end": "2022-12-31",
+        "core_pct": 0.18868775728867085,
+        "change_pts": 1.0419555381250527,
+        "peer_change_pts": -0.7148352601724097,
+        "vs_peers_pts": 1.7567907982974624,
+        "peers_used": 6
+      },
+      "latest": {
+        "end": "2025-12-31",
+        "core_pct": 0.19395331445969766,
+        "change_pts": 1.5685112552277336,
+        "peer_change_pts": 1.0367984266951458,
+        "vs_peers_pts": 0.5317128285325878,
+        "peers_used": 5
+      },
+      "verdict": "no clear edge",
+      "sector": "industrials"
+    },
+    {
+      "ticker": "EMR",
+      "source": "restructuring charges in the 10-K",
+      "filed": "2021-09-30",
+      "charges_pct": 0.010207237859573151,
+      "quotes": [],
+      "headline": {},
+      "url": "",
+      "base_end": "2021-09-30",
+      "base_core_pct": 0.2970151562016703,
+      "next": {
+        "end": "2022-09-30",
+        "core_pct": 0.28969863807592,
+        "change_pts": -0.7316518125750293,
+        "peer_change_pts": -0.8350603103097098,
+        "vs_peers_pts": 0.10340849773468053,
+        "peers_used": 6
+      },
+      "latest": {
+        "end": "2026-09-30",
+        "core_pct": 0.3217785270256032,
+        "change_pts": 2.476337082393293,
+        "peer_change_pts": -0.1943329752450984,
+        "vs_peers_pts": 2.6706700576383913,
+        "peers_used": 2
+      },
+      "verdict": "no clear edge",
+      "sector": "industrials"
+    },
+    {
+      "ticker": "HON",
+      "source": "restructuring charges in the 10-K",
+      "filed": "2020-12-31",
+      "charges_pct": 0.01731164016300518,
+      "quotes": [],
+      "headline": {},
+      "url": "",
+      "base_end": "2020-12-31",
+      "base_core_pct": 0.18708827404479578,
+      "next": {
+        "end": "2021-12-31",
+        "core_pct": 0.17826820190742032,
+        "change_pts": -0.8820072137375456,
+        "peer_change_pts": -0.8136276629542596,
+        "vs_peers_pts": -0.06837955078328606,
+        "peers_used": 6
+      },
+      "latest": {
+        "end": "2025-12-31",
+        "core_pct": 0.19395331445969766,
+        "change_pts": 0.686504041490188,
+        "peer_change_pts": -0.34297882906151045,
+        "vs_peers_pts": 1.0294828705516985,
+        "peers_used": 5
+      },
+      "verdict": "no clear edge",
+      "sector": "industrials"
+    },
+    {
+      "ticker": "ETN",
+      "source": "restructuring charges in the 10-K",
+      "filed": "2020-12-31",
+      "charges_pct": 0.01198342479560981,
+      "quotes": [],
+      "headline": {},
+      "url": "",
+      "base_end": "2020-12-31",
+      "base_core_pct": 0.20304625377981858,
+      "next": {
+        "end": "2021-12-31",
+        "core_pct": 0.19726920725494193,
+        "change_pts": -0.577704652487665,
+        "peer_change_pts": -0.9657789435791999,
+        "vs_peers_pts": 0.3880742910915349,
+        "peers_used": 6
+      },
+      "latest": {
+        "end": "2025-12-31",
+        "core_pct": 0.18609734771203731,
+        "change_pts": -1.6948906067781266,
+        "peer_change_pts": 0.686504041490188,
+        "vs_peers_pts": -2.381394648268315,
+        "peers_used": 5
+      },
+      "verdict": "late gain",
+      "sector": "industrials"
+    },
+    {
+      "ticker": "DOV",
+      "source": "restructuring charges in the 10-K",
+      "filed": "2020-12-31",
+      "charges_pct": 0.006653141345589908,
+      "quotes": [],
+      "headline": {},
+      "url": "",
+      "base_end": "2020-12-31",
+      "base_core_pct": 0.25182427256514295,
+      "next": {
+        "end": "2021-12-31",
+        "core_pct": 0.23347478038988093,
+        "change_pts": -1.8349492175262023,
+        "peer_change_pts": -0.7298559331126053,
+        "vs_peers_pts": -1.105093284413597,
+        "peers_used": 6
+      },
+      "latest": {
+        "end": "2025-12-31",
+        "core_pct": 0.24839448427452784,
+        "change_pts": -0.34297882906151045,
+        "peer_change_pts": 0.686504041490188,
+        "vs_peers_pts": -1.0294828705516985,
+        "peers_used": 5
+      },
+      "verdict": "kept costs down",
+      "sector": "industrials"
+    },
+    {
+      "ticker": "NXPI",
+      "source": "restructuring charges in the 10-K",
+      "filed": "2025-12-31",
+      "charges_pct": 0.02159915233515364,
+      "quotes": [],
+      "headline": {},
+      "url": "",
+      "base_end": "2025-12-31",
+      "base_core_pct": 0.2904882223490097,
+      "verdict": "too early",
+      "sector": "semis"
+    },
+    {
+      "ticker": "INTC",
+      "source": "8-K",
+      "filed": "2025-07-24",
+      "accn": "0000050863-25-000107",
+      "headline": {
+        "workforce": "15%",
+        "charges": "$1.9 billion"
+      },
+      "quotes": [
+        "The Company expects these headcount reduction initiatives will reduce our core Intel workforce by 15% by the end of fiscal 2025.",
+        "As a result of initiating and deploying the 2025 Restructuring Plan, the Company expects to recognize $1.9 billion of restructuring charges related to these actions, of which the Company is recognizing $1.8 billion in the second quarter of 2025.",
+        "\u25aaHeadcount reductions: The Company is recognizing pre-tax employee severance and related employee exit charges of $1.4 billion in the second quarter of 2025, the substantial majority of which will be cash settled in future periods.",
+        "\u25aaBusiness Exits and Real Estate Consolidations: The Company is recognizing non-cash asset impairment charges of $416 million in the second quarter of 2025, resulting from the exit of certain non-core lines of business and the consolidation and exit of certain real estate properties."
+      ],
+      "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086325000107/intc-20250724.htm",
+      "base_end": "2025-12-27",
+      "base_core_pct": 0.3480975535920383,
+      "reshuffle_quote": "As part of this transformation, we implemented the 2025 Restructuring Plan to lower expenses, streamline our organizational structure and reduce management layers across functions while reallocating resources toward our core client and server businesses by reducing investment in lower-priority programs and initiatives.",
+      "verdict": "too early",
+      "sector": "semis"
+    },
+    {
+      "ticker": "INTC",
+      "source": "8-K",
+      "filed": "2025-04-24",
+      "accn": "0000050863-25-000070",
+      "headline": {},
+      "quotes": [],
+      "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086325000070/intc-20250424.htm",
+      "base_end": "2024-12-28",
+      "base_core_pct": 0.4153029133161334,
+      "next": {
+        "end": "2025-12-27",
+        "core_pct": 0.3480975535920383,
+        "change_pts": -6.720535972409508,
+        "peer_change_pts": -0.3232962306814413,
+        "vs_peers_pts": -6.397239741728067,
+        "peers_used": 7
+      },
+      "latest": {
+        "end": "2025-12-27",
+        "core_pct": 0.3480975535920383,
+        "change_pts": -6.720535972409508,
+        "peer_change_pts": -0.3232962306814413,
+        "vs_peers_pts": -6.397239741728067,
+        "peers_used": 7
+      },
+      "verdict": "early gain",
+      "sector": "semis"
+    },
+    {
+      "ticker": "ON",
+      "source": "8-K",
+      "filed": "2025-02-25",
+      "accn": "0001193125-25-035138",
+      "headline": {
+        "workforce": "approximately 2,400 employees",
+        "charges": "$50 million and $60 million"
+      },
+      "quotes": [
+        "Under the Restructuring Plan, onsemi intends to reduce its global workforce by approximately 2,400 employees. onsemi expects this reduction in force to be completed during 2025, subject to applicable local law and regulations.",
+        "The Company estimates that it will incur between $50 million and $60 million in employment-related charges for, among other things, one-time cash payments for severance, benefits expenses, payroll taxes and other ancillary charges. onsemi expects that the majority of these charges will be recorded during calendar year 2025.",
+        "The Company estimates that these reductions, once completed, will generate savings of $105 million to $115 million on an annualized basis.",
+        "The estimates of both savings and charges provided in this Item 2.05 are subject to a number of assumptions and actual results may differ materially from these estimates."
+      ],
+      "url": "https://www.sec.gov/Archives/edgar/data/1097864/000119312525035138/d928094d8k.htm",
+      "base_end": "2024-12-31",
+      "base_core_pct": 0.17826129929542664,
+      "next": {
+        "end": "2025-12-31",
+        "core_pct": 0.19821863428628617,
+        "change_pts": 1.9957334990859525,
+        "peer_change_pts": -1.695115869712721,
+        "vs_peers_pts": 3.6908493687986734,
+        "peers_used": 7
+      },
+      "latest": {
+        "end": "2025-12-31",
+        "core_pct": 0.19821863428628617,
+        "change_pts": 1.9957334990859525,
+        "peer_change_pts": -1.695115869712721,
+        "vs_peers_pts": 3.6908493687986734,
+        "peers_used": 7
+      },
+      "verdict": "no clear edge yet",
+      "sector": "semis"
+    },
+    {
+      "ticker": "NXPI",
+      "source": "restructuring charges in the 10-K",
+      "filed": "2024-12-31",
+      "charges_pct": 0.011653718091009988,
+      "quotes": [],
+      "headline": {},
+      "url": "",
+      "base_end": "2024-12-31",
+      "base_core_pct": 0.278341525289361,
+      "next": {
+        "end": "2025-12-31",
+        "core_pct": 0.2904882223490097,
+        "change_pts": 1.214669705964866,
+        "peer_change_pts": -1.695115869712721,
+        "vs_peers_pts": 2.9097855756775868,
+        "peers_used": 7
+      },
+      "latest": {
+        "end": "2025-12-31",
+        "core_pct": 0.2904882223490097,
+        "change_pts": 1.214669705964866,
+        "peer_change_pts": -1.695115869712721,
+        "vs_peers_pts": 2.9097855756775868,
+        "peers_used": 7
+      },
+      "verdict": "no clear edge yet",
+      "sector": "semis"
+    },
+    {
+      "ticker": "AMD",
+      "source": "restructuring charges in the 10-K",
+      "filed": "2024-12-28",
+      "charges_pct": 0.007213496218731821,
+      "quotes": [],
+      "headline": {},
+      "url": "",
+      "base_end": "2024-12-28",
+      "base_core_pct": 0.35644754702346326,
+      "next": {
+        "end": "2025-12-27",
+        "core_pct": 0.35321458471664885,
+        "change_pts": -0.3232962306814413,
+        "peer_change_pts": -1.695115869712721,
+        "vs_peers_pts": 1.3718196390312798,
+        "peers_used": 7
+      },
+      "latest": {
+        "end": "2025-12-27",
+        "core_pct": 0.35321458471664885,
+        "change_pts": -0.3232962306814413,
+        "peer_change_pts": -1.695115869712721,
+        "vs_peers_pts": 1.3718196390312798,
+        "peers_used": 7
+      },
+      "verdict": "no clear edge yet",
+      "sector": "semis"
+    },
+    {
+      "ticker": "INTC",
+      "source": "8-K",
+      "filed": "2024-10-31",
+      "accn": "0000050863-24-000147",
+      "headline": {
+        "workforce": "16,500 employees",
+        "charges": "$3.0 billion"
+      },
+      "quotes": [
+        "These initiatives include reducing headcount by 16,500 employees, consolidating and reducing the Company's global real estate footprint, conducting portfolio reviews of the Company's business under a 'clean sheet' view, rationalizing capital investments and deployments based upon demand signals and capacity requirements, and reducing the Company's overall operating expenses.",
+        "The Company expects to recognize $3.0 billion of restructuring charges related to these actions, of which the Company is recognizing $2.8 billion in the third quarter of 2024.",
+        "\u2022 Headcount reductions: In connection with the headcount reductions, the Company is recognizing pre-tax employee severance and related employee exit charges of $2.2 billion in the third quarter of 2024, substantially all of which will entail future cash expenditures.",
+        "\u2022 Internal test equipment manufacturing exit: In connection with the Company\u2019s decision to exit and outsource manufacturing capabilities for internal-use test hardware, the Company is recognizing pre-tax impairment charges of $442 million in the third quarter of 2024 for certain construction in progress assets, none of which entails future cash expenditures."
+      ],
+      "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086324000147/intc-20241028.htm",
+      "base_end": "2024-12-28",
+      "base_core_pct": 0.4153029133161334,
+      "next": {
+        "end": "2025-12-27",
+        "core_pct": 0.3480975535920383,
+        "change_pts": -6.720535972409508,
+        "peer_change_pts": -0.3232962306814413,
+        "vs_peers_pts": -6.397239741728067,
+        "peers_used": 7
+      },
+      "latest": {
+        "end": "2025-12-27",
+        "core_pct": 0.3480975535920383,
+        "change_pts": -6.720535972409508,
+        "peer_change_pts": -0.3232962306814413,
+        "vs_peers_pts": -6.397239741728067,
+        "peers_used": 7
+      },
+      "verdict": "early gain",
+      "sector": "semis"
+    },
+    {
+      "ticker": "NXPI",
+      "source": "restructuring charges in the 10-K",
+      "filed": "2023-12-31",
+      "charges_pct": 0.007984332630310334,
+      "quotes": [],
+      "headline": {},
+      "url": "",
+      "base_end": "2023-12-31",
+      "base_core_pct": 0.2694335643266044,
+      "next": {
+        "end": "2024-12-31",
+        "core_pct": 0.278341525289361,
+        "change_pts": 0.8907960962756589,
+        "peer_change_pts": 1.5509448685315341,
+        "vs_peers_pts": -0.6601487722558752,
+        "peers_used": 7
+      },
+      "latest": {
+        "end": "2025-12-31",
+        "core_pct": 0.2904882223490097,
+        "change_pts": 2.105465802240525,
+        "peer_change_pts": -0.7896526394462255,
+        "vs_peers_pts": 2.8951184416867504,
+        "peers_used": 7
+      },
+      "verdict": "no clear edge",
+      "sector": "semis"
+    },
+    {
+      "ticker": "INTC",
+      "source": "restructuring charges in the 10-K",
+      "filed": "2023-12-30",
+      "charges_pct": 0.00781883897617467,
+      "quotes": [],
+      "headline": {},
+      "url": "",
+      "base_end": "2023-12-30",
+      "base_core_pct": 0.39979346463081805,
+      "next": {
+        "end": "2024-12-28",
+        "core_pct": 0.4153029133161334,
+        "change_pts": 1.5509448685315341,
+        "peer_change_pts": 0.8907960962756589,
+        "vs_peers_pts": 0.6601487722558752,
+        "peers_used": 7
+      },
+      "latest": {
+        "end": "2025-12-27",
+        "core_pct": 0.3480975535920383,
+        "change_pts": -5.169591103877974,
+        "peer_change_pts": 1.2480837535454175,
+        "vs_peers_pts": -6.417674857423392,
+        "peers_used": 7
+      },
+      "verdict": "late gain",
+      "sector": "semis"
+    },
+    {
+      "ticker": "QCOM",
+      "source": "restructuring charges in the 10-K",
+      "filed": "2023-09-24",
+      "charges_pct": 0.019877163595756562,
+      "quotes": [],
+      "headline": {},
+      "url": "",
+      "base_end": "2023-09-24",
+      "base_core_pct": 0.31549413735343385,
+      "next": {
+        "end": "2024-09-29",
+        "core_pct": 0.2990606231712951,
+        "change_pts": -1.643351418213873,
+        "peer_change_pts": 1.5509448685315341,
+        "vs_peers_pts": -3.1942962867454074,
+        "peers_used": 7
+      },
+      "latest": {
+        "end": "2026-09-27",
+        "core_pct": 0.3225417439703154,
+        "change_pts": 0.704760661688153,
+        "peer_change_pts": -10.21863694686985,
+        "vs_peers_pts": 10.923397608558004,
+        "peers_used": 2
+      },
+      "verdict": "faded",
+      "sector": "semis"
+    },
+    {
+      "ticker": "INTC",
+      "source": "restructuring charges in the 10-K",
+      "filed": "2022-12-31",
+      "charges_pct": 0.0170330193167761,
+      "quotes": [],
+      "headline": {},
+      "url": "",
+      "base_end": "2022-12-31",
+      "base_core_pct": 0.38903162368763283,
+      "next": {
+        "end": "2023-12-30",
+        "core_pct": 0.39979346463081805,
+        "change_pts": 1.076184094318522,
+        "peer_change_pts": 4.205014857161046,
+        "vs_peers_pts": -3.1288307628425245,
+        "peers_used": 7
+      },
+      "latest": {
+        "end": "2025-12-27",
+        "core_pct": 0.3480975535920383,
+        "change_pts": -4.093407009559452,
+        "peer_change_pts": 4.216844260402652,
+        "vs_peers_pts": -8.310251269962105,
+        "peers_used": 7
+      },
+      "verdict": "kept costs down",
+      "sector": "semis"
+    },
+    {
+      "ticker": "MU",
+      "source": "8-K",
+      "filed": "2022-12-21",
+      "accn": "0000723125-22-000070",
+      "headline": {
+        "workforce": "approximately 10%",
+        "charges": "$30 million"
+      },
+      "quotes": [
+        "Under the restructure plan, we expect to reduce our headcount by approximately 10% over calendar year 2023, through a combination of voluntary attrition and personnel reductions.",
+        "In connection with the plan, we expect to incur charges of at least $30 million in the second quarter of fiscal 2023, substantially all in cash expenditures."
+      ],
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312522000070/mu-20221221.htm",
+      "base_end": "2022-09-01",
+      "base_core_pct": 0.13596462708888746,
+      "next": {
+        "end": "2023-08-31",
+        "core_pct": 0.25958815958815956,
+        "change_pts": 12.36235324992721,
+        "peer_change_pts": 2.6040910028989894,
+        "vs_peers_pts": 9.75826224702822,
+        "peers_used": 7
+      },
+      "latest": {
+        "end": "2026-09-03",
+        "core_pct": 0.057039673243835784,
+        "change_pts": -7.8924953845051675,
+        "peer_change_pts": 3.433098165258451,
+        "vs_peers_pts": -11.325593549763619,
+        "peers_used": 2
+      },
+      "verdict": "late gain",
+      "sector": "semis"
+    },
+    {
+      "ticker": "INTC",
+      "source": "restructuring charges in the 10-K",
+      "filed": "2021-12-25",
+      "charges_pct": 0.03323041101437538,
+      "quotes": [],
+      "headline": {},
+      "url": "",
+      "base_end": "2021-12-25",
+      "base_core_pct": 0.2750177161368698,
+      "next": {
+        "end": "2022-12-31",
+        "core_pct": 0.38903162368763283,
+        "change_pts": 11.401390755076301,
+        "peer_change_pts": -1.8019259288212075,
+        "vs_peers_pts": 13.203316683897508,
+        "peers_used": 7
+      },
+      "latest": {
+        "end": "2025-12-27",
+        "core_pct": 0.3480975535920383,
+        "change_pts": 7.307983745516849,
+        "peer_change_pts": 1.2248724199933447,
+        "vs_peers_pts": 6.083111325523505,
+        "peers_used": 7
+      },
+      "verdict": "no clear edge",
+      "sector": "semis"
+    },
+    {
+      "ticker": "ON",
+      "source": "8-K",
+      "filed": "2021-03-04",
+      "accn": "0001193125-21-069468",
+      "headline": {
+        "charges": "$58 million and $62 million"
+      },
+      "quotes": [
+        "The Company estimates that it will incur between $58 million and $62 million in aggregate costs during the first half of 2021 in connection with the Employment Separations relating to one-time cash payments for severance, medical benefit continuation payments, payroll taxes and related costs.",
+        "The Company plans to reinvest a substantial portion of the savings generated from the Employment Separations into its continuing workforce and certain business initiatives and opportunities."
+      ],
+      "url": "https://www.sec.gov/Archives/edgar/data/1097864/000119312521069468/d131412d8k.htm",
+      "base_end": "2020-12-31",
+      "base_core_pct": 0.22460513796384396,
+      "reshuffle_quote": "The Company plans to reinvest a substantial portion of the savings generated from the Employment Separations into its continuing workforce and certain business initiatives and opportunities.",
+      "next": {
+        "end": "2021-12-31",
+        "core_pct": 0.18596991008635272,
+        "change_pts": -3.8635227877491243,
+        "peer_change_pts": -4.095687415221333,
+        "vs_peers_pts": 0.23216462747220845,
+        "peers_used": 7
+      },
+      "latest": {
+        "end": "2025-12-31",
+        "core_pct": 0.19821863428628617,
+        "change_pts": -2.6386503677557793,
+        "peer_change_pts": -1.1880565389030262,
+        "vs_peers_pts": -1.4505938288527531,
+        "peers_used": 7
+      },
+      "verdict": "late gain",
+      "sector": "semis"
+    },
+    {
+      "ticker": "NXPI",
+      "source": "restructuring charges in the 10-K",
+      "filed": "2020-12-31",
+      "charges_pct": 0.008941012540640966,
+      "quotes": [],
+      "headline": {},
+      "url": "",
+      "base_end": "2020-12-31",
+      "base_core_pct": 0.30236878773803993,
+      "next": {
+        "end": "2021-12-31",
+        "core_pct": 0.2614119135858266,
+        "change_pts": -4.095687415221333,
+        "peer_change_pts": -3.8635227877491243,
+        "vs_peers_pts": -0.23216462747220845,
+        "peers_used": 7
+      },
+      "latest": {
+        "end": "2025-12-31",
+        "core_pct": 0.2904882223490097,
+        "change_pts": -1.1880565389030262,
+        "peer_change_pts": -2.6386503677557793,
+        "vs_peers_pts": 1.4505938288527531,
+        "peers_used": 7
+      },
+      "verdict": "no clear edge",
+      "sector": "semis"
+    },
+    {
+      "ticker": "HUBS",
+      "source": "8-K",
+      "filed": "2026-10-06",
+      "accn": "0001193125-26-414965",
+      "headline": {
+        "workforce": "approximately 7%",
+        "charges": "$65 million to $75 million"
+      },
+      "quotes": [
+        "On October 1, 2026, the Board of Directors of the Company authorized the Plan that results in the elimination of certain roles, impacting approximately 7% of the Company\u2019s workforce.",
+        "The Company estimates that it will incur charges of approximately $65 million to $75 million in connection with the Plan, consisting primarily of future cash expenditures related to severance, notice period, employee transition and benefits payments."
+      ],
+      "url": "https://www.sec.gov/Archives/edgar/data/1404655/000119312526414965/d183135d8k.htm",
+      "base_end": null,
+      "base_core_pct": null,
+      "verdict": "too early",
+      "sector": "software"
+    },
+    {
+      "ticker": "WDAY",
+      "source": "8-K",
+      "filed": "2026-09-29",
+      "accn": "0001327811-26-000048",
+      "headline": {
+        "workforce": "approximately 2.5%",
+        "charges": "$65 million to $80 million"
+      },
+      "quotes": [
+        "These actions include a reduction of approximately 2.5% of Workday\u2019s current workforce, primarily within Workday\u2019s Product and Technology team, and select leased office space reductions.",
+        "In connection with the above, Workday estimates that it will incur approximately $65 million to $80 million in charges, of which approximately $55 million to $70 million is expected to be recognized in the third quarter of fiscal 2027, and $10 million is expected to be recognized in the fourth quarter of fiscal 2027.",
+        "These charges consist of approximately $40 million to $55 million of future cash expenditures related to severance payments, employee benefits, and related costs and approximately $10 million in non-cash charges for stock-based compensation.",
+        "The charges also consist of approximately $15 million in non-cash charges related to the impairment of certain leased office space."
+      ],
+      "url": "https://www.sec.gov/Archives/edgar/data/1327811/000132781126000048/wday-20260929.htm",
+      "base_end": null,
+      "base_core_pct": null,
+      "reshuffle_quote": "Workday plans to continue to hire in key strategic areas and locations throughout its fiscal 2027.",
+      "verdict": "too early",
+      "sector": "software"
+    },
+    {
+      "ticker": "INTU",
+      "source": "8-K",
+      "filed": "2026-05-20",
+      "accn": "0000896878-26-000024",
+      "headline": {
+        "workforce": "approximately 17%",
+        "charges": "$300 million to $340 million"
+      },
+      "quotes": [
+        "As part of the Plan, the Company will reduce its full-time workforce by approximately 17% and is considering the closure of certain of its sites in service to growing technology teams and capabilities in strategic locations.",
+        "The Company estimates that it will incur approximately $300 million to $340 million in charges in connection with the Plan, primarily in its fourth fiscal quarter ending July 31, 2026."
+      ],
+      "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687826000024/intu-20260520.htm",
+      "base_end": "2026-07-31",
+      "base_core_pct": 0.49109474076837,
+      "verdict": "too early",
+      "sector": "software"
+    },
+    {
+      "ticker": "WDAY",
+      "source": "8-K",
+      "filed": "2026-02-04",
+      "accn": "0001327811-26-000004",
+      "headline": {
+        "workforce": "approximately 2%",
+        "charges": "$135 million"
+      },
+      "quotes": [
+        "These actions are expected to result in the elimination of approximately 2% of Workday\u2019s current workforce, primarily in non-revenue generating roles within Workday\u2019s Global Customer Operations team.",
+        "In connection with the above, Workday estimates that it will incur approximately $135 million in charges which are expected to be recognized in the fourth quarter of fiscal 2026, consisting of approximately $40 million of future cash expenditures related to severance payments, employee benefits, and related costs and approximately $15 million in non-cash charges for stock-based compensation.",
+        "The charges also consist of approximately $80 million in non-cash charges related to the impairment of certain office space and long-lived assets."
+      ],
+      "url": "https://www.sec.gov/Archives/edgar/data/1327811/000132781126000004/wday-20260130.htm",
+      "base_end": "2026-01-31",
+      "base_core_pct": 0.6498115577889447,
+      "reshuffle_quote": "Workday plans to continue to hire in key strategic areas and locations throughout its fiscal 2027, including additional revenue-generating areas to meet its market opportunity.",
+      "verdict": "too early",
+      "sector": "software"
+    },
+    {
+      "ticker": "CRM",
+      "source": "restructuring charges in the 10-K",
+      "filed": "2026-01-31",
+      "charges_pct": 0.01411198073449729,
+      "quotes": [],
+      "headline": {},
+      "url": "",
+      "base_end": "2026-01-31",
+      "base_core_pct": 0.5620228777844671,
+      "verdict": "too early",
+      "sector": "software"
+    },
+    {
+      "ticker": "ADSK",
+      "source": "8-K",
+      "filed": "2026-01-22",
+      "accn": "0000769397-26-000006",
+      "headline": {
+        "workforce": "approximately 7%",
+        "charges": "$135 million to $160 million"
+      },
+      "quotes": [
+        "The Company expects this Plan to result in the termination of approximately 7% of its workforce, or approximately 1,000 employees, with a significant portion of the reductions occurring within customer-facing sales functions.",
+        "The Company expects to incur total pre-tax restructuring charges of approximately $135 million to $160 million, which is primarily attributable to employee termination benefits, in connection with the Plan.",
+        "The Company expects to record pre-tax restructuring charges of approximately $90 million to $110 million in the fourth quarter of fiscal year 2026 (ending January 31, 2026), and the remainder during fiscal year 2027."
+      ],
+      "url": "https://www.sec.gov/Archives/edgar/data/769397/000076939726000006/adsk-20260122.htm",
+      "base_end": "2026-01-31",
+      "base_core_pct": 0.6534832084374133,
+      "reshuffle_quote": "Separately, the Plan also reallocates resources in certain other functions to accelerate Autodesk\u2019s strategic priorities.",
+      "verdict": "too early",
+      "sector": "software"
+    },
+    {
+      "ticker": "ADSK",
+      "source": "8-K",
+      "filed": "2025-02-27",
+      "accn": "0000769397-25-000013",
+      "headline": {
+        "workforce": "approximately 9%",
+        "charges": "$135 million to $150 million"
+      },
+      "quotes": [
+        "Following a review of its business, on February 27, 2025, the Company announced a world-wide restructuring plan (2026 Plan) that includes a reduction in force that will result in the termination of approximately 9% of the Company\u2019s workforce, or approximately 1,350 employees, other exit costs, and facility reductions.",
+        "The Company anticipates incurring total pre-tax restructuring charges of approximately $135 million to $150 million, a substantial majority of which would result in cash expenditures.",
+        "Under the 2026 Plan, the Company recorded restructuring charges of $15 million for the fiscal year ended January 31, 2025."
+      ],
+      "url": "https://www.sec.gov/Archives/edgar/data/769397/000076939725000013/adsk-20250226.htm",
+      "base_end": "2025-01-31",
+      "base_core_pct": 0.6744413635622247,
+      "reshuffle_quote": "The Company is taking these actions to support the Company's initiatives to optimize its go-to-market organization and, at the same time, to reallocate resources to the Company\u2019s strategic priorities of investments in cloud, platform and artificial intelligence.",
+      "next": {
+        "end": "2026-01-31",
+        "core_pct": 0.6534832084374133,
+        "change_pts": -2.0958155124811473,
+        "peer_change_pts": -1.6791192002061694,
+        "vs_peers_pts": -0.41669631227497783,
+        "peers_used": 7
+      },
+      "latest": {
+        "end": "2026-01-31",
+        "core_pct": 0.6534832084374133,
+        "change_pts": -2.0958155124811473,
+        "peer_change_pts": -1.6791192002061694,
+        "vs_peers_pts": -0.41669631227497783,
+        "peers_used": 7
+      },
+      "verdict": "no clear edge yet",
+      "sector": "software"
+    },
+    {
+      "ticker": "WDAY",
+      "source": "8-K",
+      "filed": "2025-02-05",
+      "accn": "0001327811-25-000030",
+      "headline": {
+        "workforce": "8.5%",
+        "charges": "$230 million to $270 million"
+      },
+      "quotes": [
+        "The Plan is expected to result in the elimination of approximately 1,750 positions, or 8.5% of Workday\u2019s current workforce.",
+        "Workday estimates that it will incur approximately $230 million to $270 million in charges in connection with the Plan, of which approximately $60 million to $70 million is expected to be recognized in the fourth quarter of fiscal 2025, and the remainder is expected to be recognized in the first quarter of fiscal 2026.",
+        "These charges consist primarily of approximately $145 million to $175 million of future cash expenditures related to severance payments, employee benefits, and related costs; and approximately $50 million to $60 million in non-cash charges for stock-based compensation.",
+        "The charges also consist of approximately $35 million in non-cash charges related to the impairment of office space that Workday expects to record in the first quarter of fiscal 2026."
+      ],
+      "url": "https://www.sec.gov/Archives/edgar/data/1327811/000132781125000030/wday-20250205.htm",
+      "base_end": "2025-01-31",
+      "base_core_pct": 0.6959507459152261,
+      "reshuffle_quote": "Workday expects to continue to hire in key strategic areas and locations throughout its fiscal year ending January 31, 2026.",
+      "next": {
+        "end": "2026-01-31",
+        "core_pct": 0.6498115577889447,
+        "change_pts": -4.613918812628137,
+        "peer_change_pts": -1.6791192002061694,
+        "vs_peers_pts": -2.9347996124219677,
+        "peers_used": 7
+      },
+      "latest": {
+        "end": "2026-01-31",
+        "core_pct": 0.6498115577889447,
+        "change_pts": -4.613918812628137,
+        "peer_change_pts": -1.6791192002061694,
+        "vs_peers_pts": -2.9347996124219677,
+        "peers_used": 7
+      },
+      "verdict": "early gain",
+      "sector": "software"
+    },
+    {
+      "ticker": "CRM",
+      "source": "restructuring charges in the 10-K",
+      "filed": "2025-01-31",
+      "charges_pct": 0.012165193297268768,
+      "quotes": [],
+      "headline": {},
+      "url": "",
+      "base_end": "2025-01-31",
+      "base_core_pct": 0.5696265998152791,
+      "next": {
+        "end": "2026-01-31",
+        "core_pct": 0.5620228777844671,
+        "change_pts": -0.7603722030811944,
+        "peer_change_pts": -2.0958155124811473,
+        "vs_peers_pts": 1.335443309399953,
+        "peers_used": 7
+      },
+      "latest": {
+        "end": "2026-01-31",
+        "core_pct": 0.5620228777844671,
+        "change_pts": -0.7603722030811944,
+        "peer_change_pts": -2.0958155124811473,
+        "vs_peers_pts": 1.335443309399953,
+        "peers_used": 7
+      },
+      "verdict": "no clear edge yet",
+      "sector": "software"
+    },
+    {
+      "ticker": "INTU",
+      "source": "8-K",
+      "filed": "2024-07-10",
+      "accn": "0000896878-24-000030",
+      "headline": {
+        "workforce": "approximately 1,800 employees",
+        "charges": "$250 million to $260 million"
+      },
+      "quotes": [
+        "As part of the Plan, approximately 1,800 employees will exit the Company and the Company will close its Boise and Edmonton sites in service to growing technology teams and capabilities in strategic locations.",
+        "The Company estimates that it will incur approximately $250 million to $260 million in charges in connection with the Plan, primarily in its fourth fiscal quarter ending July 31, 2024.",
+        "These charges consist of approximately $217 million to $227 million in future cash expenditures related to severance payments and employee benefits and approximately $33 million in non-cash charges for share-based compensation and charges associated with the site closures."
+      ],
+      "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687824000030/intu-20240710.htm",
+      "base_end": "2024-07-31",
+      "base_core_pct": 0.5209702179920171,
+      "reshuffle_quote": "On July 10, 2024, Intuit Inc. (the \u201cCompany\u201d) announced a plan of reorganization (the \u201cPlan\u201d) focused on reallocating resources to the Company\u2019s key growth areas.",
+      "next": {
+        "end": "2025-07-31",
+        "core_pct": 0.5078859327704317,
+        "change_pts": -1.3084285221585445,
+        "peer_change_pts": -1.9755471074850095,
+        "vs_peers_pts": 0.667118585326465,
+        "peers_used": 7
+      },
+      "latest": {
+        "end": "2026-07-31",
+        "core_pct": 0.49109474076837,
+        "change_pts": -2.987547722364714,
+        "peer_change_pts": -4.071362619966157,
+        "vs_peers_pts": 1.0838148976014432,
+        "peers_used": 3
+      },
+      "verdict": "no clear edge",
+      "sector": "software"
+    },
+    {
+      "ticker": "WDAY",
+      "source": "restructuring charges in the 10-K",
+      "filed": "2023-01-31",
+      "charges_pct": 0.006435006435006435,
+      "quotes": [],
+      "headline": {},
+      "url": "",
+      "base_end": "2023-01-31",
+      "base_core_pct": 0.7541827541827542,
+      "next": {
+        "end": "2024-01-31",
+        "core_pct": 0.7308169169307067,
+        "change_pts": -2.336583725204744,
+        "peer_change_pts": -0.49118483147669867,
+        "vs_peers_pts": -1.8453988937280452,
+        "peers_used": 7
+      },
+      "latest": {
+        "end": "2026-01-31",
+        "core_pct": 0.6498115577889447,
+        "change_pts": -10.437119639380942,
+        "peer_change_pts": -4.50182900640852,
+        "vs_peers_pts": -5.935290632972422,
+        "peers_used": 7
+      },
+      "verdict": "kept costs down",
+      "sector": "software"
+    },
+    {
+      "ticker": "HUBS",
+      "source": "8-K",
+      "filed": "2023-01-31",
+      "accn": "0001193125-23-019779",
+      "headline": {
+        "workforce": "approximately 7%",
+        "charges": "$72.0 million to $105.0 million"
+      },
+      "quotes": [
+        "On January 25, 2023, the Board of Directors of HubSpot, Inc. (the \u201cCompany\u201d) authorized a restructuring plan (the \u201cPlan\u201d) that is designed to reduce operating costs and enable investment in key opportunities for long-term growth while driving continued profitability.",
+        "The Plan includes a reduction of the Company\u2019s current workforce by approximately 7% and a lease consolidation to create higher density across our workspaces.",
+        "The Company estimates that it will incur charges of approximately $72.0 million to $105.0 million in connection with the Plan, consisting primarily of cash expenditures. $24.0 million to $31.0 million of the charges under the Plan are related to employee severance costs and $48.0 million to $74.0 million of the charges are related to lease consolidation."
+      ],
+      "url": "https://www.sec.gov/Archives/edgar/data/1404655/000119312523019779/d417597d8k.htm",
+      "base_end": "2022-12-31",
+      "base_core_pct": 0.8814779467454357,
+      "next": {
+        "end": "2023-12-31",
+        "core_pct": 0.892050151366445,
+        "change_pts": 1.0572204621009385,
+        "peer_change_pts": -2.336583725204744,
+        "vs_peers_pts": 3.3938041873056823,
+        "peers_used": 7
+      },
+      "latest": {
+        "end": "2025-12-31",
+        "core_pct": 0.833964281539799,
+        "change_pts": -4.751366520563671,
+        "peer_change_pts": -6.833597513464451,
+        "vs_peers_pts": 2.0822309929007794,
+        "peers_used": 7
+      },
+      "verdict": "no clear edge",
+      "sector": "software"
+    },
+    {
+      "ticker": "CRM",
+      "source": "8-K",
+      "filed": "2023-01-04",
+      "accn": "0001108524-23-000003",
+      "headline": {
+        "workforce": "approximately 10 percent",
+        "charges": "$1.4 billion to $2.1 billion"
+      },
+      "quotes": [
+        "On January 4, 2023, Salesforce, Inc. (the \u201cCompany\u201d) announced a restructuring plan (the \u201cPlan\u201d) intended to reduce operating costs, improve operating margins, and continue advancing the Company\u2019s ongoing commitment to profitable growth.",
+        "The Plan includes a reduction of the Company\u2019s current workforce by approximately 10 percent and select real estate exits and office space reductions within certain markets.",
+        "The Company estimates that it will incur approximately $1.4 billion to $2.1 billion in charges in connection with the Plan, of which approximately $800 million to $1.0 billion is expected to be incurred in the fourth quarter of fiscal 2023.",
+        "These charges consist primarily of $1.0 billion to $1.4 billion in charges related to employee transition, severance payments, employee benefits, and share-based compensation; and $450 million to $650 million in exit charges associated with the office space reductions."
+      ],
+      "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852423000003/crm-20230104.htm",
+      "base_end": "2023-01-31",
+      "base_core_pct": 0.6740877774942587,
+      "next": {
+        "end": "2024-01-31",
+        "core_pct": 0.5828671428981266,
+        "change_pts": -9.122063459613216,
+        "peer_change_pts": -0.49118483147669867,
+        "vs_peers_pts": -8.630878628136518,
+        "peers_used": 7
+      },
+      "latest": {
+        "end": "2026-01-31",
+        "core_pct": 0.5620228777844671,
+        "change_pts": -11.206489970979161,
+        "peer_change_pts": -4.50182900640852,
+        "vs_peers_pts": -6.704660964570642,
+        "peers_used": 7
+      },
+      "verdict": "kept costs down",
+      "sector": "software"
+    },
+    {
+      "ticker": "KMB",
+      "source": "8-K",
+      "filed": "2026-11-02",
+      "accn": "0001104659-26-120990",
+      "headline": {
+        "charges": "$3.1 billion"
+      },
+      "quotes": [
+        "The Program is expected to result in cumulative pre-tax charges of approximately $3.1 billion ($2.5 billion cash and $0.6 billion non-cash) over this period, with cash charges primarily related to supply chain network optimization (approximately $0.8 billion), enterprise resource planning and technology integration (approximately $0.6 billion), workforce optimization (approximately $0.4 billion), advisory services (approximately $0.4 billion) and program management and other restructuring and integration costs (approximately $0.3 billion)."
+      ],
+      "url": "https://www.sec.gov/Archives/edgar/data/55785/000110465926120990/tm2628636d1_8k.htm",
+      "base_end": null,
+      "base_core_pct": null,
+      "verdict": "no data",
+      "sector": "staples"
+    },
+    {
+      "ticker": "PG",
+      "source": "restructuring charges in the 10-K",
+      "filed": "2026-06-30",
+      "charges_pct": 0.014132732787940068,
+      "quotes": [],
+      "headline": {},
+      "url": "",
+      "base_end": "2026-06-30",
+      "base_core_pct": 0.2989934736648589,
+      "verdict": "too early",
+      "sector": "staples"
+    },
+    {
+      "ticker": "CL",
+      "source": "8-K",
+      "filed": "2026-05-01",
+      "accn": "0000021665-26-000022",
+      "headline": {
+        "charges": "$350 million and $550 million"
+      },
+      "quotes": [
+        "The program includes initiatives to better align the Company\u2019s organizational structure to support its strategic initiatives, optimize the Company\u2019s global supply chain to drive agility and efficiencies and simplify and streamline its organizational structure to reduce overhead costs.",
+        "The Strategic Growth and Productivity Program is now estimated to result in cumulative pre-tax charges, once all initiatives are approved and implemented, totaling between $350 million and $550 million, increased from $200 million to $300 million.",
+        "These pretax charges are currently estimated to be comprised of the following: employee-related costs, including severance and other termination benefits (70% to 80%) and asset-related costs and other charges (20% to 30%), which include accelerated depreciation, asset write-offs, contract termination and other exit costs.",
+        "It is estimated that approximately 80% to 90% of the charges will result in cash expenditures and substantially all charges resulting from the program will be incurred by December 31, 2028."
+      ],
+      "url": "https://www.sec.gov/Archives/edgar/data/21665/000002166526000022/cl-20260430.htm",
+      "base_end": "2025-12-31",
+      "base_core_pct": 0.40570110882150917,
+      "verdict": "too early",
+      "sector": "staples"
+    },
+    {
+      "ticker": "HSY",
+      "source": "restructuring charges in the 10-K",
+      "filed": "2025-12-31",
+      "charges_pct": 0.00508023210625272,
+      "quotes": [],
+      "headline": {},
+      "url": "",
+      "base_end": "2025-12-31",
+      "base_core_pct": 0.21571157630277538,
+      "verdict": "too early",
+      "sector": "staples"
+    },
+    {
+      "ticker": "CL",
+      "source": "8-K",
+      "filed": "2025-10-31",
+      "accn": "0000021665-25-000052",
+      "headline": {
+        "charges": "$200 and $300 million"
+      },
+      "quotes": [
+        "The program includes initiatives to better align the Company\u2019s organizational structure to support its strategic initiatives, optimize the Company\u2019s global supply chain to drive agility and efficiencies and simplify and streamline its organizational structure to reduce overhead costs.",
+        "The Strategic Growth and Productivity Program is estimated to result in cumulative pre-tax charges, once all initiatives are approved and implemented, totaling between $200 and $300 million, which is currently estimated to be comprised of the following: employee-related costs, including severance and other termination benefits (65% to 75%) and asset-related costs and other charges (25% to 35%), which include accelerated depreciation, asset write-offs, contract termination and other exit costs.",
+        "It is estimated that approximately 75% to 85% of the charges will result in cash expenditures and substantially all charges resulting from the program will be incurred by December 31, 2028.",
+        "It is estimated that the cumulative pretax charges, once all projects are approved and implemented, will relate to initiatives undertaken in North America (15% to 20%), Latin America (15% to 20%), Europe (10% to 15%), Asia Pacific (10% to 15%), Africa/Eurasia (5% to 10%), Hill\u2019s Pet Nutrition (10% to 15%) and Corporate (10% to 15%)."
+      ],
+      "url": "https://www.sec.gov/Archives/edgar/data/21665/000002166525000052/cl-20251031.htm",
+      "base_end": "2025-12-31",
+      "base_core_pct": 0.40570110882150917,
+      "verdict": "too early",
+      "sector": "staples"
+    },
+    {
+      "ticker": "GIS",
+      "source": "8-K",
+      "filed": "2025-10-01",
+      "accn": "0001193125-25-225852",
+      "headline": {
+        "charges": "$64 million"
+      },
+      "quotes": [
+        "These charges are expected to consist of approximately $64 million of asset write-offs and $18 million of other costs, including severance.",
+        "We expect to recognize $43 million of asset write-offs and $6 million of other costs, including severance, in the second quarter of fiscal 2026."
+      ],
+      "url": "https://www.sec.gov/Archives/edgar/data/40704/000119312525225852/d935094d8k.htm",
+      "base_end": "2025-05-25",
+      "base_core_pct": 0.18999722886496362,
+      "next": {
+        "end": "2026-05-31",
+        "core_pct": 0.19780619389294749,
+        "change_pts": 0.7808965027983866,
+        "peer_change_pts": 0.5118005011259141,
+        "vs_peers_pts": 0.2690960016724725,
+        "peers_used": 5
+      },
+      "latest": {
+        "end": "2026-05-31",
+        "core_pct": 0.19780619389294749,
+        "change_pts": 0.7808965027983866,
+        "peer_change_pts": 0.5118005011259141,
+        "vs_peers_pts": 0.2690960016724725,
+        "peers_used": 5
+      },
+      "verdict": "no clear edge yet",
+      "sector": "staples"
+    },
+    {
+      "ticker": "CL",
+      "source": "8-K",
+      "filed": "2025-08-01",
+      "accn": "0000021665-25-000040",
+      "headline": {
+        "charges": "$200 and $300 million"
+      },
+      "quotes": [
+        "The program includes initiatives to better align the Company\u2019s organizational structure to support its strategic initiatives, optimize the Company\u2019s global supply chain to drive agility and efficiencies and simplify and streamline its organizational structure to reduce overhead costs.",
+        "The Productivity Program is projected to result in cumulative pre-tax charges, once all initiatives are approved and implemented, totaling between $200 and $300 million over the course of the three-year program."
+      ],
+      "url": "https://www.sec.gov/Archives/edgar/data/21665/000002166525000040/cl-20250731.htm",
+      "base_end": "2025-12-31",
+      "base_core_pct": 0.40570110882150917,
+      "verdict": "too early",
+      "sector": "staples"
+    },
+    {
+      "ticker": "PG",
+      "source": "restructuring charges in the 10-K",
+      "filed": "2025-06-30",
+      "charges_pct": 0.013217217977314793,
+      "quotes": [],
+      "headline": {},
+      "url": "",
+      "base_end": "2025-06-30",
+      "base_core_pct": 0.29387546865359976,
+      "next": {
+        "end": "2026-06-30",
+        "core_pct": 0.2989934736648589,
+        "change_pts": 0.5118005011259141,
+        "peer_change_pts": 0.5670513766694683,
+        "vs_peers_pts": -0.05525087554355412,
+        "peers_used": 4
+      },
+      "latest": {
+        "end": "2026-06-30",
+        "core_pct": 0.2989934736648589,
+        "change_pts": 0.5118005011259141,
+        "peer_change_pts": 0.5670513766694683,
+        "vs_peers_pts": -0.05525087554355412,
+        "peers_used": 4
+      },
+      "verdict": "no clear edge yet",
+      "sector": "staples"
+    },
+    {
+      "ticker": "GIS",
+      "source": "8-K",
+      "filed": "2025-05-27",
+      "accn": "0001193125-25-127594",
+      "headline": {
+        "charges": "$130 million"
+      },
+      "quotes": [
+        "The Company anticipates that the series of actions related to the transformation initiative will be substantially completed by the end of fiscal 2028 and will result in total charges of approximately $130 million, of which approximately $120 million will be cash.",
+        "The Company expects to record approximately $70 million of the total anticipated charges in the fourth quarter of fiscal 2025, primarily reflecting severance expenses."
+      ],
+      "url": "https://www.sec.gov/Archives/edgar/data/40704/000119312525127594/d908212d8k.htm",
+      "base_end": "2025-05-25",
+      "base_core_pct": 0.18999722886496362,
+      "next": {
+        "end": "2026-05-31",
+        "core_pct": 0.19780619389294749,
+        "change_pts": 0.7808965027983866,
+        "peer_change_pts": 0.5118005011259141,
+        "vs_peers_pts": 0.2690960016724725,
+        "peers_used": 5
+      },
+      "latest": {
+        "end": "2026-05-31",
+        "core_pct": 0.19780619389294749,
+        "change_pts": 0.7808965027983866,
+        "peer_change_pts": 0.5118005011259141,
+        "vs_peers_pts": 0.2690960016724725,
+        "peers_used": 5
+      },
+      "verdict": "no clear edge yet",
+      "sector": "staples"
+    },
+    {
+      "ticker": "PG",
+      "source": "restructuring charges in the 10-K",
+      "filed": "2024-06-30",
+      "charges_pct": 0.007841597353609633,
+      "quotes": [],
+      "headline": {},
+      "url": "",
+      "base_end": "2024-06-30",
+      "base_core_pct": 0.3011101988362546,
+      "next": {
+        "end": "2025-06-30",
+        "core_pct": 0.29387546865359976,
+        "change_pts": -0.7234730182654858,
+        "peer_change_pts": -0.17705658177078892,
+        "vs_peers_pts": -0.5464164364946968,
+        "peers_used": 6
+      },
+      "latest": {
+        "end": "2026-06-30",
+        "core_pct": 0.2989934736648589,
+        "change_pts": -0.2116725171395717,
+        "peer_change_pts": 1.0294924966598562,
+        "vs_peers_pts": -1.241165013799428,
+        "peers_used": 5
+      },
+      "verdict": "late gain",
+      "sector": "staples"
+    },
+    {
+      "ticker": "KMB",
+      "source": "8-K",
+      "filed": "2024-03-27",
+      "accn": "0000055785-24-000045",
+      "headline": {
+        "charges": "$1.5 billion"
+      },
+      "quotes": [
+        "The transformation initiative is expected to result in cumulative charges of approximately $1.5 billion pre-tax over that period.",
+        "Cash costs are expected to be approximately half of that amount, primarily related to workforce reductions."
+      ],
+      "url": "https://www.sec.gov/Archives/edgar/data/55785/000005578524000045/pre-20240325.htm",
+      "base_end": null,
+      "base_core_pct": null,
+      "verdict": "no data",
+      "sector": "staples"
+    },
+    {
+      "ticker": "HSY",
+      "source": "8-K",
+      "filed": "2024-02-08",
+      "accn": "0000047111-24-000004",
+      "headline": {
+        "charges": "$200 million to $250 million"
+      },
+      "quotes": [
+        "On February 2, 2024, the Board of Directors of the Company approved a multi-year productivity initiative (\u201cAdvancing Agility & Automation\u201d or \u201cAAA\u201d) to improve supply chain and manufacturing-related spend, optimize selling, general and administrative expenses, leverage new technology and business models to further simplify and automate processes, and generate long-term savings.",
+        "The Company estimates that the AAA Initiative will result in total pre-tax costs of $200 million to $250 million from inception through 2026.",
+        "This estimate primarily includes program office execution and third-party costs supporting the design and implementation of the new organizational structure of $100 million to $120 million, as well as implementation and technology capability costs of $55 million to $70 million.",
+        "Additionally, we expect to incur employee severance and related separation benefits of $45 million to $60 million as we facilitate workforce reductions and reallocate resources to further drive the Company\u2019s strategic priorities."
+      ],
+      "url": "https://www.sec.gov/Archives/edgar/data/47111/000004711124000004/hsy-20240202.htm",
+      "base_end": "2023-12-31",
+      "base_core_pct": 0.22270844439476536,
+      "reshuffle_quote": "Additionally, we expect to incur employee severance and related separation benefits of $45 million to $60 million as we facilitate workforce reductions and reallocate resources to further drive the Company\u2019s strategic priorities.",
+      "next": {
+        "end": "2024-12-31",
+        "core_pct": 0.216868591640814,
+        "change_pts": -0.5839852753951352,
+        "peer_change_pts": -0.23701507308888647,
+        "vs_peers_pts": -0.34697020230624875,
+        "peers_used": 6
+      },
+      "latest": {
+        "end": "2025-12-31",
+        "core_pct": 0.21571157630277538,
+        "change_pts": -0.6996868091989988,
+        "peer_change_pts": 0.40890998976014226,
+        "vs_peers_pts": -1.108596798959141,
+        "peers_used": 6
+      },
+      "verdict": "late gain",
+      "sector": "staples"
+    },
+    {
+      "ticker": "CLX",
+      "source": "restructuring charges in the 10-K",
+      "filed": "2023-06-30",
+      "charges_pct": 0.00960887806198403,
+      "quotes": [],
+      "headline": {},
+      "url": "",
+      "base_end": "2023-06-30",
+      "base_core_pct": 0.17877926647719583,
+      "next": {
+        "end": "2024-06-30",
+        "core_pct": 0.18229240095869167,
+        "change_pts": 0.35131344814958443,
+        "peer_change_pts": 1.143873947616815,
+        "vs_peers_pts": -0.7925604994672305,
+        "peers_used": 6
+      },
+      "latest": {
+        "end": "2025-06-30",
+        "core_pct": 0.17525337837837837,
+        "change_pts": -0.3525888098817459,
+        "peer_change_pts": 1.550447018815884,
+        "vs_peers_pts": -1.90303582869763,
+        "peers_used": 6
+      },
+      "verdict": "late gain",
+      "sector": "staples"
+    },
+    {
+      "ticker": "CL",
+      "source": "8-K",
+      "filed": "2022-01-28",
+      "accn": "0001157523-22-000117",
+      "headline": {},
+      "quotes": [
+        "The program is intended to reallocate resources toward the Company\u2019s strategic priorities and faster growth businesses, drive efficiencies in the Company\u2019s operations and streamline the Company\u2019s supply chain to reduce structural costs.",
+        "It is estimated that approximately 90% of the charges will result in cash expenditures.",
+        "Potential risks and uncertainties that could cause actual results to differ from expected results include, among others, whether the Company will be able to implement the 2022 Global Productivity Initiative as planned, whether the expected amount of the costs associated with the 2022 Global Productivity Initiative will exceed the Company\u2019s forecasts and whether the Company will be able to realize the full amount of estimated savings from the 2022 Global Productivity Initiative."
+      ],
+      "url": "https://www.sec.gov/Archives/edgar/data/21665/000115752322000117/a52570001.htm",
+      "base_end": "2021-12-31",
+      "base_core_pct": 0.3853969347339418,
+      "reshuffle_quote": "The program is intended to reallocate resources toward the Company\u2019s strategic priorities and faster growth businesses, drive efficiencies in the Company\u2019s operations and streamline the Company\u2019s supply chain to reduce structural costs.",
+      "next": {
+        "end": "2022-12-31",
+        "core_pct": 0.3832025379863082,
+        "change_pts": -0.2194396747633609,
+        "peer_change_pts": 0.9700098619131305,
+        "vs_peers_pts": -1.1894495366764914,
+        "peers_used": 6
+      },
+      "latest": {
+        "end": "2025-12-31",
+        "core_pct": 0.40570110882150917,
+        "change_pts": 2.030417408756735,
+        "peer_change_pts": 2.218744977786552,
+        "vs_peers_pts": -0.18832756902981718,
+        "peers_used": 6
+      },
+      "verdict": "faded",
+      "sector": "staples"
+    },
+    {
+      "ticker": "GIS",
+      "source": "8-K",
+      "filed": "2021-06-04",
+      "accn": "0001564590-21-031687",
+      "headline": {},
+      "quotes": [],
+      "url": "https://www.sec.gov/Archives/edgar/data/40704/000156459021031687/gis-8ka_20210505.htm",
+      "base_end": "2021-05-30",
+      "base_core_pct": 1.5160332541567696,
+      "next": {
+        "end": "2022-05-29",
+        "core_pct": 1.588389635946212,
+        "change_pts": 7.235638178944237,
+        "peer_change_pts": -0.7029027329586934,
+        "vs_peers_pts": 7.938540911902931,
+        "peers_used": 6
+      },
+      "latest": {
+        "end": "2026-05-31",
+        "core_pct": 0.19780619389294749,
+        "change_pts": -131.8227060263822,
+        "peer_change_pts": 2.2664256171396833,
+        "vs_peers_pts": -134.08913164352188,
+        "peers_used": 5
+      },
+      "verdict": "late gain",
+      "sector": "staples"
+    },
+    {
+      "ticker": "GIS",
+      "source": "8-K",
+      "filed": "2021-05-06",
+      "accn": "0001564590-21-024548",
+      "headline": {},
+      "quotes": [],
+      "url": "https://www.sec.gov/Archives/edgar/data/40704/000156459021024548/gis-8k_20210505.htm",
+      "base_end": "2021-05-30",
+      "base_core_pct": 1.5160332541567696,
+      "next": {
+        "end": "2022-05-29",
+        "core_pct": 1.588389635946212,
+        "change_pts": 7.235638178944237,
+        "peer_change_pts": -0.7029027329586934,
+        "vs_peers_pts": 7.938540911902931,
+        "peers_used": 6
+      },
+      "latest": {
+        "end": "2026-05-31",
+        "core_pct": 0.19780619389294749,
+        "change_pts": -131.8227060263822,
+        "peer_change_pts": 2.2664256171396833,
+        "vs_peers_pts": -134.08913164352188,
+        "peers_used": 5
+      },
+      "verdict": "late gain",
+      "sector": "staples"
+    }
+  ],
+  "untrusted_text": true,
+  "note": "Each program is measured against its own sector's peers: core cost (sales and marketing + R&D + G&A, or SG&A where a company reports no R&D) as a share of revenue, the company's change minus the peers' median change. 'Held' counts programs that kept costs down or gained late, out of programs with two full years after them; 'early gain' is out of programs with one year so far. It shows what happened, not why.",
+  "years": 6,
+  "studies": {
+    "industrials": "39fd0035c0f5",
+    "retail": "5e3d2f8d340e",
+    "semis": "7f0447ae1660",
+    "software": "d0ca903e458d",
+    "staples": "bd0d3064b1c7"
+  },
+  "study_id": "52227b980dc5"
+}

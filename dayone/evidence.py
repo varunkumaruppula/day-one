@@ -86,7 +86,11 @@ class _TextExtractor(HTMLParser):
 
     def handle_data(self, data: str) -> None:
         if not self._skip:
-            self.parts.append(data)
+            # A browser shows a line break inside text as a space, so a sentence wrapped in
+            # the HTML source stays one sentence. A blank line (a paragraph break in a plain
+            # text filing) stays a break.
+            data = re.sub(r"\n[ \t\r\f\v]*\n\s*", "\x00", data)
+            self.parts.append(re.sub(r"\s+", " ", data).replace("\x00", "\n"))
 
 
 def html_to_text(html: str) -> str:

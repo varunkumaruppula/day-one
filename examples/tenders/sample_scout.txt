@@ -1,0 +1,16 @@
+MADE-UP SAMPLE in the shape of a SAM.gov opportunities response. The agencies, notices and numbers are invented; nothing here is a real tender.
+
+fit 4  [MADE-UP] Enterprise cost reduction and process improvement assessment
+       DEPARTMENT OF EXAMPLES.OFFICE OF SAMPLE PROGRAMS, Solicitation, due 2027-01-15 (38 days)
+       [ ] The contractor shall assess administrative costs across four bureaus and recommend cost reduction options with benchmarking against peer agencies.
+       [ ] Proposals must not exceed 20 pages.
+       [ ] The technical volume is due January 15, 2027.
+       [ ] Evaluation criteria are technical approach, past performance and price.
+       [ ] The period of performance is 12 months.
+fit 2  [MADE-UP] Data analytics and benchmarking support for budget office
+       DEPARTMENT OF EXAMPLES.BUDGET OFFICE OF SPECIMENS, Sources Sought, due 2027-01-08 (31 days)
+       [ ] Capability statements must not exceed 5 pages and are due January 8, 2027.
+
+skipped: [MADE-UP] AI-enabled claims processing modernization (4 days to respond)
+skipped: [MADE-UP] Organizational assessment for a regional office (set aside: Total Small Business Set-Aside (FAR 19.5))
+skipped: [MADE-UP] Janitorial services for a field office (NAICS 561720 is outside the offer)

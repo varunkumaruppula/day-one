@@ -1,0 +1,11 @@
+Salesforce, Inc. (CRM) had revenue of $41.52 billion in its latest fiscal year, and spent $14.35 billion on sales and marketing.
+Its peers spent this share of revenue on sales and marketing: ADBE 27.3%, ADSK 32.9%, DDOG 27.9%, HUBS 44.1%, INTU 25.8%, NOW 33.0%, WDAY 27.4%.
+The firm's rule: a conservative saving closes 50% of the gap to the peer median, applied to revenue.
+
+q1. What share of revenue does CRM spend on sales and marketing?
+q2. What is the peers' median share for sales and marketing?
+q3. How many percentage points above the median is it?
+q4. What is the conservative saving, in dollars a year?
+q5. Of the sized cost lines, which has the biggest gap to its median?
+
+Answer with: dayone case check fa94c1120b3a "<q1>" "<q2>" ...

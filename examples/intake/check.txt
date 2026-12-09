@@ -1,0 +1,19 @@
+Made-up data for a fictional company.
+
+19 accounts mapped by the rules in method/intake.md
+
+  revenue           reported   1,000,000,000  mapped   1,000,000,000  ties
+  cost_of_revenue   reported     180,000,000  mapped     180,000,000  ties
+  sm                reported     275,000,000  mapped     275,000,000  ties
+  rd                reported     175,000,000  mapped     175,000,000  ties
+  ga                reported      70,000,000  mapped      75,500,000  gap +5,500,000
+  operating_income  reported     300,000,000  mapped     294,500,000  gap -5,500,000
+
+blocker  tie        ga: mapped 75,500,000 against reported 70,000,000 (gap +5,500,000)
+                    look at: 8400 Insurance; 8500 Strategic initiatives pool; 8600 Travel and entertainment
+blocker  tie        operating_income: mapped 294,500,000 against reported 300,000,000 (gap -5,500,000)
+warning  unmapped   1 account(s) match no rule: 8500 Strategic initiatives pool
+blocker  duplicate  account 8400 Insurance appears 2 times
+warning  credit     account 8600 Travel and entertainment is negative (-1,500,000) in a cost line
+
+Not ready: fix the blockers.

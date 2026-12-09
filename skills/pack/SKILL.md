@@ -1,6 +1,6 @@
 ---
 name: pack
-description: Format a Day-One week-one pack (memo, hypotheses, client data request, expert interview guide, three-slide outline) from a run's results. Use after run_benchmark and get_evidence, or when asked to redraft or reformat a Day-One memo.
+description: Format a Day-One week-one pack (memo, hypotheses, client data request, expert interview guide, three-slide outline) from a run's results. Use after run_benchmark, the checks and get_evidence, or when asked to redraft or reformat a Day-One memo.
 ---
 
 # Writing the Day-One pack
@@ -21,9 +21,14 @@ five. Plain words. Short sentences. Every number tagged with its key.
    says so.
 4. **How the range is sized**: a small table with the addressable share, the
    conservative case (gap to median) and the stretch case (gap to best quartile).
-5. **What the company itself says**: two or three verbatim quotes from `get_evidence`,
+5. **How solid the numbers are**: one line on the cross-check (how many numbers were
+   found in the filed 10-Ks) and one line per sized gap on the leave-one-peer-out
+   range, with keys.
+6. **What the company itself says**: two or three verbatim quotes from `get_evidence`,
    in double quotes, with the filing they came from.
-6. **Caveats**: every flag that changes the meaning of a number.
+7. **What peers are already doing**: up to three verbatim quotes from `cost_actions`
+   (restructuring 8-Ks), with the company, the filing date and the link.
+8. **Caveats**: every flag that changes the meaning of a number.
 
 ## The rest of the pack
 

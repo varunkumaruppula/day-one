@@ -2862,7 +2862,7 @@
     "sec_requests": 0
   },
   "reports": {
-    "html": "/home/claude/dayone-data/runs/fcf4a9b42083/report.html",
-    "xlsx": "/home/claude/dayone-data/runs/fcf4a9b42083/benchmark.xlsx"
+    "html": "report.html",
+    "xlsx": "benchmark.xlsx"
   }
 }

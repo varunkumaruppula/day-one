@@ -1,0 +1,41 @@
+Turning points from 2025-12-08 to 2026-12-08, strongest first:
+
+   8  HUBS  HUBSPOT INC
+        2026-11-12  ceo_change: "On November 12, 2026, HubSpot, Inc. (the “Company”) announced that Yamini Rangan has stepped down as President"
+        2026-10-06  restructuring: "On October 1, 2026, the Board of Directors of the Company authorized the Plan that results in the elimination "
+        2026-12-08  cost_gap
+        2023-01-31  weak_track_record: "On January 25, 2023, the Board of Directors of HubSpot, Inc. (the “Company”) authorized a restructuring plan ("
+        core cost +19.6 pts against the others' median
+   7  ADBE  ADOBE INC.
+        2026-03-12  ceo_change: "On March 9, 2026, Shantanu Narayen notified Adobe of his decision to transition from his role as Adobe’s Chief"
+        2026-09-08  ceo_change: "On September 2, 2026, the Board of Directors (the “Board”) of Adobe Inc. (the “Company”) appointed Anil Chakra"
+        2026-12-01  ceo_change: "On September 8, 2026, Adobe Inc. (the “Company”) filed a Current Report on Form 8-K (the “Original Filing”) an"
+        2026-06-11  cfo_change: "On June 8, 2026, Daniel Durn notified the Company of his decision to resign as Chief Financial Officer and Exe"
+        core cost -13.0 pts against the others' median
+   7  WDAY  Workday, Inc.
+        2026-02-09  ceo_change: "On February 6, 2026, the Board of Directors (the “Board”) of Workday, Inc. (“Workday”) appointed Aneel Bhusri,"
+        2026-02-04  restructuring: "On February 4, 2026, certain functions within Workday announced reorganizations designed to better align their"
+        2026-09-29  restructuring: "On September 29, 2026, certain functions within Workday announced reorganizations designed to better align tea"
+        2026-02-04  impairment: "The information contained in Item 2.05 above with respect to impairment charges related to certain office spac"
+        core cost +1.2 pts against the others' median
+   5  ADSK  Autodesk, Inc.
+        2026-01-22  restructuring: "On January 22, 2026, Autodesk, Inc. (“Autodesk” or the “Company”) announced a world-wide restructuring plan (t"
+        2026-12-08  margin_fall
+        2026-12-08  repeat_restructuring
+        core cost +1.6 pts against the others' median
+   4  DDOG  Datadog, Inc.
+        2026-12-08  cost_gap
+        2026-12-08  margin_fall
+        core cost +17.5 pts against the others' median
+   4  INTU  INTUIT INC.
+        2026-05-20  restructuring: "On May 20, 2026, the Company announced a plan (the “Plan”) to simplify its organizational structure and become"
+        2024-07-10  weak_track_record: "As part of the Plan, approximately 1,800 employees will exit the Company and the Company will close its Boise "
+        2026-12-08  repeat_restructuring
+        core cost -15.9 pts against the others' median
+   1  CRM   Salesforce, Inc.
+        2026-08-05  other_top_change: "On August 5, 2026, Salesforce, Inc. (the “Company”) announced that Srini Tallapragada has decided to step down"
+        core cost -8.8 pts against the others' median
+   0  NOW   ServiceNow, Inc.
+        core cost -1.2 pts against the others' median
+
+Wrote radar.json. Study eda4243762d0 saved for checking briefs.

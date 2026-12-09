@@ -1,0 +1,11 @@
+COST      355,000 employees (+4.1%), revenue per employee $854K, announced cuts: 0
+BJ         35,000 employees (+6.1%), revenue per employee $613K, announced cuts: 0
+KR        403,000 employees (-1.5%), revenue per employee $366K, announced cuts: 0
+WMT     2,100,000 employees (+0.0%), revenue per employee $340K, announced cuts: 0
+TGT       415,000 employees (-5.7%), revenue per employee $252K, announced cuts: 0
+DG        194,000 employees (-0.1%), revenue per employee $220K, announced cuts: 0
+DLTR      150,000 employees (n/a), revenue per employee $129K, announced cuts: 0
+
+Employees as each 10-K states them (the total, as of a date, where given). Revenue and core cost per employee depend on the business model, contractors and outsourcing, so compare companies that work alike.
+
+Study 886db710fe08 saved.

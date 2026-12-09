@@ -1,0 +1,152 @@
+{
+  "scanner": "headcount",
+  "companies": [
+    {
+      "ticker": "COST",
+      "name": "COSTCO WHOLESALE CORP /NEW",
+      "report": {
+        "accn": "0000909832-26-000093",
+        "filed": "2026-10-07",
+        "form": "10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm",
+        "words": 31509
+      },
+      "fiscal_year_end": "2026-08-30",
+      "employees": 355000.0,
+      "quote": "At the end of 2026, we employed 355,000 employees worldwide.",
+      "revenue_per_employee_usd": 853954.9295774648,
+      "core_cost_per_employee_usd": 76591.54929577465,
+      "employees_prior": 341000.0,
+      "employee_change_pct": 0.04105571847507328,
+      "workforce_cuts": [],
+      "revenue_per_employee_peer_median_usd": 296041.67814113596,
+      "core_cost_per_employee_peer_median_usd": 56165.05670103093
+    },
+    {
+      "ticker": "BJ",
+      "name": "BJ's Wholesale Club Holdings, Inc.",
+      "report": {
+        "accn": "0001531152-26-000007",
+        "filed": "2026-03-12",
+        "form": "10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1531152/000153115226000007/bj-20260131.htm",
+        "words": 48560
+      },
+      "fiscal_year_end": "2026-01-31",
+      "employees": 35000.0,
+      "quote": "As of January 31, 2026, we had over 35,000 full-time and part-time employees, whom we refer to as team members.",
+      "revenue_per_employee_usd": 613064.9714285714,
+      "core_cost_per_employee_usd": 90102.2,
+      "employees_prior": 33000.0,
+      "employee_change_pct": 0.06060606060606055,
+      "workforce_cuts": [],
+      "revenue_per_employee_peer_median_usd": 296041.67814113596,
+      "core_cost_per_employee_peer_median_usd": 56165.05670103093
+    },
+    {
+      "ticker": "KR",
+      "name": "KROGER CO",
+      "report": {
+        "accn": "0001104659-26-037723",
+        "filed": "2026-03-31",
+        "form": "10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926037723/kr-20260131x10k.htm",
+        "words": 63909
+      },
+      "fiscal_year_end": "2026-01-31",
+      "employees": 403000.0,
+      "quote": "As of January 31, 2026, Kroger employed more than 403,000 full- and part-time employees.",
+      "revenue_per_employee_usd": 366357.3200992556,
+      "employees_prior": 409000.0,
+      "employee_change_pct": -0.014669926650366705,
+      "workforce_cuts": [],
+      "revenue_per_employee_peer_median_usd": 296041.67814113596
+    },
+    {
+      "ticker": "WMT",
+      "name": "Walmart Inc.",
+      "report": {
+        "accn": "0000104169-26-000055",
+        "filed": "2026-03-13",
+        "form": "10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/wmt-20260131.htm",
+        "words": 53780
+      },
+      "fiscal_year_end": "2026-01-31",
+      "employees": 2100000.0,
+      "quote": "We are enhancing our omnichannel capabilities through a combination of stores, eCommerce websites, mobile applications and service offerings, as well as our supply chain, combined with approximately 2.1 million associates as of January 31, 2026, to better serve our customers.",
+      "revenue_per_employee_usd": 339601.4285714286,
+      "core_cost_per_employee_usd": 70449.04761904762,
+      "employees_prior": 2100000.0,
+      "employee_change_pct": 0.0,
+      "workforce_cuts": [],
+      "revenue_per_employee_peer_median_usd": 309419.62390504946,
+      "core_cost_per_employee_peer_median_usd": 56165.05670103093
+    },
+    {
+      "ticker": "TGT",
+      "name": "TARGET CORP",
+      "report": {
+        "accn": "0000027419-26-000016",
+        "filed": "2026-03-11",
+        "form": "10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/tgt-20260131.htm",
+        "words": 35543
+      },
+      "fiscal_year_end": "2026-01-31",
+      "employees": 415000.0,
+      "quote": "As of January 31, 2026, we employed approximately 415,000 full-time, part-time, and seasonal team members.",
+      "revenue_per_employee_usd": 252481.92771084336,
+      "core_cost_per_employee_usd": 51891.56626506024,
+      "employees_prior": 440000.0,
+      "employee_change_pct": -0.05681818181818177,
+      "workforce_cuts": [],
+      "revenue_per_employee_peer_median_usd": 352979.3743353421,
+      "core_cost_per_employee_peer_median_usd": 70449.04761904762
+    },
+    {
+      "ticker": "DG",
+      "name": "DOLLAR GENERAL CORP",
+      "report": {
+        "accn": "0001104659-26-032325",
+        "filed": "2026-03-20",
+        "form": "10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926032325/dg-20260130x10k.htm",
+        "words": 50532
+      },
+      "fiscal_year_end": "2026-01-30",
+      "employees": 194000.0,
+      "quote": "As of February 27, 2026, we employed approximately 194,000 full-time and part-time employees, including divisional and regional managers, district managers, store managers, other store employees, and distribution center, fleet and administrative employees.",
+      "revenue_per_employee_usd": 220228.70618556702,
+      "core_cost_per_employee_usd": 56165.05670103093,
+      "employees_prior": 194200.0,
+      "employee_change_pct": -0.001029866117404743,
+      "workforce_cuts": [],
+      "revenue_per_employee_peer_median_usd": 352979.3743353421,
+      "core_cost_per_employee_peer_median_usd": 70449.04761904762
+    },
+    {
+      "ticker": "DLTR",
+      "name": "DOLLAR TREE, INC.",
+      "report": {
+        "accn": "0000935703-26-000025",
+        "filed": "2026-03-16",
+        "form": "10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/935703/000093570326000025/dltr-20260131.htm",
+        "words": 45562
+      },
+      "fiscal_year_end": "2026-01-31",
+      "employees": 150000.0,
+      "quote": "Our more than 150,000 associates remain foundational to our strategy.",
+      "revenue_per_employee_usd": 129412.0,
+      "core_cost_per_employee_usd": 36457.333333333336,
+      "workforce_cuts": [],
+      "revenue_per_employee_peer_median_usd": 352979.3743353421,
+      "core_cost_per_employee_peer_median_usd": 70449.04761904762
+    }
+  ],
+  "note": "Employees as each 10-K states them (the total, as of a date, where given). Revenue and core cost per employee depend on the business model, contractors and outsourcing, so compare companies that work alike.",
+  "notes": [],
+  "untrusted_text": true,
+  "study_id": "886db710fe08"
+}

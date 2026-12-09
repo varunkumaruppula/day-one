@@ -1,0 +1,14 @@
+Programs from 2022-12-08 to 2026-12-08, newest first:
+
+2025-01-13  ADBE  AI statement in a 10-K       no clear edge yet  1.8 pts against peers
+2024-09-04  INTU  AI statement in a 10-K       no clear edge      1.1 pts against peers  (cost program 2024-07-10, 2024-07-31 too)
+2023-03-14  ADSK  AI statement in a 10-K       no clear edge      0.2 pts against peers
+2023-03-08  CRM   AI statement in a 10-K       kept costs down    -6.7 pts against peers  (cost program 2023-01-04, 2023-01-31, 2024-01-31 too)
+2023-02-27  WDAY  AI statement in a 10-K       kept costs down    -5.9 pts against peers  (cost program 2023-01-31 too)
+2023-02-16  HUBS  AI statement in a 10-K       no clear edge      2.1 pts against peers  (cost program 2023-01-31, 2023-12-31 too)
+2023-01-31  NOW   AI statement in a 10-K       kept costs down    -4.8 pts against peers
+
+Judged 7 of 7: {'kept costs down': 3, 'no clear edge': 3, 'no clear edge yet': 1}
+Repeat restructurers: none
+
+Wrote ai_promises_software.csv. Study bc4d51782275 saved.

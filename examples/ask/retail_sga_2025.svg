@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="192" font-family="sans-serif" font-size="12">
+<text x="10" y="20" font-size="14" font-weight="bold">SG&amp;A, combined as a share of revenue, calendar year 2025</text>
+<text x="202" y="55" text-anchor="end">DLTR</text>
+<rect x="210" y="43" width="420.0" height="16" fill="#8c959f"/>
+<text x="636.0" y="55">28.2%</text>
+<text x="202" y="77" text-anchor="end">DG</text>
+<rect x="210" y="65" width="380.2" height="16" fill="#8c959f"/>
+<text x="596.2" y="77">25.5%</text>
+<text x="202" y="99" text-anchor="end">WMT</text>
+<rect x="210" y="87" width="309.3" height="16" fill="#8c959f"/>
+<text x="525.3" y="99">20.7%</text>
+<text x="202" y="121" text-anchor="end">TGT</text>
+<rect x="210" y="109" width="306.4" height="16" fill="#1f6feb"/>
+<text x="522.4" y="121">20.6%</text>
+<text x="202" y="143" text-anchor="end">BJ</text>
+<rect x="210" y="131" width="219.1" height="16" fill="#8c959f"/>
+<text x="435.1" y="143">14.7%</text>
+<text x="202" y="165" text-anchor="end">COST</text>
+<rect x="210" y="153" width="135.2" height="16" fill="#8c959f"/>
+<text x="351.2" y="165">9.1%</text>
+<line x1="517.8" y1="34" x2="517.8" y2="176" stroke="#cf222e" stroke-dasharray="4 3"/>
+<text x="521.8" y="188" fill="#cf222e">median 20.6%</text>
+</svg>

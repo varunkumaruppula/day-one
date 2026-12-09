@@ -1,0 +1,20 @@
+Programs from 2022-12-08 to 2026-12-08, newest first:
+
+2026-10-06  HUBS  approximately 7%             too early          
+2026-09-29  WDAY  approximately 2.5%           too early          
+2026-05-20  INTU  approximately 17%            too early          
+2026-02-04  WDAY  approximately 2%             too early          
+2026-01-31  CRM   1.4% of revenue              too early          
+2026-01-22  ADSK  approximately 7%             too early          
+2025-02-27  ADSK  approximately 9%             no clear edge yet  -0.4 pts against peers
+2025-02-05  WDAY  8.5%                         early gain         -2.9 pts against peers
+2025-01-31  CRM   1.2% of revenue              no clear edge yet  1.3 pts against peers
+2024-07-10  INTU  approximately 1,800 employee no clear edge      1.1 pts against peers
+2023-01-31  WDAY  0.6% of revenue              kept costs down    -5.9 pts against peers
+2023-01-31  HUBS  approximately 7%             no clear edge      2.1 pts against peers
+2023-01-04  CRM   approximately 10 percent     kept costs down    -6.7 pts against peers
+
+Judged 7 of 13: {'kept costs down': 2, 'early gain': 1, 'no clear edge': 2, 'no clear edge yet': 2, 'too early': 6}
+Repeat restructurers: ADSK, INTU, WDAY
+
+Wrote proof.csv. Study 5d41af6d12a7 saved.

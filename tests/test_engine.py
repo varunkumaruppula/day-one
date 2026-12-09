@@ -129,3 +129,19 @@ def test_real_salesforce_ratio_from_sec_data(app):
     assert crm["end"] == "2026-01-31"
     assert crm["values"]["revenue"] == 41_525_000_000
     assert crm["ratios"]["sm_pct"] == pytest.approx(14_345_000_000 / 41_525_000_000)
+
+
+def test_leave_one_out_on_the_real_run(crm_result):
+    from dayone.engine import leave_one_out
+
+    lines = leave_one_out(crm_result)["lines"]
+    sm = lines["sm"]
+    # peers' S&M: 25.8, 27.3, 27.4, 27.9 (median), 32.9, 33.0, 44.1 percent of revenue
+    assert sm["low_gap_pts"] == pytest.approx(4.13, abs=0.01)
+    assert sm["high_gap_pts"] == pytest.approx(6.90, abs=0.01)
+    assert sm["same_side_every_time"] and not sm["fragile"]
+    # dropping a peer below the median lifts the median most (DDOG is the median itself)
+    assert sm["biggest_move_when_dropping"] == ["ADBE", "INTU", "WDAY"]
+    assert lines["cost_of_revenue"]["fragile"]  # five peers, so four after dropping one
+    for line in lines.values():
+        assert line["low_gap_pts"] <= line["gap_pts"] <= line["high_gap_pts"]

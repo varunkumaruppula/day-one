@@ -1,0 +1,11 @@
+ 93.8  DLTR  tariff words per 10k  13.9, with numbers  6, countries: Cambodia, China, Indonesia, Thailand, Vietnam
+ 75.0  TGT   tariff words per 10k  11.2, with numbers  6, countries: China, India
+ 60.4  WMT   tariff words per 10k   3.2, with numbers  1, countries: Canada, China, India, Mexico, Vietnam
+ 45.8  COST  tariff words per 10k   4.1, with numbers  1, countries: Canada
+ 37.5  DG    tariff words per 10k   4.8, with numbers  0, countries: Canada, China, India
+ 29.2  BJ    tariff words per 10k   2.5, with numbers  0, countries: Bangladesh, China, India, Vietnam
+  8.3  KR    tariff words per 10k   1.1, with numbers  0, countries: none
+
+Exposure as disclosed: how much each company discusses tariffs (per 10,000 words of its 10-K and latest 10-Q), how many tariff sentences carry a number, and how many sourcing countries it names next to tariffs or suppliers. Disclosure is not the same as exposure; a company may say little about a large risk.
+
+Study e0b3f7d7ea5b saved.

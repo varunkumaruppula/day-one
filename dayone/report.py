@@ -325,7 +325,77 @@ def _sizing_row(line: dict[str, Any]) -> str:
     )
 
 
-def render_html(result: dict[str, Any], evidence: dict[str, dict[str, Any]] | None = None) -> str:
+def _checks(extras: dict[str, Any]) -> str:
+    """The automatic checks and searches saved with the run, if any were run."""
+    esc = html.escape
+    parts: list[str] = []
+    check = extras.get("crosscheck")
+    if check:
+        counts = ", ".join(
+            f"{n} {status.replace('_', ' ')}" for status, n in sorted(check["counts"].items())
+        )
+        problems = "".join(
+            f"<li>{esc(r['status'].replace('_', ' '))}: {esc(r['company'])} {esc(r['line'])} "
+            f"{esc(r['period_end'])}</li>"
+            for r in check["rows"]
+            if r["status"] != "match"
+        )
+        parts.append(
+            "<h3>Numbers found in the filed 10-Ks</h3>"
+            f"<p>Checked {check['checked']} numbers against the tags inside "
+            f"{check['documents']} filed 10-K documents: {esc(counts)}.</p>"
+            + (f"<ul>{problems}</ul>" if problems else "")
+        )
+    robust = extras.get("robustness")
+    if robust and robust.get("lines"):
+        rows = ""
+        for line in robust["lines"].values():
+            dollars = (
+                f"{fmt_usd(line['low_conservative_usd'])} to "
+                f"{fmt_usd(line['high_conservative_usd'])}"
+                if line["sized"] and line["gap_pts"] > 0
+                else "–"
+            )
+            rows += (
+                f"<tr><th>{esc(line['bucket'])}</th><td>{line['gap_pts']:.1f}</td>"
+                f"<td>{line['low_gap_pts']:.1f} to {line['high_gap_pts']:.1f}</td>"
+                f"<td>{'yes' if line['same_side_every_time'] else '<b>no</b>'}"
+                f"{' (fragile)' if line['fragile'] else ''}</td>"
+                f"<td>{esc(', '.join(line['biggest_move_when_dropping']) or 'none moves it')}</td>"
+                f"<td>{dollars}</td></tr>"
+            )
+        parts.append(
+            "<h3>Leave one peer out</h3><p>Each peer is dropped in turn and the median is "
+            "recomputed. Fragile: fewer than the minimum peers remain.</p>"
+            "<table><thead><tr><th>Line</th><th>Gap (pts)</th><th>Dropping one peer</th>"
+            "<th>Same side every time</th><th>Biggest move when dropping</th>"
+            "<th>Conservative range</th></tr></thead>"
+            f"<tbody>{rows}</tbody></table>"
+        )
+    actions = extras.get("cost_actions")
+    if actions:
+        items = "".join(
+            f"<li><b>{esc(a['ticker'])}</b> · <a href='{esc(a['url'])}'>8-K filed "
+            f"{esc(a['filed'])}</a>"
+            + (f": “{esc(a['quotes'][0])}”" if a["quotes"] else "")
+            + "</li>"
+            for a in actions["actions"]
+        )
+        without = ", ".join(actions["companies_without"]) or "none"
+        parts.append(
+            "<h3>Cost actions announced (8-K Item 2.05)</h3>"
+            f"<p>From {esc(actions['since'])} to {esc(actions['until'])}. "
+            f"No Item 2.05 filing: {esc(without)}.</p>"
+            f"<ul>{items or '<li>None found.</li>'}</ul>"
+        )
+    return "".join(parts)
+
+
+def render_html(
+    result: dict[str, Any],
+    evidence: dict[str, dict[str, Any]] | None = None,
+    extras: dict[str, Any] | None = None,
+) -> str:
     esc = html.escape
     meta, target = result["meta"], result["target"]
     company = result["companies"][target]
@@ -415,6 +485,10 @@ Saving = gap × revenue × addressable share. {total_line}</p>
 <th>Share</th><th>Conservative</th><th>Stretch</th><th>Note</th></tr></thead>
 <tbody>{sizing_rows}</tbody></table>
 <h2>Evidence from the filings</h2>{evidence_html or "<p>No evidence fetched yet.</p>"}
+<h2>Automatic checks and searches</h2>{
+        _checks(extras or {})
+        or "<p>Not run yet: crosscheck, robustness and radar add their results here.</p>"
+    }
 <h2>Flags for the case team</h2><ul>{flags}</ul>
 <p class="meta">Generated {esc(meta["generated_at"])} by Day-One. Company names link to the
 filing each number came from. Workbook with live formulas: benchmark.xlsx.</p>
@@ -422,12 +496,15 @@ filing each number came from. Workbook with live formulas: benchmark.xlsx.</p>
 
 
 def write_reports(
-    result: dict[str, Any], folder: Path, evidence: dict[str, dict[str, Any]] | None = None
+    result: dict[str, Any],
+    folder: Path,
+    evidence: dict[str, dict[str, Any]] | None = None,
+    extras: dict[str, Any] | None = None,
 ) -> dict[str, str]:
     folder.mkdir(parents=True, exist_ok=True)
     xlsx = build_workbook(result, folder / "benchmark.xlsx")
     page = folder / "report.html"
-    page.write_text(render_html(result, evidence), encoding="utf-8")
+    page.write_text(render_html(result, evidence, extras), encoding="utf-8")
     return {"html": str(page), "xlsx": str(xlsx)}
 
 

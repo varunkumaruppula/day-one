@@ -1,0 +1,170 @@
+{
+  "run_id": "fcf4a9b42083",
+  "min_peers": 5,
+  "lines": {
+    "cost_of_revenue": {
+      "bucket": "Cost of revenue",
+      "sized": true,
+      "gap_pts": -3.819937231484072,
+      "low_gap_pts": -4.632808263817756,
+      "high_gap_pts": -3.007066199150399,
+      "same_side_every_time": true,
+      "biggest_move_when_dropping": [
+        "BJ",
+        "COST",
+        "DG",
+        "DLTR",
+        "KR",
+        "WMT"
+      ],
+      "fragile": false,
+      "rows": [
+        {
+          "left_out": "BJ",
+          "peers_left": 5,
+          "median_pct": 0.7507330021327523,
+          "gap_pts": -3.007066199150399,
+          "conservative_usd": 0.0
+        },
+        {
+          "left_out": "COST",
+          "peers_left": 5,
+          "median_pct": 0.7507330021327523,
+          "gap_pts": -3.007066199150399,
+          "conservative_usd": 0.0
+        },
+        {
+          "left_out": "DG",
+          "peers_left": 5,
+          "median_pct": 0.7669904227794259,
+          "gap_pts": -4.632808263817756,
+          "conservative_usd": 0.0
+        },
+        {
+          "left_out": "DLTR",
+          "peers_left": 5,
+          "median_pct": 0.7669904227794259,
+          "gap_pts": -4.632808263817756,
+          "conservative_usd": 0.0
+        },
+        {
+          "left_out": "KR",
+          "peers_left": 5,
+          "median_pct": 0.7507330021327523,
+          "gap_pts": -3.007066199150399,
+          "conservative_usd": 0.0
+        },
+        {
+          "left_out": "WMT",
+          "peers_left": 5,
+          "median_pct": 0.7669904227794259,
+          "gap_pts": -4.632808263817756,
+          "conservative_usd": 0.0
+        }
+      ],
+      "low_conservative_usd": 0.0,
+      "high_conservative_usd": 0.0
+    },
+    "sga": {
+      "bucket": "SG&A, combined",
+      "sized": true,
+      "gap_pts": -0.19204003233652955,
+      "low_gap_pts": -2.5712562913022015,
+      "high_gap_pts": 2.8317698135360976,
+      "same_side_every_time": false,
+      "biggest_move_when_dropping": [
+        "DG",
+        "DLTR"
+      ],
+      "fragile": true,
+      "rows": [
+        {
+          "left_out": "BJ",
+          "peers_left": 4,
+          "median_pct": 0.23123842662747135,
+          "gap_pts": -2.5712562913022015,
+          "conservative_usd": 0.0
+        },
+        {
+          "left_out": "COST",
+          "peers_left": 4,
+          "median_pct": 0.23123842662747135,
+          "gap_pts": -2.5712562913022015,
+          "conservative_usd": 0.0
+        },
+        {
+          "left_out": "DG",
+          "peers_left": 4,
+          "median_pct": 0.17720816557908836,
+          "gap_pts": 2.8317698135360976,
+          "conservative_usd": 1483564205.3115613
+        },
+        {
+          "left_out": "DLTR",
+          "peers_left": 4,
+          "median_pct": 0.17720816557908836,
+          "gap_pts": 2.8317698135360976,
+          "conservative_usd": 1483564205.3115613
+        },
+        {
+          "left_out": "WMT",
+          "peers_left": 4,
+          "median_pct": 0.20100032816874508,
+          "gap_pts": 0.4525535545704257,
+          "conservative_usd": 237092807.239446
+        }
+      ],
+      "low_conservative_usd": 0.0,
+      "high_conservative_usd": 1483564205.3115613
+    },
+    "other_opex": {
+      "bucket": "Other operating items",
+      "sized": false,
+      "gap_pts": 2.497614048482535,
+      "low_gap_pts": 2.497614048482535,
+      "high_gap_pts": 2.497614048482535,
+      "same_side_every_time": true,
+      "biggest_move_when_dropping": [],
+      "fragile": false,
+      "rows": [
+        {
+          "left_out": "BJ",
+          "peers_left": 5,
+          "median_pct": 0.0,
+          "gap_pts": 2.497614048482535
+        },
+        {
+          "left_out": "COST",
+          "peers_left": 5,
+          "median_pct": 0.0,
+          "gap_pts": 2.497614048482535
+        },
+        {
+          "left_out": "DG",
+          "peers_left": 5,
+          "median_pct": 0.0,
+          "gap_pts": 2.497614048482535
+        },
+        {
+          "left_out": "DLTR",
+          "peers_left": 5,
+          "median_pct": 0.0,
+          "gap_pts": 2.497614048482535
+        },
+        {
+          "left_out": "KR",
+          "peers_left": 5,
+          "median_pct": 0.0,
+          "gap_pts": 2.497614048482535
+        },
+        {
+          "left_out": "WMT",
+          "peers_left": 5,
+          "median_pct": 0.0,
+          "gap_pts": 2.497614048482535
+        }
+      ]
+    }
+  },
+  "note": "Each row drops one peer and recomputes the median. Fragile means fewer than the minimum peers remain after dropping one."
+}

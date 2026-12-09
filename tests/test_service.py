@@ -52,3 +52,13 @@ def test_peers_are_proposed_from_the_curated_set(app):
     proposal = app.propose_peers("CRM")
     assert proposal["peer_set"] == "software"
     assert "CRM" not in proposal["peers"] and "ADBE" in proposal["peers"]
+
+
+def test_checks_are_saved_shown_in_the_report_and_citable(app, stored_run):
+    app.root = stored_run
+    report = app.peer_robustness("962b6476e7e3")
+    assert report["lines"]["sm"]["same_side_every_time"]
+    page = (stored_run / "runs" / "962b6476e7e3" / "report.html").read_text(encoding="utf-8")
+    assert "Leave one peer out" in page and "Draft for consultant review" in page
+    draft = "Dropping any one peer leaves the S&M gap between 4.1 pts and 6.9 pts."
+    assert app.verify_pack("962b6476e7e3", draft)["passed"]

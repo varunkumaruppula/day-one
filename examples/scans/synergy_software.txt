@@ -1,0 +1,12 @@
+Programs from 2022-12-08 to 2026-12-08, newest first:
+
+2026-01-31  WDAY  acquisitions of 22% of reven too early            (cost program 2025-01-31, 2025-02-05, 2026-01-31, 2026-02-04, 2026-09-29 too)
+2026-01-31  CRM   acquisitions of 22% of reven too early            (cost program 2025-01-31, 2026-01-31 too)
+2025-12-31  NOW   acquisitions of 8% of revenu too early          
+2025-01-31  ADSK  acquisitions of 13% of reven no clear edge yet  -0.4 pts against peers  (cost program 2025-02-27, 2026-01-22, 2026-01-31 too)
+2023-12-31  HUBS  acquisitions of 7% of revenu late gain          -3.7 pts against peers  (cost program 2023-01-31, 2023-12-31 too)
+
+Judged 2 of 5: {'late gain': 1, 'no clear edge yet': 1, 'too early': 3}
+Repeat restructurers: none
+
+Wrote synergy_software.csv. Study 02c69f97c889 saved.

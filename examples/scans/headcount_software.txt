@@ -1,0 +1,12 @@
+INTU       18,600 employees (+2.2%), revenue per employee $1,153K, announced cuts: 1
+ADBE       31,360 employees (+2.1%), revenue per employee $758K, announced cuts: 0
+ADSK       14,300 employees (-6.5%), revenue per employee $504K, announced cuts: 2
+CRM        83,334 employees (+9.0%), revenue per employee $498K, announced cuts: 0
+NOW        29,187 employees (+11.0%), revenue per employee $455K, announced cuts: 0
+WDAY       21,000 employees (+2.9%), revenue per employee $455K, announced cuts: 3
+DDOG        8,100 employees (+24.6%), revenue per employee $423K, announced cuts: 0
+HUBS        8,882 employees (+7.7%), revenue per employee $353K, announced cuts: 1
+
+Employees as each 10-K states them (the total, as of a date, where given). Revenue and core cost per employee depend on the business model, contractors and outsourcing, so compare companies that work alike.
+
+Study 06996562e966 saved.

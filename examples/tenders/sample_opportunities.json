@@ -1,0 +1,76 @@
+{
+  "made_up": "MADE-UP SAMPLE in the shape of a SAM.gov opportunities response. The agencies, notices and numbers are invented; nothing here is a real tender.",
+  "totalRecords": 5,
+  "opportunitiesData": [
+    {
+      "noticeId": "madeup-0001",
+      "title": "[MADE-UP] Enterprise cost reduction and process improvement assessment",
+      "solicitationNumber": "MADEUP-2026-0001",
+      "fullParentPathName": "DEPARTMENT OF EXAMPLES.OFFICE OF SAMPLE PROGRAMS",
+      "postedDate": "2026-12-01",
+      "type": "Solicitation",
+      "responseDeadLine": "2027-01-15T17:00:00-05:00",
+      "naicsCode": "541611",
+      "typeOfSetAside": null,
+      "typeOfSetAsideDescription": null,
+      "uiLink": "https://example.invalid/madeup-0001",
+      "description": "The contractor shall assess administrative costs across four bureaus and recommend cost reduction options with benchmarking against peer agencies. Proposals must not exceed 20 pages. The technical volume is due January 15, 2027. Evaluation criteria are technical approach, past performance and price. The period of performance is 12 months."
+    },
+    {
+      "noticeId": "madeup-0002",
+      "title": "[MADE-UP] AI-enabled claims processing modernization",
+      "solicitationNumber": "MADEUP-2026-0002",
+      "fullParentPathName": "DEPARTMENT OF EXAMPLES.BUREAU OF DEMONSTRATIONS",
+      "postedDate": "2026-11-28",
+      "type": "Solicitation",
+      "responseDeadLine": "2026-12-12T12:00:00-05:00",
+      "naicsCode": "541512",
+      "typeOfSetAside": null,
+      "typeOfSetAsideDescription": null,
+      "uiLink": "https://example.invalid/madeup-0002",
+      "description": "The contractor shall design and pilot artificial intelligence tools for claims triage. Offerors must submit a demonstration video. Responses are due December 12, 2026."
+    },
+    {
+      "noticeId": "madeup-0003",
+      "title": "[MADE-UP] Organizational assessment for a regional office",
+      "solicitationNumber": "MADEUP-2026-0003",
+      "fullParentPathName": "DEPARTMENT OF EXAMPLES.REGIONAL OFFICE OF ILLUSTRATIONS",
+      "postedDate": "2026-12-02",
+      "type": "Combined Synopsis/Solicitation",
+      "responseDeadLine": "2027-01-20T17:00:00-05:00",
+      "naicsCode": "541611",
+      "typeOfSetAside": "SBA",
+      "typeOfSetAsideDescription": "Total Small Business Set-Aside (FAR 19.5)",
+      "uiLink": "https://example.invalid/madeup-0003",
+      "description": "The contractor shall perform an organizational assessment. This is a total small business set-aside."
+    },
+    {
+      "noticeId": "madeup-0004",
+      "title": "[MADE-UP] Janitorial services for a field office",
+      "solicitationNumber": "MADEUP-2026-0004",
+      "fullParentPathName": "DEPARTMENT OF EXAMPLES.FIELD OFFICE OF SAMPLES",
+      "postedDate": "2026-12-03",
+      "type": "Solicitation",
+      "responseDeadLine": "2027-01-10T17:00:00-05:00",
+      "naicsCode": "561720",
+      "typeOfSetAside": null,
+      "typeOfSetAsideDescription": null,
+      "uiLink": "https://example.invalid/madeup-0004",
+      "description": "The contractor shall provide janitorial services five days a week."
+    },
+    {
+      "noticeId": "madeup-0005",
+      "title": "[MADE-UP] Data analytics and benchmarking support for budget office",
+      "solicitationNumber": "MADEUP-2026-0005",
+      "fullParentPathName": "DEPARTMENT OF EXAMPLES.BUDGET OFFICE OF SPECIMENS",
+      "postedDate": "2026-12-04",
+      "type": "Sources Sought",
+      "responseDeadLine": "2027-01-08T17:00:00-05:00",
+      "naicsCode": "541618",
+      "typeOfSetAside": null,
+      "typeOfSetAsideDescription": null,
+      "uiLink": "https://example.invalid/madeup-0005",
+      "description": "This sources sought notice asks for capability statements on data analytics and benchmarking. Capability statements must not exceed 5 pages and are due January 8, 2027."
+    }
+  ]
+}

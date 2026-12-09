@@ -1,0 +1,11 @@
+TGT, fiscal year to 2026-01-31
+
+Cost (a year):           $0M to $0M
+Working capital (once):  $2.82B to $5.64B
+  DSO: no value for the target
+  DIO: 64.2 days against a median of 37.0 (average of four quarter ends)
+  DPO: 60.7 days against a median of 38.0 (average of four quarter ends)
+Margin (context):        4.9% against a median of 4.0%
+note: Fiscal years end at a different time of year for COST. Balances swing with the seasons, so their days compare less well.
+
+The three views are never added together.

@@ -1,0 +1,259 @@
+{
+  "scanner": "tariffs",
+  "companies": [
+    {
+      "ticker": "DLTR",
+      "name": "DOLLAR TREE, INC.",
+      "reports": [
+        {
+          "accn": "0000935703-26-000025",
+          "filed": "2026-03-16",
+          "form": "10-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/935703/000093570326000025/dltr-20260131.htm",
+          "words": 45562
+        },
+        {
+          "accn": "0000935703-26-000137",
+          "filed": "2026-11-24",
+          "form": "10-Q",
+          "url": "https://www.sec.gov/Archives/edgar/data/935703/000093570326000137/dltr-20261031.htm",
+          "words": 15014
+        }
+      ],
+      "tariff_hits": 84,
+      "tariff_per_10k_words": 13.866877971473851,
+      "quantified_sentences": 6,
+      "countries": [
+        "Cambodia",
+        "China",
+        "Indonesia",
+        "Thailand",
+        "Vietnam"
+      ],
+      "quotes": {
+        "quantified": [
+          "Following the Supreme Court decision, the United States announced a new 10% global tariff under Section 122 of the Trade Act of 1974, subject to certain carveouts, effective February 24, 2026 for a period of 150 days.",
+          "Through the end of the third quarter of fiscal 2026, the Company received refunds for IEEPA tariffs previously paid, totaling $372.4 million, plus $14.4 million of interest.",
+          "The selling, general and administrative expense rate increased 70 basis points during the 13 weeks ended October 31, 2026 primarily due to incurring approximately $75.6 million of expenses related to our tariff reinvestment initiatives."
+        ],
+        "sourcing": [
+          "Among our foreign suppliers, China is the source of a vast majority of our direct imports and we believe that a significant portion of our goods purchased from domestic vendors is imported.",
+          "Among our foreign suppliers, China is the source of the majority of our direct imports."
+        ]
+      },
+      "score": 93.75
+    },
+    {
+      "ticker": "TGT",
+      "name": "TARGET CORP",
+      "reports": [
+        {
+          "accn": "0000027419-26-000016",
+          "filed": "2026-03-11",
+          "form": "10-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/tgt-20260131.htm",
+          "words": 35543
+        },
+        {
+          "accn": "0000027419-26-000053",
+          "filed": "2026-11-25",
+          "form": "10-Q",
+          "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000053/tgt-20261031.htm",
+          "words": 10704
+        }
+      ],
+      "tariff_hits": 52,
+      "tariff_per_10k_words": 11.24397258200532,
+      "quantified_sentences": 6,
+      "countries": [
+        "China",
+        "India"
+      ],
+      "quotes": {
+        "quantified": [
+          "During the three and nine months ended October 31, 2026, we recognized $301 million and $1.3 billion related to IEEPA tariff refunds (\"tariff refunds\") received during the respective periods as reductions of Cost of Sales.",
+          "(a)For the three and nine months ended October 31, 2026, includes $301 million and $1.3 billion of cost reductions related to tariff refunds.",
+          "\u2022GAAP and Adjusted Operating Income both include $301 million related to tariff refunds received during the three months ended October 31, 2026."
+        ],
+        "sourcing": [
+          "Approximately one-half of the merchandise we offer is sourced from outside the United States, with China representing the largest country of origin for imported goods.",
+          "Nearly all of our sales are generated within the U.S. The vast majority of our property and equipment is located within the U.S. In addition to our administrative operations headquartered in the U.S., we perform additional administrative functions in Bangalore, India, and perform global sourcing operations from offices in 13 countries, predominantly in Asia and Central America."
+        ]
+      },
+      "score": 75.0
+    },
+    {
+      "ticker": "WMT",
+      "name": "Walmart Inc.",
+      "reports": [
+        {
+          "accn": "0000104169-26-000055",
+          "filed": "2026-03-13",
+          "form": "10-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/wmt-20260131.htm",
+          "words": 53780
+        },
+        {
+          "accn": "0000104169-26-000174",
+          "filed": "2026-11-30",
+          "form": "10-Q",
+          "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/wmt-20261031.htm",
+          "words": 20392
+        }
+      ],
+      "tariff_hits": 24,
+      "tariff_per_10k_words": 3.2357223750202233,
+      "quantified_sentences": 1,
+      "countries": [
+        "Canada",
+        "China",
+        "India",
+        "Mexico",
+        "Vietnam"
+      ],
+      "quotes": {
+        "quantified": [
+          "The Company received tariff refunds of approximately $0.1 billion and $3.0 billion for the three and nine months ended October 31, 2026, respectively, which were recorded as a reduction of cost of sales, primarily in the Walmart U.S. segment, and represent substantially all of the refunds requested by the Company."
+        ],
+        "sourcing": [
+          "Outside the U.S., we utilize a total of 179 distribution facilities strategically located in Africa, Canada, Central America, Chile, China, India and Mexico, which process and distribute both imported and domestic products to where our customers live.",
+          "While we operate in a highly dynamic tariff environment, less than one third of what we sell in the U.S. is imported, with most of our imports coming from China, Mexico, Vietnam, India and Canada."
+        ]
+      },
+      "score": 60.416666666666664
+    },
+    {
+      "ticker": "COST",
+      "name": "COSTCO WHOLESALE CORP /NEW",
+      "reports": [
+        {
+          "accn": "0000909832-26-000093",
+          "filed": "2026-10-07",
+          "form": "10-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm",
+          "words": 31509
+        }
+      ],
+      "tariff_hits": 13,
+      "tariff_per_10k_words": 4.125805325462566,
+      "quantified_sentences": 1,
+      "countries": [
+        "Canada"
+      ],
+      "quotes": {
+        "quantified": [
+          "We paid the government approximately $500 in IEEPA tariffs."
+        ],
+        "sourcing": [
+          "The Company is exposed to fluctuations in prices for energy, particularly electricity and natural gas, and other commodities used in retail and manufacturing operations, which it seeks to partially mitigate through the use of fixed-price contracts for certain of its warehouses and other facilities, primarily in the U.S. and Canada."
+        ]
+      },
+      "score": 45.833333333333336
+    },
+    {
+      "ticker": "DG",
+      "name": "DOLLAR GENERAL CORP",
+      "reports": [
+        {
+          "accn": "0001104659-26-032325",
+          "filed": "2026-03-20",
+          "form": "10-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926032325/dg-20260130x10k.htm",
+          "words": 50532
+        },
+        {
+          "accn": "0001104659-26-134086",
+          "filed": "2026-12-03",
+          "form": "10-Q",
+          "url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926134086/dg-20261030x10q.htm",
+          "words": 18032
+        }
+      ],
+      "tariff_hits": 33,
+      "tariff_per_10k_words": 4.813021410652821,
+      "quantified_sentences": 0,
+      "countries": [
+        "Canada",
+        "China",
+        "India"
+      ],
+      "quotes": {
+        "quantified": [],
+        "sourcing": [
+          "Changes to the prices and flow of these goods often are for reasons beyond our control, such as political or civil unrest, acts of war, disruptive global political events (for example, political tensions involving China, the conflict between Russia and Ukraine and the conflict in the Middle East), currency fluctuations, tariffs and duties, disruptions in maritime lanes, port labor",
+          "In addition, the United States\u2019 foreign trade policies, duties, tariffs and other impositions on imported goods, trade sanctions imposed on certain countries (particularly China) and entities, import limitations on certain types of goods or goods containing certain materials and other factors relating to foreign trade, including but not limited to port labor agreements, are beyond our control."
+        ]
+      },
+      "score": 37.5
+    },
+    {
+      "ticker": "BJ",
+      "name": "BJ's Wholesale Club Holdings, Inc.",
+      "reports": [
+        {
+          "accn": "0001531152-26-000007",
+          "filed": "2026-03-12",
+          "form": "10-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1531152/000153115226000007/bj-20260131.htm",
+          "words": 48560
+        },
+        {
+          "accn": "0001531152-26-000086",
+          "filed": "2026-11-25",
+          "form": "10-Q",
+          "url": "https://www.sec.gov/Archives/edgar/data/1531152/000153115226000086/bj-20261031.htm",
+          "words": 16508
+        }
+      ],
+      "tariff_hits": 16,
+      "tariff_per_10k_words": 2.4589660047949837,
+      "quantified_sentences": 0,
+      "countries": [
+        "Bangladesh",
+        "China",
+        "India",
+        "Vietnam"
+      ],
+      "quotes": {
+        "quantified": [],
+        "sourcing": [
+          "We imported approximately 2% of our merchandise directly from overseas countries such as China, Vietnam, Bangladesh and India during fiscal year 2025."
+        ]
+      },
+      "score": 29.166666666666664
+    },
+    {
+      "ticker": "KR",
+      "name": "KROGER CO",
+      "reports": [
+        {
+          "accn": "0001104659-26-037723",
+          "filed": "2026-03-31",
+          "form": "10-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926037723/kr-20260131x10k.htm",
+          "words": 63909
+        },
+        {
+          "accn": "0001104659-26-108926",
+          "filed": "2026-09-18",
+          "form": "10-Q",
+          "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926108926/kr-20260815x10q.htm",
+          "words": 20713
+        }
+      ],
+      "tariff_hits": 9,
+      "tariff_per_10k_words": 1.0635532131124292,
+      "quantified_sentences": 0,
+      "countries": [],
+      "quotes": {
+        "quantified": [],
+        "sourcing": []
+      },
+      "score": 8.333333333333332
+    }
+  ],
+  "note": "Exposure as disclosed: how much each company discusses tariffs (per 10,000 words of its 10-K and latest 10-Q), how many tariff sentences carry a number, and how many sourcing countries it names next to tariffs or suppliers. Disclosure is not the same as exposure; a company may say little about a large risk.",
+  "notes": [],
+  "untrusted_text": true,
+  "study_id": "e0b3f7d7ea5b"
+}

@@ -58,3 +58,14 @@ def test_ranking_claims_are_checked(crm_result):
 def test_urls_are_ignored(crm_result):
     draft = "See https://www.sec.gov/Archives/edgar/data/1108524/000110852426000060/x.htm#55%"
     assert check_draft(crm_result, draft)["passed"]
+
+
+def test_saved_robustness_numbers_are_accepted_only_when_saved(crm_result):
+    from dayone.engine import leave_one_out
+
+    draft = "Dropping any one peer leaves the S&M gap between 4.1 pts and 6.9 pts."
+    assert not check_draft(crm_result, draft)["passed"]
+    extra = {"robustness": leave_one_out(crm_result)}
+    assert check_draft(crm_result, draft, "", extra)["passed"]
+    tagged = "The low end is 4.1 pts [r:robustness.lines.sm.low_gap_pts]."
+    assert check_draft(crm_result, tagged, "", extra)["passed"]

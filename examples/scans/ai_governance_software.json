@@ -1,0 +1,466 @@
+{
+  "scanner": "ai_governance",
+  "topics": [
+    "risk_factor",
+    "regulation",
+    "board_oversight",
+    "responsible_ai",
+    "intellectual_property",
+    "privacy",
+    "security"
+  ],
+  "median_coverage_pct": 0.7142857142857143,
+  "companies": [
+    {
+      "ticker": "INTU",
+      "name": "INTUIT INC.",
+      "report": {
+        "accn": "0000896878-26-000037",
+        "filed": "2026-09-09",
+        "form": "10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687826000037/intu-20260731.htm",
+        "words": 64361
+      },
+      "topics": {
+        "risk_factor": {
+          "covered": true,
+          "sentences": 35,
+          "quote": "To meet the evolving needs and expectations of our customers and partners and attract and retain top technical talent, we must continue to innovate, develop and extend our platform, introduce new products, services, and features, and enhance our ability to anticipate and solve new and existing customer problems, including with emerging technologies, such as AI."
+        },
+        "regulation": {
+          "covered": true,
+          "sentences": 1,
+          "quote": "For example, in 2025, the European Union's Artificial Intelligence Act (AI Act) went into force regulating AI systems that affect individuals located in the EU."
+        },
+        "board_oversight": {
+          "covered": false,
+          "sentences": 0,
+          "quote": ""
+        },
+        "responsible_ai": {
+          "covered": true,
+          "sentences": 2,
+          "quote": "Our AI-driven expert platform, products, and embedded experiences are built in keeping with the company\u2019s commitment to data privacy, security, and responsible AI governance."
+        },
+        "intellectual_property": {
+          "covered": true,
+          "sentences": 4,
+          "quote": "Also, we and our customers have been and may continue to be subject to infringement claims as a result of the third-party intellectual property incorporated in our offerings, including through our use of AI."
+        },
+        "privacy": {
+          "covered": true,
+          "sentences": 5,
+          "quote": "Our AI-driven expert platform, products, and embedded experiences are built in keeping with the company\u2019s commitment to data privacy, security, and responsible AI governance."
+        },
+        "security": {
+          "covered": true,
+          "sentences": 3,
+          "quote": "Experienced individuals with expertise in software as a service, financial technology, mobile technologies, data science, AI, and cybersecurity are in high demand."
+        }
+      },
+      "covered_count": 6,
+      "coverage_pct": 0.8571428571428571,
+      "coverage_vs_median_pts": 14.28571428571428,
+      "missing": [
+        "board_oversight"
+      ],
+      "unknown": []
+    },
+    {
+      "ticker": "NOW",
+      "name": "ServiceNow, Inc.",
+      "report": {
+        "accn": "0001373715-26-000007",
+        "filed": "2026-01-29",
+        "form": "10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000007/now-20251231.htm",
+        "words": 52093
+      },
+      "topics": {
+        "risk_factor": {
+          "covered": true,
+          "sentences": 27,
+          "quote": "\u2022Incorporating AI technology into our offerings may result in operational, legal, regulatory, ethical and other challenges."
+        },
+        "regulation": {
+          "covered": true,
+          "sentences": 1,
+          "quote": "For example, the EU AI Act places new requirements on providers of AI technologies that will need to be addressed in alignment with various deadlines."
+        },
+        "board_oversight": {
+          "covered": false,
+          "sentences": 0,
+          "quote": ""
+        },
+        "responsible_ai": {
+          "covered": true,
+          "sentences": 2,
+          "quote": "Our AI governance tools include integrated monitoring and guardrails, as well as dataset creation management, benchmarking and performance analytics capabilities."
+        },
+        "intellectual_property": {
+          "covered": true,
+          "sentences": 1,
+          "quote": "For example, our use of AI, both internally and in our customer-facing products, could lead to copyright infringement claims or other IP claims, potentially requiring us to pay compensation or licensing fees to third parties."
+        },
+        "privacy": {
+          "covered": true,
+          "sentences": 4,
+          "quote": "Our Creator and Other products help organizations rapidly develop and manage cross-enterprise workflows using AI-powered, low-code development tools, as well as manage data privacy and security."
+        },
+        "security": {
+          "covered": true,
+          "sentences": 2,
+          "quote": "\u2022more prevalent cybersecurity, IP and AI risks; and"
+        }
+      },
+      "covered_count": 6,
+      "coverage_pct": 0.8571428571428571,
+      "coverage_vs_median_pts": 14.28571428571428,
+      "missing": [
+        "board_oversight"
+      ],
+      "unknown": []
+    },
+    {
+      "ticker": "WDAY",
+      "name": "Workday, Inc.",
+      "report": {
+        "accn": "0001327811-26-000014",
+        "filed": "2026-03-06",
+        "form": "10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1327811/000132781126000014/wday-20260131.htm",
+        "words": 54769
+      },
+      "topics": {
+        "risk_factor": {
+          "covered": true,
+          "sentences": 51,
+          "quote": "\u2022our ability to compete effectively in the intensely competitive markets in which we participate, including against non-specialist AI-native solutions;"
+        },
+        "regulation": {
+          "covered": true,
+          "sentences": 2,
+          "quote": "For example, the European Union\u2019s (\u201cEU\u201d) AI Act (\u201cEU AI Act\u201d) puts new requirements on providers and deployers of AI technologies and we are currently working to ensure compliance with corresponding deadlines."
+        },
+        "board_oversight": {
+          "covered": false,
+          "sentences": 0,
+          "quote": ""
+        },
+        "responsible_ai": {
+          "covered": true,
+          "sentences": 1,
+          "quote": "The actions of our partners may subject us to lawsuits, potential liability, and reputational harm if, for example, any of our partners misrepresent the functionality of our products to prospective or current customers, fail to perform services to our customers\u2019 expectations, or violate laws or our corporate policies, such as laws and policies around privacy, cybersecurity, and responsible AI."
+        },
+        "intellectual_property": {
+          "covered": true,
+          "sentences": 4,
+          "quote": "These laws and regulations, which may differ among jurisdictions, include, among others, those related to financial and other disclosures, accounting standards, privacy and data protection, cybersecurity, intellectual property, AI ethics and machine learning, corporate governance, tax, government contracting, trade, antitrust, employment, immigration and travel, import/export, and anti-corruption."
+        },
+        "privacy": {
+          "covered": true,
+          "sentences": 8,
+          "quote": "These laws and regulations, which may differ among jurisdictions, include, among others, those related to financial and other disclosures, accounting standards, privacy and data protection, cybersecurity, intellectual property, AI ethics and machine learning, corporate governance, tax, government contracting, trade, antitrust, employment, immigration and travel, import/export, and anti-corruption."
+        },
+        "security": {
+          "covered": true,
+          "sentences": 5,
+          "quote": "These laws and regulations, which may differ among jurisdictions, include, among others, those related to financial and other disclosures, accounting standards, privacy and data protection, cybersecurity, intellectual property, AI ethics and machine learning, corporate governance, tax, government contracting, trade, antitrust, employment, immigration and travel, import/export, and anti-corruption."
+        }
+      },
+      "covered_count": 6,
+      "coverage_pct": 0.8571428571428571,
+      "coverage_vs_median_pts": 14.28571428571428,
+      "missing": [
+        "board_oversight"
+      ],
+      "unknown": []
+    },
+    {
+      "ticker": "ADBE",
+      "name": "ADOBE INC.",
+      "report": {
+        "accn": "0000796343-26-000003",
+        "filed": "2026-01-15",
+        "form": "10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm",
+        "words": 51463
+      },
+      "topics": {
+        "risk_factor": {
+          "covered": true,
+          "sentences": 33,
+          "quote": "For example, artificial intelligence (\u201cAI\u201d), including generative and agentic, enables users of all skill levels to create and provide new ways of marketing, creating and editing content and interacting with documents."
+        },
+        "regulation": {
+          "covered": true,
+          "sentences": 4,
+          "quote": "Additionally, obligations under the EU AI Act have gone into effect and will continue to be implemented in phases through 2030, and other jurisdictions have passed or are considering similarly focused legislation."
+        },
+        "board_oversight": {
+          "covered": false,
+          "sentences": 0,
+          "quote": ""
+        },
+        "responsible_ai": {
+          "covered": false,
+          "sentences": 0,
+          "quote": ""
+        },
+        "intellectual_property": {
+          "covered": true,
+          "sentences": 5,
+          "quote": "We power the entire content workflow with Adobe\u2019s AI platform, which offers customers brand safety, compliance, intellectual property protection, and reliability."
+        },
+        "privacy": {
+          "covered": true,
+          "sentences": 2,
+          "quote": "We operate globally and are subject to a wide range of laws and regulations in the U.S. and other countries where we operate, covering a wide variety of subject matters, including, but not limited to, those related to antitrust and competition, consumer protection, data privacy and security, and AI."
+        },
+        "security": {
+          "covered": true,
+          "sentences": 1,
+          "quote": "The technology industry has been and may continue to be subject to substantial and continuous competition for talent, particularly with AI and cybersecurity backgrounds, and demand for cutting-edge or unique skill sets may continue to be highly competitive, both of which are heightened with hybrid or remote working arrangements."
+        }
+      },
+      "covered_count": 5,
+      "coverage_pct": 0.7142857142857143,
+      "coverage_vs_median_pts": 0.0,
+      "missing": [
+        "board_oversight",
+        "responsible_ai"
+      ],
+      "unknown": []
+    },
+    {
+      "ticker": "CRM",
+      "name": "Salesforce, Inc.",
+      "report": {
+        "accn": "0001108524-26-000060",
+        "filed": "2026-03-02",
+        "form": "10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000060/crm-20260131.htm",
+        "words": 60754
+      },
+      "topics": {
+        "risk_factor": {
+          "covered": true,
+          "sentences": 48,
+          "quote": "\u2022Social, ethical, and regulatory issues, including the development, deployment, use or capabilities of AI in our offerings."
+        },
+        "regulation": {
+          "covered": true,
+          "sentences": 3,
+          "quote": "Regulatory frameworks such as the EU Digital Services Act (\u201cDSA\u201d), the EU AI Act and other rapidly evolving and sometimes conflicting global laws and regulations related to AI, privacy and consumer protection could increase compliance costs, restrict features or data flows, delay launches and expose us to penalties or litigation."
+        },
+        "board_oversight": {
+          "covered": false,
+          "sentences": 0,
+          "quote": ""
+        },
+        "responsible_ai": {
+          "covered": false,
+          "sentences": 0,
+          "quote": ""
+        },
+        "intellectual_property": {
+          "covered": true,
+          "sentences": 4,
+          "quote": "AI technologies may produce content that is inaccurate, misleading, biased, offensive or unsafe, and may implicate privacy, security or intellectual property rights, including through the generation of copyrighted or other protected material."
+        },
+        "privacy": {
+          "covered": true,
+          "sentences": 6,
+          "quote": "\u2022Privacy concerns and laws as well as evolving regulation of cloud computing, AI services, increased restriction of cross-border data transfers and other regulatory developments."
+        },
+        "security": {
+          "covered": true,
+          "sentences": 3,
+          "quote": "\u2022evolving and increasingly sophisticated techniques used to breach or disrupt IT systems and infrastructure, including the use or exploitation of AI technologies by threat actors to accelerate, scale or personalize cyberattacks, which may increase speed and effectiveness and limit our ability to anticipate, detect or mitigate such threats;"
+        }
+      },
+      "covered_count": 5,
+      "coverage_pct": 0.7142857142857143,
+      "coverage_vs_median_pts": 0.0,
+      "missing": [
+        "board_oversight",
+        "responsible_ai"
+      ],
+      "unknown": []
+    },
+    {
+      "ticker": "HUBS",
+      "name": "HUBSPOT INC",
+      "report": {
+        "accn": "0001193125-26-046646",
+        "filed": "2026-02-11",
+        "form": "10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1404655/000119312526046646/hubs-20251231.htm",
+        "words": 65539
+      },
+      "topics": {
+        "risk_factor": {
+          "covered": true,
+          "sentences": 42,
+          "quote": "Our current and potential competitors may develop and market new technologies including as a result of new or better use of evolving AI technologies, whether through greater investments in AI development, access to higher quality training datasets, or more advanced AI models, that render our existing or future products less competitive, or obsolete."
+        },
+        "regulation": {
+          "covered": true,
+          "sentences": 3,
+          "quote": "The Trump Administration has endorsed a federal moratorium on the enforcement of certain state AI laws, including through a December 11, 2025 Executive Order on \u201cEnsuring a National Policy Framework for Artificial Intelligence.\u201d So far, these efforts have not been successful in curtailing state action on AI regulation, contributing to a complicated legislative patchwork, which may be litigated in state and federal courts."
+        },
+        "board_oversight": {
+          "covered": false,
+          "sentences": 0,
+          "quote": ""
+        },
+        "responsible_ai": {
+          "covered": false,
+          "sentences": 0,
+          "quote": ""
+        },
+        "intellectual_property": {
+          "covered": true,
+          "sentences": 2,
+          "quote": "The use of certain AI technologies can also give rise to intellectual property risks, including the disclosure or compromise of our confidential information or other proprietary intellectual property through the use of agentic and generative AI tools, or the ability to assert or defend ownership rights in intellectual property created with the use of agentic and generative AI tools."
+        },
+        "privacy": {
+          "covered": true,
+          "sentences": 5,
+          "quote": "Laws and regulations governing privacy, data protection, cybersecurity, and online safety are rapidly evolving, and changes to such laws and regulations could require us to change features of our platform or restrict our customers\u2019 ability to collect and use email addresses, page viewing data and other personal data, which may reduce demand for our platform or inhibit our improvement and development of our platform or its features, including AI models."
+        },
+        "security": {
+          "covered": true,
+          "sentences": 4,
+          "quote": "Our internal computer systems and those of our current and any future strategic collaborators, vendors, and other contractors or consultants are vulnerable to damage from cyber-attacks, attacks enhanced or facilitated by AI, computer viruses, unauthorized access, natural disasters, cybersecurity threats, terrorism, geopolitical conflict, war and telecommunication and electrical failures."
+        }
+      },
+      "covered_count": 5,
+      "coverage_pct": 0.7142857142857143,
+      "coverage_vs_median_pts": 0.0,
+      "missing": [
+        "board_oversight",
+        "responsible_ai"
+      ],
+      "unknown": []
+    },
+    {
+      "ticker": "ADSK",
+      "name": "Autodesk, Inc.",
+      "report": {
+        "accn": "0000769397-26-000015",
+        "filed": "2026-03-03",
+        "form": "10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/769397/000076939726000015/adsk-20260131.htm",
+        "words": 61494
+      },
+      "topics": {
+        "risk_factor": {
+          "covered": true,
+          "sentences": 27,
+          "quote": "\u2022Challenges relating to the proper management and governance of our use of AI in our offerings."
+        },
+        "regulation": {
+          "covered": true,
+          "sentences": 1,
+          "quote": "For example, the European Union\u2019s Artificial Intelligence Act (the \u201cAI Act\u201d), which achieved approval by the European Council on February 2, 2024, and"
+        },
+        "board_oversight": {
+          "covered": false,
+          "sentences": 0,
+          "quote": ""
+        },
+        "responsible_ai": {
+          "covered": false,
+          "sentences": 0,
+          "quote": ""
+        },
+        "intellectual_property": {
+          "covered": false,
+          "sentences": 0,
+          "quote": ""
+        },
+        "privacy": {
+          "covered": true,
+          "sentences": 2,
+          "quote": "The use of AI applications has resulted in, and may in the future result in, cybersecurity incidents that implicate the personal data of end users of such applications."
+        },
+        "security": {
+          "covered": true,
+          "sentences": 3,
+          "quote": "The use of AI applications has resulted in, and may in the future result in, cybersecurity incidents that implicate the personal data of end users of such applications."
+        }
+      },
+      "covered_count": 4,
+      "coverage_pct": 0.5714285714285714,
+      "coverage_vs_median_pts": -14.28571428571429,
+      "missing": [
+        "board_oversight",
+        "responsible_ai",
+        "intellectual_property"
+      ],
+      "unknown": []
+    },
+    {
+      "ticker": "DDOG",
+      "name": "Datadog, Inc.",
+      "report": {
+        "accn": "0001628280-26-008819",
+        "filed": "2026-02-18",
+        "form": "10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026008819/ddog-20251231.htm",
+        "words": 57867
+      },
+      "topics": {
+        "risk_factor": {
+          "covered": true,
+          "sentences": 21,
+          "quote": "For example, in prior periods customers in our cloud-native cohort, and more recently larger customers in our AI-native cohort, which cohort includes our largest customer and represented approximately seven percentage points of our year-over-year revenue growth for the quarter ended December 31, 2025, have rapidly increased their usage of our product and then optimized or may in the future optimize their usage or fail to renew their subscriptions."
+        },
+        "regulation": {
+          "covered": false,
+          "sentences": 0,
+          "quote": ""
+        },
+        "board_oversight": {
+          "covered": false,
+          "sentences": 0,
+          "quote": ""
+        },
+        "responsible_ai": {
+          "covered": false,
+          "sentences": 0,
+          "quote": ""
+        },
+        "intellectual_property": {
+          "covered": true,
+          "sentences": 1,
+          "quote": "For example, the issue of intellectual property ownership and license rights surrounding AI technologies has not been fully addressed by U.S. courts or federal or state laws and regulations, and the incorporation of AI technologies into our products and services could expose us to intellectual property claims or mandatory compliance with open source software or other license terms."
+        },
+        "privacy": {
+          "covered": true,
+          "sentences": 3,
+          "quote": "LLM Observability seamlessly correlates LLM traces with APM and utilizes cluster visualization to identify drifts, enabling users to swiftly resolve issues and scale AI applications in production, while improving accuracy and reducing privacy risks."
+        },
+        "security": {
+          "covered": true,
+          "sentences": 1,
+          "quote": "Our use of AI may also lead to novel cybersecurity or privacy risks which may adversely affect our operations and reputation."
+        }
+      },
+      "covered_count": 4,
+      "coverage_pct": 0.5714285714285714,
+      "coverage_vs_median_pts": -14.28571428571429,
+      "missing": [
+        "regulation",
+        "board_oversight",
+        "responsible_ai"
+      ],
+      "unknown": []
+    }
+  ],
+  "note": "A topic is covered when the latest 10-K has at least one matching sentence. This reads disclosure, not practice; proxy statements may say more about board oversight.",
+  "notes": [],
+  "untrusted_text": true,
+  "study_id": "0c061c9ff049"
+}

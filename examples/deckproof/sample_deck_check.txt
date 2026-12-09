@@ -1,0 +1,12 @@
+sample_deck.pptx: 6 slides, 18 numbers, 7 errors, 1 warnings
+
+slide 2   error    growth       from $1,000M to $1,150M is +15.0%, not +12.0% [grew 12% from $1,000M in 2024 to $1,150M]
+slide 3   error    total        'Total' in column '2025' is 700, but the lines above add up to 690 [700]
+slide 4   error    consistency  revenue 2025 is $1,200M here but $1,150M on slide 2 [$1,200M]
+slide 4   error    consistency  operating margin 2025 is 17.0% here but 18.0% on slide 2 [17.0%]
+slide 4   warning  source       this slide has numbers but no 'Source:' line
+slide 4   error    source       the source says revenue 2025 is $1,150M [$1,200M]
+slide 4   error    source       the source says operating margin 2025 is 18.0% [17.0%]
+slide 5   error    total        the pie chart adds up to 95.0%, not 100% [Cost mix 2025]
+
+Fix the errors before it goes out.

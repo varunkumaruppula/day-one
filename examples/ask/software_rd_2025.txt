@@ -1,0 +1,13 @@
+Research and development as a share of revenue, calendar year 2025 (8 companies)
+
+  1  DDOG   Datadog, Inc.                          45.2%
+  2  HUBS   HubSpot, Inc.                          28.9%
+  3  WDAY   WORKDAY, INC.                          28.0%
+  4  ADSK   AUTODESK, INC.                         22.8%
+  5  NOW    SERVICENOW, INC.                       22.3%
+  6  ADBE   ADOBE INC.                             18.1%
+  7  INTU   INTUIT INC.                            15.5%
+  8  CRM    Salesforce, Inc.                       14.4%
+
+Median 22.5%, middle half 16.2% to 28.7%
+Chart: software_rd_2025.svg. Study 38c79371f819 saved.

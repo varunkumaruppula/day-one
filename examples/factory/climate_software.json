@@ -1,0 +1,254 @@
+{
+  "scanner": "climate",
+  "topics": [
+    "emissions_targets",
+    "scope3",
+    "climate_risk"
+  ],
+  "companies": [
+    {
+      "ticker": "ADSK",
+      "name": "Autodesk, Inc.",
+      "report": {
+        "accn": "0000769397-26-000015",
+        "filed": "2026-03-03",
+        "form": "10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/769397/000076939726000015/adsk-20260131.htm",
+        "words": 61494
+      },
+      "topics": {
+        "emissions_targets": {
+          "covered": true,
+          "hits": 3,
+          "quote": "These opportunities primarily manifest as outcomes through how our customers leverage our technology to design and make net-zero carbon buildings, resilient infrastructure, more sustainable products, and a thriving workforce."
+        },
+        "scope3": {
+          "covered": true,
+          "hits": 1,
+          "quote": "In fiscal year 2025, we made progress on our science-based GHG reduction target, to reduce Scope 1 and Scope 2 GHGs 50%, and reduce Scope 3 GHGs per dollar of gross profit 55%, by fiscal year 2031, compared to fiscal year 2020."
+        },
+        "climate_risk": {
+          "covered": true,
+          "hits": 5,
+          "quote": "In addressing the global challenges posed by climate change, we make it possible for our customers to innovate and respond to associated changes in regulation, building code, physical climate parameters, and other climate-related developments."
+        }
+      },
+      "covered_count": 3,
+      "hits_per_10k_words": 1.4635574202361206
+    },
+    {
+      "ticker": "WDAY",
+      "name": "Workday, Inc.",
+      "report": {
+        "accn": "0001327811-26-000014",
+        "filed": "2026-03-06",
+        "form": "10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1327811/000132781126000014/wday-20260131.htm",
+        "words": 54769
+      },
+      "topics": {
+        "emissions_targets": {
+          "covered": true,
+          "hits": 1,
+          "quote": "In particular, our brand and reputation are associated with our environmental sustainability commitments (including our science-based targets), strong corporate governance practices, inclusivity, and ethical use, and any perceived changes in our dedication to these commitments could impact our relationships with potential and current customers, employees, stockholders, and other stakeholders."
+        },
+        "scope3": {
+          "covered": false,
+          "hits": 0,
+          "quote": ""
+        },
+        "climate_risk": {
+          "covered": true,
+          "hits": 4,
+          "quote": "The west coast of the U.S. contains active earthquake zones and the southeast is subject to seasonal hurricanes or other extreme weather conditions."
+        }
+      },
+      "covered_count": 2,
+      "hits_per_10k_words": 0.9129251949095291
+    },
+    {
+      "ticker": "INTU",
+      "name": "INTUIT INC.",
+      "report": {
+        "accn": "0000896878-26-000037",
+        "filed": "2026-09-09",
+        "form": "10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687826000037/intu-20260731.htm",
+        "words": 64361
+      },
+      "topics": {
+        "emissions_targets": {
+          "covered": false,
+          "hits": 0,
+          "quote": ""
+        },
+        "scope3": {
+          "covered": false,
+          "hits": 0,
+          "quote": ""
+        },
+        "climate_risk": {
+          "covered": true,
+          "hits": 6,
+          "quote": "Our business operations, information technology and communications systems are vulnerable to damage or interruption from natural disasters, effects of climate change, human error, malicious attacks, fire, power loss, telecommunications failures, computer viruses and malware, computer denial of service attacks, terrorist attacks, public health emergencies and other events beyond our control."
+        }
+      },
+      "covered_count": 1,
+      "hits_per_10k_words": 0.9322415748667671
+    },
+    {
+      "ticker": "CRM",
+      "name": "Salesforce, Inc.",
+      "report": {
+        "accn": "0001108524-26-000060",
+        "filed": "2026-03-02",
+        "form": "10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000060/crm-20260131.htm",
+        "words": 60754
+      },
+      "topics": {
+        "emissions_targets": {
+          "covered": false,
+          "hits": 0,
+          "quote": ""
+        },
+        "scope3": {
+          "covered": false,
+          "hits": 0,
+          "quote": ""
+        },
+        "climate_risk": {
+          "covered": true,
+          "hits": 5,
+          "quote": "\u2022The long-term impact of climate change on our business."
+        }
+      },
+      "covered_count": 1,
+      "hits_per_10k_words": 0.822991078776706
+    },
+    {
+      "ticker": "NOW",
+      "name": "ServiceNow, Inc.",
+      "report": {
+        "accn": "0001373715-26-000007",
+        "filed": "2026-01-29",
+        "form": "10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000007/now-20251231.htm",
+        "words": 52093
+      },
+      "topics": {
+        "emissions_targets": {
+          "covered": false,
+          "hits": 0,
+          "quote": ""
+        },
+        "scope3": {
+          "covered": false,
+          "hits": 0,
+          "quote": ""
+        },
+        "climate_risk": {
+          "covered": true,
+          "hits": 4,
+          "quote": "\u2022We may face natural disasters, including climate change, and other events beyond our control."
+        }
+      },
+      "covered_count": 1,
+      "hits_per_10k_words": 0.7678574856506633
+    },
+    {
+      "ticker": "HUBS",
+      "name": "HUBSPOT INC",
+      "report": {
+        "accn": "0001193125-26-046646",
+        "filed": "2026-02-11",
+        "form": "10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1404655/000119312526046646/hubs-20251231.htm",
+        "words": 65539
+      },
+      "topics": {
+        "emissions_targets": {
+          "covered": false,
+          "hits": 0,
+          "quote": ""
+        },
+        "scope3": {
+          "covered": false,
+          "hits": 0,
+          "quote": ""
+        },
+        "climate_risk": {
+          "covered": true,
+          "hits": 5,
+          "quote": "While we seek to partner with organizations that mitigate their business risks associated with climate change, we recognize that there are inherent risks wherever business is conducted, including risks relating to the physical impact of climate change and to transitioning to a lower carbon economy."
+        }
+      },
+      "covered_count": 1,
+      "hits_per_10k_words": 0.7629045301270999
+    },
+    {
+      "ticker": "ADBE",
+      "name": "ADOBE INC.",
+      "report": {
+        "accn": "0000796343-26-000003",
+        "filed": "2026-01-15",
+        "form": "10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm",
+        "words": 51463
+      },
+      "topics": {
+        "emissions_targets": {
+          "covered": false,
+          "hits": 0,
+          "quote": ""
+        },
+        "scope3": {
+          "covered": false,
+          "hits": 0,
+          "quote": ""
+        },
+        "climate_risk": {
+          "covered": true,
+          "hits": 1,
+          "quote": "Catastrophic events, including events associated with climate change, may disrupt our business and adversely affect our financial condition and results of operations."
+        }
+      },
+      "covered_count": 1,
+      "hits_per_10k_words": 0.19431436177447878
+    },
+    {
+      "ticker": "DDOG",
+      "name": "Datadog, Inc.",
+      "report": {
+        "accn": "0001628280-26-008819",
+        "filed": "2026-02-18",
+        "form": "10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026008819/ddog-20251231.htm",
+        "words": 57867
+      },
+      "topics": {
+        "emissions_targets": {
+          "covered": false,
+          "hits": 0,
+          "quote": ""
+        },
+        "scope3": {
+          "covered": false,
+          "hits": 0,
+          "quote": ""
+        },
+        "climate_risk": {
+          "covered": false,
+          "hits": 0,
+          "quote": ""
+        }
+      },
+      "covered_count": 0,
+      "hits_per_10k_words": 0.0
+    }
+  ],
+  "note": "Scanner 'climate' from method/scanners.md. A topic is covered when the latest 10-K has a matching sentence; hits show how much it is discussed, not how well a company does it.",
+  "notes": [],
+  "untrusted_text": true,
+  "study_id": "47c540d11750"
+}

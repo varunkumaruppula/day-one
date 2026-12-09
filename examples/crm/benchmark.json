@@ -4328,7 +4328,7 @@
     "sec_requests": 0
   },
   "reports": {
-    "html": "/home/claude/dayone-data/runs/962b6476e7e3/report.html",
-    "xlsx": "/home/claude/dayone-data/runs/962b6476e7e3/benchmark.xlsx"
+    "html": "report.html",
+    "xlsx": "benchmark.xlsx"
   }
 }
