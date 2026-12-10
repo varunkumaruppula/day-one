@@ -190,3 +190,26 @@ The quality-gate demo replays the saved run rather than pretending to run live.
 The page leads with one plain story a non-technical reader can follow in a single read, and
 folds the detailed demos under "More details", so the first screens never need a glossary.
 
+## D-027: Team features on a static page: real where possible, labeled where not
+
+The showcase shows how a case team would use Day-One: sources behind every number,
+confidence, views, notes, sharing, a helper, alerts and usage. A static page has no
+server, no accounts and no API key, so each feature is either real in the browser or
+marked Demo:
+
+- Real: every source card (the filing, label and amount come from the engine's own run),
+  confidence (from the engine's reconciliation, peer count and leave-one-out checks), the
+  re-check, views, what-if, compare, exports, notes, following, share links and the
+  activity log. Personal data (notes, activity, feedback, follows) stays in the visitor's
+  browser storage and is never sent anywhere.
+- Demo: the case room and the team usage page use a made-up company and made-up
+  teammates described by role. The example alert and the example corrected number use the
+  same made-up company. No "time saved" figure appears anywhere: the pilot plan says what
+  would be measured and claims no result.
+- Ask Day-One answers from the page's checked numbers with simple matching and cites the
+  filing behind each answer. It says "I don't know" for anything else and refuses
+  investment advice. A real version would put a model behind the same rules; a public
+  page can't hold a key.
+- "What's new" lists real filings after the last refresh and compares numbers with the
+  visitor's previous visit. A scheduled refresh would make that list fill in by itself.
+

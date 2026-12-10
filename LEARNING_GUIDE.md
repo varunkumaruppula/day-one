@@ -5,7 +5,7 @@ Work through it once, and you will be able to explain every part in your own wor
 
 ## Day 1 (2 hours): run it and read it
 
-1. `uv sync`, set `EDGAR_IDENTITY`, then `uv run pytest` (157 tests) and
+1. `uv sync`, set `EDGAR_IDENTITY`, then `uv run pytest` (160 tests) and
    `uv run dayone gate` (20 known answers). All should pass.
 2. `uv run dayone run CRM --peer-set software --evidence`. Open the HTML report and the
    workbook. Change an addressable share on the Assumptions sheet and watch the Sizing sheet.

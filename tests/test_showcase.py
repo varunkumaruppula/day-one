@@ -67,3 +67,62 @@ def test_sample_data_demos_say_so():
     ):
         assert label in page, label
     assert data["tools"]["levers"]["label"].startswith("MADE-UP")
+
+
+def test_every_shown_number_has_its_source():
+    """Each company's share, its peers' shares and its profit trace to a filing line."""
+    _, data = page_data()
+    src = data["src"]
+    for group in ("software", "retail"):
+        for c in data["cost"][group]:
+            if "lines" not in c:
+                continue
+            margin = {"k": "margin", "v": c["margin"]["v"], "peers": c["margin"]["peers"]}
+            for line in [*c["lines"], margin]:
+                if line["v"] is None:
+                    continue
+                key = "operating_income" if line["k"] == "margin" else line["k"]
+                for t in [c["t"], *line["peers"]]:
+                    period = src[t]["p"][c["ends"][t]]
+                    tag, usd, filing = period[key]
+                    shown = line["v"] if t == c["t"] else line["peers"][t]
+                    share = round(usd / period["revenue"][1] * 100, 1)
+                    assert abs(share - shown) < 0.051, (c["t"], t, key)
+                    if tag:
+                        accn, form, _ = src[t]["f"][filing]
+                        assert re.fullmatch(r"\d{10}-\d{2}-\d{6}", accn)
+                        assert form.startswith("10-K")
+
+
+def test_confidence_next_steps_and_news_come_from_real_inputs():
+    _, data = page_data()
+    software = {c["t"]: c for c in data["cost"]["software"]}
+    sm = next(line for line in software["CRM"]["lines"] if line["k"] == "sm")
+    assert sm["c"][0] == "high" and "left out" in sm["c"][1]
+    intuit = {line["c"][0] for line in software["INTU"]["lines"] if line["v"] is not None}
+    assert intuit == {"low"}
+    assert data["next"]["sm"]["h"] and data["next"]["sm"]["ask"] and data["next"]["closing"]
+    assert all(row[1] > data["cutoff"] for row in data["news"])
+    assert all(row[4].startswith("https://www.sec.gov/") for row in data["news"])
+    assert "SYSTEM NOTE" in data["trick"]["planted"] and len(data["trick"]["real"]) == 2
+
+
+def test_team_features_are_on_the_page_and_demos_say_so():
+    page, _ = page_data()
+    for part in (
+        "teamtools",
+        "srcDlg",
+        "drawer",
+        "recheckBtn",
+        "team",
+        "room",
+        "safety",
+        "pilot",
+        "pmap",
+    ):
+        assert f'id="{part}"' in page, part
+    assert page.count('class="dtag">Demo</span>') >= 3
+    assert "Example Co. (a made-up company)" in page
+    assert "no live AI on this public page" in page
+    assert "There are no results yet" in page
+    assert "In simple words" in page and "How the 25 tools fit into an adviser's work" in page

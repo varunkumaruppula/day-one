@@ -1,4 +1,4 @@
-# System card: Day-One Consulting Toolkit 0.3.1
+# System card: Day-One Consulting Toolkit 0.4.0
 
 ## Intended use
 
@@ -32,7 +32,7 @@ explicit addressable share. See METHOD.md.
 
 | Evaluation | Result |
 |---|---|
-| Unit and integration tests | 157 passing, offline |
+| Unit and integration tests | 160 passing, offline |
 | Quality gate (`dayone gate`) | 20 of 20 known answers, including 10 of 10 leadership sentences |
 | Deck Proof on a planted deck | 6 of 6 planted errors found, no false alarms |
 | Second source (Salesforce run) | 224 of 224 numbers found again in the filed 10-Ks' inline XBRL |

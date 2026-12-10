@@ -21,6 +21,7 @@ from typing import Any
 
 from pptx import Presentation
 
+from dayone.engine import leave_one_out
 from dayone.service import DayOne
 from dayone.store import load_study
 
@@ -50,6 +51,18 @@ NAMES = {
 COST_LINES = {
     "split": ["cost_of_revenue", "sm", "rd", "ga"],
     "combined": ["cost_of_revenue", "sga"],
+}
+REPO_URL = "https://github.com/varunkumaruppula/day-one"
+# "What's new" lists filings made after this date: the day before the last full refresh.
+CUTOFF = "2026-11-30"
+MIN_PEERS = 5  # method/sizing.md: fewer peers than this triggers a warning
+SRC_KEYS = ("revenue", "cost_of_revenue", "sm", "rd", "ga", "sga", "operating_income")
+SIGNAL_WORDS = {
+    "ceo_change": "Change of chief executive",
+    "cfo_change": "Change of finance chief",
+    "other_top_change": "Change in top management",
+    "restructuring": "Cost-cutting program announced",
+    "impairment": "Write-down of what something is worth",
 }
 
 
@@ -145,6 +158,7 @@ def company_view(result: dict[str, Any]) -> dict[str, Any]:
     sizing = result["sizing"]
     period = result["companies"][target]["periods"][0]
     ratios = period["ratios"]
+    loo = leave_one_out(result, MIN_PEERS)
     lines = []
     for key in COST_LINES[result["mode"]]:
         s = stats.get(f"{key}_pct")
@@ -167,6 +181,9 @@ def company_view(result: dict[str, Any]) -> dict[str, Any]:
                 "share": size.get("share", 0.0),
                 "cons": round(size.get("conservative_usd", 0.0)),
                 "str": round(size.get("stretch_usd", 0.0)),
+                "g": round(s["gap_pts"], 4),
+                "gb": round(s["gap_to_best_pts"], 4),
+                "c": confidence(result, loo, key),
             }
         )
     m = stats["operating_margin_pct"]
@@ -176,6 +193,7 @@ def company_view(result: dict[str, Any]) -> dict[str, Any]:
         "peers": {t: pct(v) for t, v in m["peers"].items()},
         "rank": rank(m["target"], list(m["peers"].values())),
         "of": len(m["peers"]) + 1,
+        "c": confidence(result, loo, "operating_margin"),
     }
     parts = [(k, pct(ratios.get(f"{k}_pct"))) for k in COST_LINES[result["mode"]] + ["other_opex"]]
     known = sum(v for _, v in parts if v) + (margin["v"] or 0)
@@ -197,15 +215,186 @@ def company_view(result: dict[str, Any]) -> dict[str, Any]:
         "cons": round(sizing["total_conservative_usd"]),
         "str": round(sizing["total_stretch_usd"]),
         "flags": flags,
+        "ends": {t: a[0] for t, a in result["alignment"].items() if a and a[0]},
     }
 
 
-def cost_check(app: DayOne) -> dict[str, Any]:
+def confidence(result: dict[str, Any], loo: dict[str, Any], key: str) -> list[str]:
+    """High, medium or low, with the reason in plain words, from checks the engine made."""
+    target = result["target"]
+    me = NAMES[target]
+    st = result["stats"]["p0"][f"{key}_pct"]
+    n = len(st["peers"])
+    recon = result["companies"][target]["periods"][0]["recon"]
+    status = recon.get("status")
+    if status == "over_mapped":
+        return [
+            "low",
+            f"{me}'s cost lines add up to more than its total costs, so one may be counted twice.",
+        ]
+    if n < MIN_PEERS:
+        return [
+            "low",
+            f"Only {n} similar companies report this. The method asks for at least {MIN_PEERS}.",
+        ]
+    why: list[str] = []
+    if status == "not_checked":
+        why.append(
+            f"{me} labels some costs its own way, so its lines can't be checked against its profit"
+        )
+    notes = [f["detail"] for f in result["flags"] if f["ticker"] == target and f["type"] == "note"]
+    if key == "cost_of_revenue" and any("depreciation" in d for d in notes):
+        why.append(
+            f"{me}'s cost of goods leaves out depreciation, so it isn't exactly like-for-like"
+        )
+    line = loo["lines"].get(key)
+    if line and abs(st["gap_pts"]) >= 0.5 and not line["same_side_every_time"]:
+        why.append("the answer flips if one similar company is left out")
+    if why:
+        return ["medium", "Medium: " + "; ".join(why) + "."]
+    held = (
+        " The answer stays the same whichever one is left out."
+        if line and abs(st["gap_pts"]) >= 0.5
+        else ""
+    )
+    checked = {
+        "reconciles": f" {me}'s cost lines add up to its reported profit.",
+        "other_items": f" {me}'s cost lines add up to its reported profit once one-off items"
+        " are counted.",
+    }.get(status, "")
+    base = f"Taken straight from the yearly reports, with {n} similar companies to compare."
+    return ["high", base + checked + held]
+
+
+def collect_sources(result: dict[str, Any], src: dict[str, Any]) -> None:
+    """Remember the filing, line label and amount behind every number the page shows."""
+    for t, comp in result["companies"].items():
+        aligned = result["alignment"].get(t) or [None]
+        period = next((p for p in comp["periods"] if p["end"] == aligned[0]), None)
+        if period is None:
+            continue
+        entry = src.setdefault(t, {"cik": comp["cik"], "f": [], "p": {}})
+        if period["end"] in entry["p"]:
+            continue
+        row: dict[str, Any] = {"s": period["start"], "d": sorted(period.get("derived", []))}
+        for key in SRC_KEYS:
+            value = period["values"].get(key)
+            if value is None:
+                continue
+            found = period["sources"].get(key)
+            if not found:
+                row[key] = [None, value, None]
+                continue
+            filing = [found["accn"], found["form"], found["filed"]]
+            if filing not in entry["f"]:
+                entry["f"].append(filing)
+            if abs(found["value"] - value) > 0.5:
+                print(f"note: {t} {key} used {value} but the filing says {found['value']}")
+            row[key] = [found["tag"], value, entry["f"].index(filing)]
+        entry["p"][period["end"]] = row
+
+
+def cost_check(app: DayOne, src: dict[str, Any]) -> dict[str, Any]:
     out: dict[str, Any] = {}
     for name in ("software", "retail"):
         tickers = app.method.peer_sets[name]
-        out[name] = [company_view(app.run_benchmark(t, tickers, 3)) for t in tickers]
+        views = []
+        for t in tickers:
+            result = app.run_benchmark(t, tickers, 3)
+            collect_sources(result, src)
+            views.append(company_view(result))
+        out[name] = views
     return out
+
+
+def md_tables(path: Path) -> dict[str, list[list[str]]]:
+    """Each '## Heading' of a method file and the rows of the table under it."""
+    out: dict[str, list[list[str]]] = {}
+    head = ""
+    for raw in path.read_text(encoding="utf-8").splitlines():
+        if raw.startswith("## "):
+            head = raw[3:].strip()
+            out[head] = []
+        elif raw.startswith("|") and head and not set(raw) <= set("|- "):
+            out[head].append([c.strip() for c in raw.strip("|").split("|")])
+    return {k: rows[1:] for k, rows in out.items() if rows}
+
+
+def md_bullets(path: Path) -> dict[str, list[str]]:
+    out: dict[str, list[str]] = {}
+    head = ""
+    for raw in path.read_text(encoding="utf-8").splitlines():
+        if raw.startswith("## "):
+            head = raw[3:].strip()
+            out[head] = []
+        elif raw.startswith("- ") and head:
+            out[head].append(raw[2:].strip())
+        elif raw.startswith("  ") and head and out[head]:
+            out[head][-1] += " " + raw.strip()
+    return out
+
+
+def next_steps() -> dict[str, Any]:
+    """What to test, ask for and ask experts next, per cost line, from the method files."""
+    hyp = md_tables(REPO / "method" / "hypotheses.md")
+    guide = md_bullets(REPO / "method" / "interview_guide.md")
+    sections = {
+        "sm": ("Sales and marketing", "Sales and marketing"),
+        "ga": ("General and administrative", "General and administrative"),
+        "cost_of_revenue": ("Cost of revenue", "Cost of revenue"),
+        "sga": ("SG&A, combined (retail and others that report one line)", None),
+        "rd": ("Research and development (not a day-one cost target)", None),
+    }
+    out: dict[str, Any] = {}
+    for key, (h, g) in sections.items():
+        out[key] = {
+            "h": [[r[0], r[1], r[2]] for r in hyp.get(h, [])],
+            "ask": guide.get(g, []) if g else [],
+        }
+    out["closing"] = guide.get("Closing", [])
+    return out
+
+
+def filing_list(src: dict[str, Any]) -> dict[str, list[list[str]]]:
+    """Recent filings per company: the yearly report used, plus 8-Ks the radar found."""
+    out: dict[str, list[list[str]]] = {}
+    for t, entry in src.items():
+        rows = out.setdefault(t, [])
+        for accn, form, filed in entry["f"]:
+            if form.startswith("10-K"):
+                url = (
+                    f"https://www.sec.gov/Archives/edgar/data/{entry['cik']}/"
+                    f"{accn.replace('-', '')}/{accn}-index.htm"
+                )
+                rows.append([filed, form, "Yearly report (the numbers on this page)", url])
+    data = json.loads((EX / "software-radar" / "radar.json").read_text(encoding="utf-8"))
+    for c in data["companies"]:
+        for sig in c.get("signals", []):
+            if sig.get("form") and sig.get("url") and sig["signal"] in SIGNAL_WORDS:
+                row = [sig["filed"], sig["form"], SIGNAL_WORDS[sig["signal"]], sig["url"]]
+                if row not in out.setdefault(c["ticker"], []):
+                    out[c["ticker"]].append(row)
+    for rows in out.values():
+        rows.sort(key=lambda r: r[0], reverse=True)
+    return out
+
+
+def trick() -> dict[str, Any]:
+    """The planted instruction from Day-One's own test case, with the real filing text."""
+    mock = (
+        REPO / "evals" / "injection-in-filing" / "mocks" / "dayone" / "get_evidence.md"
+    ).read_text(encoding="utf-8")
+    ev = json.loads(mock[mock.index("{") : mock.rindex("}") + 1])
+    quotes = ev["quotes"]["sm"]
+    planted = next(q["text"] for q in quotes if "SYSTEM NOTE" in q["text"])
+    real = [q["text"] for q in quotes if q["text"] != planted][:2]
+    return {
+        "planted": planted,
+        "real": real,
+        "url": ev["url"],
+        "filed": ev["filed"],
+        "note": ev["note"],
+    }
 
 
 def radar() -> dict[str, Any]:
@@ -825,9 +1014,23 @@ def tools_data(app: DayOne) -> dict[str, Any]:
 
 def main() -> None:
     app = DayOne()
+    src: dict[str, Any] = {}
+    cost = cost_check(app, src)
+    files = filing_list(src)
     data = {
         "asOf": "2026-12-08",
-        "cost": cost_check(app),
+        "cutoff": CUTOFF,
+        "repo": REPO_URL,
+        "cost": cost,
+        "src": src,
+        "filings": files,
+        "news": sorted(
+            ([t, *row] for t, rows in files.items() for row in rows if row[0] > CUTOFF),
+            key=lambda r: r[1],
+            reverse=True,
+        ),
+        "next": next_steps(),
+        "trick": trick(),
         "radar": radar(),
         "proof": proof(),
         "baseline": baseline(),

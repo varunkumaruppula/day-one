@@ -6,4 +6,4 @@ I/O modules: sec, evidence, report, store, service, server.
 Every output is a draft for consultant review. Public SEC data only.
 """
 
-__version__ = "0.3.1"
+__version__ = "0.4.0"

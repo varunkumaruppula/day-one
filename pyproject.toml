@@ -1,6 +1,6 @@
 [project]
 name = "day-one"
-version = "0.3.1"
+version = "0.4.0"
 description = "Day-one cost diagnostic of US public companies from SEC filings, as a Claude plugin with an MCP server."
 readme = "README.md"
 requires-python = ">=3.11"

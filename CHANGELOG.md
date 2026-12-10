@@ -1,5 +1,53 @@
 # Changelog
 
+## 0.4.0
+
+The showcase page grows from a demo into a sketch of a real team tool. Everything runs in
+the visitor's browser; anything that would need a real team behind it is marked Demo.
+
+- **Where every number comes from:** click any number on the page (each company's share,
+  the typical company, the gap, the savings, the profit, the hero numbers) to see the
+  filing, the exact line and its label in the filed data, the math, and a link to the
+  report on SEC.gov. The middle opens the list of similar companies, lowest to highest
+- **Confidence on every finding:** High, Medium or Low with the reason in plain words,
+  from checks the engine already makes: the number of similar companies (the method asks
+  for 5), whether the company's lines add up to its profit, and whether the answer holds
+  when each similar company is left out in turn
+- **Re-check this page:** the browser redoes 595 shares, middles, gaps and savings from
+  the raw filed amounts and reports how many match
+- **Views:** partner (just the answer), consultant, analyst (raw amounts, filed labels,
+  formal line names) and new joiner (everything explained)
+- **What-if sliders** for how much of each gap can be closed, next to Day-One's own
+  estimate, which stays fixed
+- **Next steps** for the biggest gap, from the method files: ideas to test, data to ask
+  for and questions for an industry expert, with copy-as-to-do and add-to-notes
+- **Compare two companies** of the same type, line by line
+- **Take it with you:** a CSV whose shares, medians, quartiles and savings are live
+  formulas (checked in LibreOffice: its totals equal the engine's), a one-page memo with
+  sources, an email draft and a slide picture, all marked "Draft for consultant review.
+  Not investment advice."; links to the workbook, slide and memo the tools made
+- **A simpler first read:** a clean header, an "In simple words" box and a map of the page at
+  the top, a one-line answer to "why does this matter?", numbered steps in "Try it" with the
+  explanations shown on the page (how to read the bars, what each confidence level means),
+  and the page opens in the explained ("new joiner") view
+- **The 25 tools, explained on the page:** each card shows what the tool does, an everyday
+  comparison and what it found on real companies (or on sample data, labeled), under a
+  five-step picture of how the tools fit into an adviser's work
+- **Team tools** (in "Built for real case teams"): search (in the tools section), what's new (filings since
+  the last refresh, numbers changed since your last visit, the 2023 check against now),
+  Ask Day-One (answers only from the page's checked numbers, with sources, and says "I
+  don't know" otherwise; simple matching, no live AI), notes (per page or pinned to a
+  number, downloadable), following (a company's newest filings), share (a link that
+  restores the company, view, comparison, what-if and open card) and my activity
+- **Built for real case teams:** a case room and a team usage page on a made-up company
+  (Demo), your own real usage counts, a page for the risk team, a "try to trick it" demo
+  using the planted instruction from `evals/injection-in-filing`, and a 90-day pilot plan
+  with its measures and no results claimed
+- `scripts/make_showcase.py` adds the filing, label and amount behind each number for all
+  15 companies, the confidence reasons, next steps, filings and the trick text
+- Tests: every shown share is recomputed from its filed amounts; confidence, next steps
+  and news come from real inputs; the team features are on the page and demos say so
+
 ## 0.3.1
 
 A one-click showcase for people who don't code.

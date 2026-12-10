@@ -9,8 +9,11 @@ a guided web page about this project, written for people who don't code. It open
 one-minute tour, and every button, number and technical word explains itself. You can pick
 a company and see how it spends each $100 of sales, watch Day-One find the mistakes hidden
 in a slide deck, and try to sneak a wrong number past its checker. Each of the 25 tools has
-its own hands-on demo, and you can click through all 25 one by one. All results are real
-runs on public SEC data, except the parts marked "sample data".
+its own hands-on demo, and you can click through all 25 one by one. Click any number to see
+the report line it came from and the math, or press "Re-check every number" to have your
+browser redo every sum. A "Built for real case teams" part shows views for partners,
+analysts and new joiners, notes, sharing, a pilot plan and a page for the risk team. All
+results are real runs on public SEC data, except the parts marked "sample data" or "Demo".
 
 **No link handy?** Download this project and double-click `showcase/index.html`. It opens in
 your web browser. There is nothing to install and nothing to type.
@@ -116,7 +119,7 @@ productivity, which includes the use of AI and agents."
 
 | Check | Result |
 |---|---|
-| Tests | 157 passing, offline, on snapshots of real SEC data and small made-up filings |
+| Tests | 160 passing, offline, on snapshots of real SEC data and small made-up filings |
 | Quality gate | `dayone gate`: 20 of 20 known answers |
 | Second source | All 224 numbers in the Salesforce run found again in the inline XBRL of the 15 filed 10-K documents: 224 match, 0 different |
 | Leave one peer out | The sales and marketing gap stays above the median whichever peer is dropped: 4.1 to 6.9 pts |
@@ -173,7 +176,7 @@ Assurance, intake, Deck Proof without a run) don't need it.
 ```bash
 uv sync
 export EDGAR_IDENTITY="Your Name you@example.com"
-uv run pytest                    # 157 tests, offline
+uv run pytest                    # 160 tests, offline
 uv run dayone gate               # known answers
 claude --plugin-dir .            # load the plugin for one session
 claude plugin validate .

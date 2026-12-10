@@ -1,7 +1,7 @@
 {
   "name": "day-one",
   "displayName": "Day-One Consulting Toolkit",
-  "version": "0.3.1",
+  "version": "0.4.0",
   "description": "Public-company toolkit for consultants, from SEC filings: day-one cost diagnostic, Turning Point Radar, Promise vs. Proof, Deck Proof, value at stake, fair baseline, kickoff packs, filing scanners, benchmark analyst, restructuring atlas and more, with every number and quote checked before you read it. Drafts for consultant review.",
   "author": {
     "name": "Varun Kumar",
